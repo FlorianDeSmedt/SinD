@@ -1,0 +1,541 @@
+track_id,agent_type,violation,pet_sec
+4,motorcycle,red-light running,1.201
+5,car,No violation of traffic lights,3.504
+6,car,No violation of traffic lights,1.201
+9,car,No violation of traffic lights,7.207
+11,bicycle,No violation of traffic lights,8.408
+12,car,No violation of traffic lights,2.202
+14,car,No violation of traffic lights,1.602
+15,car,yellow-light running,1.001
+16,car,yellow-light running,1.001
+17,motorcycle,red-light running,0.801
+18,car,No violation of traffic lights,3.203
+19,car,No violation of traffic lights,0.801
+20,bicycle,No violation of traffic lights,2.603
+23,motorcycle,red-light running,1.702
+24,bicycle,No violation of traffic lights,8.408
+26,motorcycle,red-light running,1.902
+27,car,No violation of traffic lights,1.902
+28,car,No violation of traffic lights,3.403
+29,car,No violation of traffic lights,1.702
+30,bicycle,red-light running,1.401
+31,bicycle,red-light running,2.202
+32,bicycle,No violation of traffic lights,1.902
+33,car,No violation of traffic lights,1.401
+34,tricycle,No violation of traffic lights,5.205
+35,car,No violation of traffic lights,1.101
+36,car,No violation of traffic lights,5.005
+37,motorcycle,No violation of traffic lights,0.501
+39,car,No violation of traffic lights,0.501
+40,car,No violation of traffic lights,6.907
+41,motorcycle,No violation of traffic lights,5.606
+42,tricycle,No violation of traffic lights,0.4
+43,motorcycle,No violation of traffic lights,-0.4
+44,car,yellow-light running,0.4
+45,motorcycle,red-light running,1.802
+46,motorcycle,No violation of traffic lights,7.508
+47,car,No violation of traffic lights,3.103
+48,car,No violation of traffic lights,2.703
+49,car,No violation of traffic lights,2.102
+50,bicycle,No violation of traffic lights,5.405
+51,car,No violation of traffic lights,-0.4
+52,motorcycle,No violation of traffic lights,7.708
+53,car,No violation of traffic lights,1.101
+54,car,No violation of traffic lights,4.905
+55,motorcycle,red-light running,2.102
+56,motorcycle,No violation of traffic lights,5.706
+57,motorcycle,red-light running,5.105
+58,car,No violation of traffic lights,6.106
+59,car,No violation of traffic lights,4.605
+60,car,No violation of traffic lights,5.105
+61,car,No violation of traffic lights,0.701
+62,motorcycle,red-light running,0.701
+63,bicycle,No violation of traffic lights,1.401
+65,car,No violation of traffic lights,8.509
+66,motorcycle,red-light running,1.401
+67,bicycle,No violation of traffic lights,4.605
+68,motorcycle,No violation of traffic lights,6.306
+69,car,No violation of traffic lights,4.605
+70,bus,No violation of traffic lights,2.903
+71,car,No violation of traffic lights,5.405
+73,car,No violation of traffic lights,1.001
+74,bicycle,No violation of traffic lights,0.901
+75,car,No violation of traffic lights,3.303
+76,car,No violation of traffic lights,0.901
+77,motorcycle,No violation of traffic lights,1.401
+78,truck,No violation of traffic lights,1.001
+79,car,No violation of traffic lights,1.602
+80,motorcycle,No violation of traffic lights,1.401
+81,motorcycle,No violation of traffic lights,2.903
+82,motorcycle,No violation of traffic lights,2.903
+83,motorcycle,No violation of traffic lights,2.102
+84,bicycle,No violation of traffic lights,-0.4
+85,car,No violation of traffic lights,6.406
+86,motorcycle,No violation of traffic lights,-0.4
+87,motorcycle,red-light running,2.102
+88,car,No violation of traffic lights,4.505
+89,bicycle,No violation of traffic lights,0.801
+90,bicycle,No violation of traffic lights,1.201
+92,bicycle,red-light running,0.801
+93,car,No violation of traffic lights,4.104
+94,bicycle,No violation of traffic lights,7.407
+95,motorcycle,No violation of traffic lights,3.203
+96,bicycle,No violation of traffic lights,7.708
+97,tricycle,red-light running,4.505
+98,motorcycle,red-light running,0.701
+99,bicycle,No violation of traffic lights,1.301
+100,car,No violation of traffic lights,1.301
+101,car,No violation of traffic lights,-0.2
+102,bicycle,red-light running,2.402
+103,motorcycle,No violation of traffic lights,5.105
+104,car,No violation of traffic lights,-0.2
+105,car,No violation of traffic lights,1.802
+107,bicycle,No violation of traffic lights,2.002
+108,motorcycle,red-light running,1.301
+109,motorcycle,No violation of traffic lights,2.703
+110,car,No violation of traffic lights,4.304
+111,tricycle,No violation of traffic lights,0.701
+112,bicycle,red-light running,2.302
+113,motorcycle,No violation of traffic lights,2.002
+114,car,No violation of traffic lights,3.403
+115,motorcycle,No violation of traffic lights,0.4
+116,car,No violation of traffic lights,0.701
+117,motorcycle,red-light running,0.4
+118,car,No violation of traffic lights,3.403
+119,car,No violation of traffic lights,0.1
+120,motorcycle,yellow-light running,0.1
+121,bicycle,No violation of traffic lights,0.801
+122,motorcycle,red-light running,2.703
+123,car,No violation of traffic lights,2.703
+124,car,No violation of traffic lights,0.601
+125,car,No violation of traffic lights,6.106
+127,car,No violation of traffic lights,4.204
+129,car,No violation of traffic lights,2.202
+131,car,No violation of traffic lights,2.503
+132,motorcycle,red-light running,6.206
+133,car,No violation of traffic lights,2.503
+134,car,No violation of traffic lights,0.601
+135,bicycle,red-light running,8.609
+136,tricycle,No violation of traffic lights,2.102
+137,car,No violation of traffic lights,1.802
+139,car,No violation of traffic lights,0.4
+140,car,No violation of traffic lights,1.602
+141,motorcycle,yellow-light running,2.903
+142,motorcycle,red-light running,1.902
+143,car,No violation of traffic lights,1.101
+144,car,No violation of traffic lights,1.101
+145,car,No violation of traffic lights,1.802
+146,car,No violation of traffic lights,0.4
+147,motorcycle,No violation of traffic lights,2.102
+148,bicycle,No violation of traffic lights,2.803
+150,car,No violation of traffic lights,0.2
+151,car,No violation of traffic lights,1.902
+154,tricycle,No violation of traffic lights,0.2
+156,motorcycle,No violation of traffic lights,2.202
+157,motorcycle,red-light running,2.002
+158,car,No violation of traffic lights,4.805
+159,car,No violation of traffic lights,8.609
+160,bicycle,No violation of traffic lights,1.502
+161,motorcycle,red-light running,0.801
+162,bicycle,No violation of traffic lights,1.301
+163,tricycle,No violation of traffic lights,0.801
+164,car,No violation of traffic lights,4.304
+165,motorcycle,No violation of traffic lights,3.003
+166,bicycle,red-light running,4.304
+167,motorcycle,No violation of traffic lights,6.006
+169,car,No violation of traffic lights,3.003
+170,motorcycle,red-light running,6.406
+171,bicycle,No violation of traffic lights,6.406
+172,bicycle,No violation of traffic lights,3.003
+173,car,No violation of traffic lights,9.309
+174,bicycle,No violation of traffic lights,3.103
+176,car,No violation of traffic lights,1.201
+177,motorcycle,red-light running,1.201
+178,motorcycle,No violation of traffic lights,2.603
+180,bicycle,red-light running,0.3
+181,car,No violation of traffic lights,2.503
+182,car,No violation of traffic lights,2.603
+183,car,No violation of traffic lights,0.1
+184,motorcycle,No violation of traffic lights,1.001
+185,car,No violation of traffic lights,0.1
+186,car,No violation of traffic lights,0.3
+188,bicycle,No violation of traffic lights,2.402
+189,car,No violation of traffic lights,4.004
+190,car,No violation of traffic lights,3.103
+191,bus,No violation of traffic lights,7.307
+192,car,yellow-light running,5.706
+193,car,yellow-light running,2.903
+194,motorcycle,red-light running,2.603
+195,car,No violation of traffic lights,0.2
+196,car,No violation of traffic lights,5.606
+197,motorcycle,No violation of traffic lights,0.901
+198,bicycle,No violation of traffic lights,0.801
+199,tricycle,No violation of traffic lights,1.902
+200,bicycle,red-light running,0.801
+201,car,No violation of traffic lights,0.2
+202,car,No violation of traffic lights,1.001
+203,motorcycle,No violation of traffic lights,1.001
+204,car,No violation of traffic lights,1.001
+205,car,No violation of traffic lights,1.602
+206,car,No violation of traffic lights,8.909
+207,motorcycle,No violation of traffic lights,8.809
+208,motorcycle,red-light running,0.4
+210,car,No violation of traffic lights,0.4
+211,bicycle,No violation of traffic lights,4.805
+212,bicycle,No violation of traffic lights,3.203
+213,tricycle,No violation of traffic lights,0.601
+215,motorcycle,red-light running,4.204
+217,motorcycle,No violation of traffic lights,1.902
+218,car,No violation of traffic lights,0.601
+219,motorcycle,No violation of traffic lights,1.401
+220,car,No violation of traffic lights,1.401
+221,motorcycle,No violation of traffic lights,4.004
+222,car,No violation of traffic lights,0.801
+223,motorcycle,No violation of traffic lights,4.805
+224,car,No violation of traffic lights,-0.3
+225,car,No violation of traffic lights,3.504
+226,bicycle,red-light running,2.803
+227,bicycle,red-light running,2.302
+228,car,No violation of traffic lights,-0.3
+229,motorcycle,red-light running,1.602
+230,car,No violation of traffic lights,0.601
+231,motorcycle,No violation of traffic lights,1.602
+232,motorcycle,No violation of traffic lights,2.302
+233,car,No violation of traffic lights,3.003
+234,bicycle,yellow-light running,3.003
+235,bicycle,red-light running,7.508
+236,bicycle,red-light running,2.002
+238,motorcycle,red-light running,0.601
+239,tricycle,No violation of traffic lights,3.103
+240,tricycle,No violation of traffic lights,0.1
+241,car,No violation of traffic lights,1.201
+242,motorcycle,No violation of traffic lights,0.1
+243,motorcycle,red-light running,0.4
+244,car,No violation of traffic lights,1.401
+245,bicycle,No violation of traffic lights,2.002
+246,car,No violation of traffic lights,2.102
+247,car,No violation of traffic lights,4.905
+248,car,No violation of traffic lights,7.007
+249,motorcycle,red-light running,2.002
+250,car,No violation of traffic lights,2.102
+251,car,No violation of traffic lights,1.802
+252,car,No violation of traffic lights,0.4
+253,motorcycle,No violation of traffic lights,1.802
+254,bicycle,red-light running,0.501
+255,bicycle,No violation of traffic lights,0.801
+256,bicycle,No violation of traffic lights,6.206
+257,tricycle,No violation of traffic lights,3.504
+258,motorcycle,No violation of traffic lights,2.002
+259,car,No violation of traffic lights,0.801
+260,bicycle,No violation of traffic lights,2.102
+261,motorcycle,No violation of traffic lights,1.201
+262,car,No violation of traffic lights,0.4
+263,bicycle,No violation of traffic lights,2.603
+264,motorcycle,red-light running,7.708
+265,bicycle,No violation of traffic lights,2.603
+268,bicycle,No violation of traffic lights,2.703
+269,tricycle,No violation of traffic lights,2.703
+270,tricycle,No violation of traffic lights,3.403
+271,car,No violation of traffic lights,1.301
+272,car,No violation of traffic lights,3.804
+273,bicycle,No violation of traffic lights,1.702
+274,bus,No violation of traffic lights,1.702
+275,motorcycle,red-light running,1.101
+276,bicycle,No violation of traffic lights,-0.3
+277,bicycle,red-light running,0.701
+278,car,No violation of traffic lights,2.402
+279,motorcycle,red-light running,0.701
+280,car,No violation of traffic lights,4.204
+281,car,No violation of traffic lights,1.101
+283,motorcycle,No violation of traffic lights,1.101
+284,bicycle,No violation of traffic lights,-0.3
+285,motorcycle,red-light running,1.101
+286,motorcycle,No violation of traffic lights,1.101
+287,bicycle,No violation of traffic lights,4.805
+288,motorcycle,No violation of traffic lights,-0.1
+289,motorcycle,No violation of traffic lights,6.707
+290,car,No violation of traffic lights,1.001
+291,tricycle,red-light running,6.507
+294,motorcycle,No violation of traffic lights,3.604
+295,bicycle,No violation of traffic lights,3.604
+296,motorcycle,No violation of traffic lights,4.304
+297,car,No violation of traffic lights,0.801
+298,motorcycle,red-light running,1.602
+299,bicycle,No violation of traffic lights,1.902
+300,car,No violation of traffic lights,1.902
+301,bicycle,No violation of traffic lights,0.601
+302,car,No violation of traffic lights,6.006
+303,car,No violation of traffic lights,1.001
+304,bicycle,No violation of traffic lights,2.803
+305,car,No violation of traffic lights,4.905
+306,car,No violation of traffic lights,0.601
+307,bicycle,red-light running,2.603
+308,car,No violation of traffic lights,2.703
+309,car,No violation of traffic lights,3.103
+310,motorcycle,red-light running,2.002
+311,car,No violation of traffic lights,2.302
+312,motorcycle,No violation of traffic lights,1.802
+313,motorcycle,red-light running,1.902
+314,bicycle,No violation of traffic lights,1.902
+315,tricycle,yellow-light running,0.801
+316,car,No violation of traffic lights,1.301
+317,motorcycle,No violation of traffic lights,6.106
+318,car,No violation of traffic lights,2.302
+319,car,No violation of traffic lights,5.105
+320,motorcycle,red-light running,1.301
+321,car,No violation of traffic lights,4.905
+323,car,No violation of traffic lights,1.301
+324,motorcycle,No violation of traffic lights,2.603
+325,bicycle,red-light running,0.4
+326,car,No violation of traffic lights,8.008
+327,car,No violation of traffic lights,0.4
+329,car,No violation of traffic lights,3.403
+330,motorcycle,No violation of traffic lights,4.705
+331,motorcycle,red-light running,3.103
+332,car,No violation of traffic lights,2.202
+333,car,No violation of traffic lights,1.401
+334,motorcycle,red-light running,1.401
+335,bicycle,No violation of traffic lights,4.805
+336,car,No violation of traffic lights,1.401
+337,bicycle,No violation of traffic lights,3.504
+338,car,No violation of traffic lights,0.601
+339,bicycle,No violation of traffic lights,2.903
+340,bicycle,No violation of traffic lights,0.901
+342,car,No violation of traffic lights,0.601
+343,car,No violation of traffic lights,5.005
+344,bicycle,red-light running,5.005
+345,car,No violation of traffic lights,6.707
+346,bicycle,No violation of traffic lights,1.401
+347,motorcycle,No violation of traffic lights,3.504
+348,motorcycle,No violation of traffic lights,0.2
+349,car,No violation of traffic lights,4.304
+350,motorcycle,No violation of traffic lights,0.2
+351,car,No violation of traffic lights,0.601
+352,car,No violation of traffic lights,2.102
+353,car,No violation of traffic lights,0.601
+354,bicycle,red-light running,2.202
+355,car,No violation of traffic lights,0.601
+356,car,No violation of traffic lights,4.805
+358,car,No violation of traffic lights,2.603
+359,bicycle,No violation of traffic lights,2.202
+360,bicycle,No violation of traffic lights,2.603
+361,motorcycle,red-light running,0.601
+362,motorcycle,No violation of traffic lights,1.802
+363,car,No violation of traffic lights,3.804
+364,car,No violation of traffic lights,0.2
+365,car,No violation of traffic lights,1.802
+367,motorcycle,No violation of traffic lights,2.603
+368,car,red-light running,0.4
+369,truck,No violation of traffic lights,2.302
+370,bicycle,No violation of traffic lights,0.2
+371,car,No violation of traffic lights,8.108
+372,car,No violation of traffic lights,0.801
+373,motorcycle,No violation of traffic lights,1.001
+374,car,No violation of traffic lights,0.4
+375,car,No violation of traffic lights,1.802
+377,car,No violation of traffic lights,0.801
+378,car,No violation of traffic lights,0.801
+379,motorcycle,No violation of traffic lights,4.705
+381,car,No violation of traffic lights,4.004
+382,car,No violation of traffic lights,4.404
+383,motorcycle,No violation of traffic lights,2.002
+384,car,No violation of traffic lights,6.106
+385,car,yellow-light running,2.002
+386,bicycle,No violation of traffic lights,4.004
+387,car,No violation of traffic lights,4.705
+388,motorcycle,red-light running,0.701
+389,car,No violation of traffic lights,1.502
+390,motorcycle,No violation of traffic lights,1.101
+392,car,No violation of traffic lights,0.0
+393,bicycle,No violation of traffic lights,2.703
+394,motorcycle,No violation of traffic lights,0.0
+395,bicycle,red-light running,-0.2
+396,car,No violation of traffic lights,4.304
+397,car,No violation of traffic lights,4.805
+398,motorcycle,No violation of traffic lights,8.809
+400,bicycle,No violation of traffic lights,0.601
+401,bicycle,No violation of traffic lights,1.201
+402,car,No violation of traffic lights,9.309
+403,bicycle,No violation of traffic lights,-0.2
+405,motorcycle,red-light running,1.201
+407,tricycle,No violation of traffic lights,0.3
+409,car,No violation of traffic lights,0.3
+410,motorcycle,No violation of traffic lights,0.3
+411,motorcycle,No violation of traffic lights,-0.1
+412,car,No violation of traffic lights,3.904
+413,car,No violation of traffic lights,-0.1
+414,motorcycle,No violation of traffic lights,9.91
+415,car,No violation of traffic lights,1.301
+416,bicycle,red-light running,3.003
+417,bicycle,red-light running,6.206
+418,car,No violation of traffic lights,8.909
+419,tricycle,No violation of traffic lights,3.003
+420,bicycle,No violation of traffic lights,6.807
+421,bicycle,No violation of traffic lights,2.002
+422,bicycle,yellow-light running,0.2
+423,bicycle,red-light running,1.201
+424,motorcycle,yellow-light running,0.801
+425,motorcycle,red-light running,0.4
+426,bicycle,No violation of traffic lights,0.2
+427,car,No violation of traffic lights,0.2
+428,motorcycle,No violation of traffic lights,4.805
+429,motorcycle,No violation of traffic lights,0.2
+430,bicycle,No violation of traffic lights,0.4
+431,car,No violation of traffic lights,3.203
+432,car,No violation of traffic lights,2.002
+433,motorcycle,No violation of traffic lights,4.304
+434,car,No violation of traffic lights,8.509
+435,car,No violation of traffic lights,3.804
+436,bicycle,yellow-light running,2.002
+437,bicycle,No violation of traffic lights,1.602
+438,car,No violation of traffic lights,4.605
+439,car,No violation of traffic lights,1.502
+440,bicycle,No violation of traffic lights,2.503
+441,motorcycle,red-light running,1.802
+442,motorcycle,No violation of traffic lights,1.602
+444,motorcycle,red-light running,2.302
+445,car,No violation of traffic lights,0.601
+446,car,No violation of traffic lights,0.601
+447,motorcycle,No violation of traffic lights,2.002
+448,motorcycle,red-light running,1.802
+449,motorcycle,No violation of traffic lights,9.309
+450,car,No violation of traffic lights,0.601
+451,car,No violation of traffic lights,6.106
+452,motorcycle,red-light running,7.608
+453,bicycle,red-light running,1.502
+454,motorcycle,red-light running,1.602
+455,car,No violation of traffic lights,1.802
+456,car,No violation of traffic lights,2.102
+457,car,No violation of traffic lights,0.601
+458,motorcycle,No violation of traffic lights,3.003
+459,car,No violation of traffic lights,4.605
+460,car,No violation of traffic lights,1.902
+461,car,No violation of traffic lights,1.401
+462,tricycle,red-light running,1.401
+463,motorcycle,red-light running,3.604
+464,tricycle,No violation of traffic lights,2.002
+465,tricycle,No violation of traffic lights,3.203
+466,car,yellow-light running,4.905
+467,motorcycle,No violation of traffic lights,4.505
+468,car,No violation of traffic lights,3.403
+469,car,No violation of traffic lights,3.203
+470,tricycle,No violation of traffic lights,3.103
+472,motorcycle,red-light running,4.505
+474,motorcycle,red-light running,1.902
+475,bicycle,red-light running,1.201
+476,tricycle,No violation of traffic lights,8.809
+477,bicycle,No violation of traffic lights,0.4
+478,motorcycle,No violation of traffic lights,0.4
+479,car,No violation of traffic lights,1.401
+480,car,No violation of traffic lights,0.501
+481,car,No violation of traffic lights,1.101
+482,car,No violation of traffic lights,8.709
+484,truck,No violation of traffic lights,2.102
+485,bicycle,No violation of traffic lights,3.403
+486,bicycle,red-light running,1.802
+488,car,No violation of traffic lights,9.409
+489,car,No violation of traffic lights,1.502
+490,car,No violation of traffic lights,2.402
+491,car,No violation of traffic lights,5.305
+492,bicycle,No violation of traffic lights,6.907
+493,bicycle,No violation of traffic lights,0.4
+494,car,No violation of traffic lights,0.501
+495,motorcycle,red-light running,2.402
+496,car,No violation of traffic lights,1.802
+497,bicycle,No violation of traffic lights,6.507
+498,bicycle,No violation of traffic lights,8.408
+500,motorcycle,red-light running,1.702
+501,car,No violation of traffic lights,0.901
+502,tricycle,No violation of traffic lights,-0.1
+503,car,No violation of traffic lights,0.4
+504,bicycle,No violation of traffic lights,0.601
+505,bicycle,No violation of traffic lights,-0.1
+506,car,No violation of traffic lights,1.101
+507,car,No violation of traffic lights,1.301
+508,motorcycle,No violation of traffic lights,4.304
+509,car,No violation of traffic lights,0.4
+510,car,No violation of traffic lights,0.501
+511,bicycle,No violation of traffic lights,5.205
+512,motorcycle,No violation of traffic lights,1.802
+513,tricycle,red-light running,0.701
+514,motorcycle,red-light running,4.204
+515,car,No violation of traffic lights,5.205
+516,car,No violation of traffic lights,0.701
+517,car,No violation of traffic lights,0.2
+518,motorcycle,red-light running,0.701
+519,car,No violation of traffic lights,1.301
+520,tricycle,red-light running,0.1
+521,car,No violation of traffic lights,3.804
+522,motorcycle,No violation of traffic lights,0.1
+523,car,No violation of traffic lights,0.601
+524,car,No violation of traffic lights,3.003
+525,motorcycle,No violation of traffic lights,4.404
+526,car,No violation of traffic lights,0.3
+527,motorcycle,No violation of traffic lights,0.3
+528,bicycle,No violation of traffic lights,0.701
+529,car,No violation of traffic lights,7.808
+530,car,No violation of traffic lights,1.902
+532,car,No violation of traffic lights,1.201
+533,car,No violation of traffic lights,1.301
+534,motorcycle,No violation of traffic lights,0.1
+535,motorcycle,No violation of traffic lights,1.702
+536,bicycle,red-light running,4.204
+537,car,No violation of traffic lights,6.106
+538,bicycle,red-light running,3.303
+539,bicycle,red-light running,2.803
+540,car,No violation of traffic lights,1.502
+541,motorcycle,No violation of traffic lights,6.507
+542,car,No violation of traffic lights,3.604
+543,car,No violation of traffic lights,5.405
+544,car,No violation of traffic lights,0.4
+546,motorcycle,No violation of traffic lights,3.604
+547,bicycle,No violation of traffic lights,2.803
+548,motorcycle,No violation of traffic lights,0.1
+549,motorcycle,red-light running,0.4
+551,car,red-light running,2.503
+552,car,No violation of traffic lights,4.805
+553,car,No violation of traffic lights,6.907
+554,bicycle,red-light running,1.001
+555,bicycle,No violation of traffic lights,1.001
+556,motorcycle,red-light running,0.3
+558,car,No violation of traffic lights,1.602
+559,car,No violation of traffic lights,1.802
+560,car,No violation of traffic lights,2.903
+561,motorcycle,No violation of traffic lights,3.704
+562,bicycle,No violation of traffic lights,-0.4
+563,car,No violation of traffic lights,1.502
+564,truck,No violation of traffic lights,1.502
+565,car,No violation of traffic lights,-0.4
+566,car,No violation of traffic lights,6.006
+569,car,No violation of traffic lights,2.903
+570,bicycle,No violation of traffic lights,1.001
+571,tricycle,red-light running,1.001
+572,motorcycle,No violation of traffic lights,6.406
+573,tricycle,No violation of traffic lights,6.006
+574,car,No violation of traffic lights,5.205
+575,motorcycle,No violation of traffic lights,3.003
+576,car,No violation of traffic lights,1.101
+577,bicycle,red-light running,1.101
+579,car,No violation of traffic lights,3.704
+581,car,No violation of traffic lights,2.402
+582,motorcycle,red-light running,2.402
+585,motorcycle,red-light running,6.206
+586,car,No violation of traffic lights,0.701
+587,bicycle,No violation of traffic lights,1.001
+589,car,No violation of traffic lights,1.101
+590,car,No violation of traffic lights,3.804
+591,car,No violation of traffic lights,-0.2
+592,car,No violation of traffic lights,5.606
+593,car,No violation of traffic lights,-0.2
+594,car,No violation of traffic lights,1.101
+595,car,No violation of traffic lights,0.701
+596,motorcycle,red-light running,3.103
+597,car,No violation of traffic lights,2.102
+598,car,No violation of traffic lights,1.001
+599,motorcycle,No violation of traffic lights,2.703
+600,motorcycle,No violation of traffic lights,1.001
+601,motorcycle,No violation of traffic lights,4.404
+602,car,yellow-light running,8.308
+603,motorcycle,No violation of traffic lights,3.604
+604,car,No violation of traffic lights,3.604
+605,car,No violation of traffic lights,4.404
