@@ -1,0 +1,9 @@
+,with_wrong_way,without_wrong_way,change_pct
+TTC: pairs with min TTC < 1 s,28.0,24.0,-14.3
+TTC: agents with any time < 1 s,51.0,43.0,-15.7
+TTC: total time < 1 s (agent-seconds),52.5,48.0,-8.6
+TTC: share of agents with any time < 1 s (%),7.8,7.28,-6.7
+PET: conflicts,895.0,674.0,-24.7
+PET: conflicts < 1.5 s,136.0,106.0,-22.1
+PET: share < 1.5 s (%),15.2,15.73,3.5
+PET: median (s),4.8,4.61,-4.0

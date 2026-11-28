@@ -32,14 +32,21 @@ METRIC = "time_below_1.0s"      # column of ttc_per_agent.csv: seconds spent bel
 THRESHOLD_LABEL = "1 s"         # only used in titles / labels
 
 # How to split the vehicles:
-#   "annotation"   -> meta_Signal_Violation_Behavior: no violation / red-light running / yellow-light running
+#   "own"          -> OUR labels (its_common.own_labels, from the v4 reconstruction): no violation / red / yellow
+#   "annotation"   -> SinD's original meta_Signal_Violation_Behavior (only for comparison with SinD!)
 #   "detected_red" -> signal_status == suspected_red_light_violation  vs  everything else
-GROUPING = "annotation"
+GROUPING = "own"
 
 DROP_LONG_STATIONARY = True     # drop vehicles that were (partly) excluded as parked by compute_ttc.py
 MIN_N_WARN = 10                 # groups with fewer vehicles are drawn faded/hatched (too few to trust)
 
+_THREE = {
+    "No violation of traffic lights": ("No violation", "#7f8c9b"),
+    "red-light running": ("Red-light running", "#d62728"),
+    "yellow-light running": ("Yellow-light running", "#e0a800"),
+}
 GROUPS = {
+    "own": _THREE,
     "annotation": {
         "No violation of traffic lights": ("No violation", "#7f8c9b"),
         "red-light running": ("Red-light running", "#d62728"),
@@ -71,7 +78,11 @@ def load():
         df = df[df["n_frames_excluded_stationary"] == 0]
         print(f"Dropped {n_drop} long-stationary (parked) vehicles")
 
-    if GROUPING == "annotation":
+    if GROUPING == "own":
+        from its_common import own_labels
+        df = df.merge(own_labels()[["track_id", "own_violation"]], on="track_id", how="left")
+        df["violation_key"] = df["own_violation"]
+    elif GROUPING == "annotation":
         df["violation_key"] = df["meta_Signal_Violation_Behavior"]
     else:
         df["violation_key"] = df["signal_status"].eq("suspected_red_light_violation")

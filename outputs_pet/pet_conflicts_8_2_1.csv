@@ -4,7 +4,7 @@ first_track_id,first_agent_type,first_violation,second_track_id,second_agent_typ
 4,motorcycle,red-light running,14,car,No violation of traffic lights,crossing,3.504,8.609,12.112,35.0,True
 4,motorcycle,red-light running,15,car,yellow-light running,crossing,4.404,7.407,11.812,132.0,True
 4,motorcycle,red-light running,16,car,yellow-light running,crossing,7.307,7.107,14.414,96.5,False
-4,motorcycle,red-light running,17,motorcycle,red-light running,crossing,2.402,9.91,12.312,144.0,False
+4,motorcycle,red-light running,17,motorcycle,No violation of traffic lights,crossing,2.402,9.91,12.312,144.0,False
 4,motorcycle,red-light running,18,car,No violation of traffic lights,crossing,9.309,5.405,14.715,34.2,False
 6,car,No violation of traffic lights,15,car,yellow-light running,crossing,9.51,3.303,12.813,148.7,False
 9,car,No violation of traffic lights,18,car,No violation of traffic lights,crossing,7.207,6.907,14.114,133.2,False
@@ -14,14 +14,14 @@ first_track_id,first_agent_type,first_violation,second_track_id,second_agent_typ
 16,car,yellow-light running,12,car,No violation of traffic lights,crossing,4.304,14.815,19.119,117.0,True
 19,car,No violation of traffic lights,12,car,No violation of traffic lights,crossing,2.202,18.519,20.721,167.3,True
 12,car,No violation of traffic lights,23,motorcycle,red-light running,crossing,8.909,20.721,29.63,91.0,False
-17,motorcycle,red-light running,14,car,No violation of traffic lights,crossing,1.602,12.312,13.914,151.5,True
+17,motorcycle,No violation of traffic lights,14,car,No violation of traffic lights,crossing,1.602,12.312,13.914,151.5,True
 14,car,No violation of traffic lights,18,car,No violation of traffic lights,crossing,9.81,11.411,21.221,90.0,True
 14,car,No violation of traffic lights,19,car,No violation of traffic lights,crossing,9.109,10.511,19.62,153.6,False
 15,car,yellow-light running,16,car,yellow-light running,crossing,1.001,12.913,13.914,141.1,True
 15,car,yellow-light running,18,car,No violation of traffic lights,crossing,7.508,13.213,20.721,90.0,True
 16,car,yellow-light running,18,car,No violation of traffic lights,crossing,6.907,14.214,21.121,104.6,True
 16,car,yellow-light running,19,car,No violation of traffic lights,crossing,6.807,12.813,19.62,152.8,True
-19,car,No violation of traffic lights,17,motorcycle,red-light running,crossing,0.801,17.117,17.918,149.0,True
+19,car,No violation of traffic lights,17,motorcycle,No violation of traffic lights,crossing,0.801,17.117,17.918,149.0,True
 19,car,No violation of traffic lights,18,car,No violation of traffic lights,crossing,3.203,19.019,22.222,153.9,True
 18,car,No violation of traffic lights,23,motorcycle,red-light running,crossing,6.406,22.723,29.129,91.0,True
 19,car,No violation of traffic lights,23,motorcycle,red-light running,crossing,8.609,19.52,28.128,127.7,False
@@ -41,41 +41,41 @@ first_track_id,first_agent_type,first_violation,second_track_id,second_agent_typ
 33,car,No violation of traffic lights,30,bicycle,red-light running,crossing,1.401,40.34,41.742,82.1,True
 33,car,No violation of traffic lights,31,bicycle,red-light running,crossing,2.202,40.44,42.643,80.1,True
 32,bicycle,No violation of traffic lights,37,motorcycle,No violation of traffic lights,crossing,6.206,43.043,49.249,171.2,False
-33,car,No violation of traffic lights,34,tricycle,No violation of traffic lights,crossing,5.205,40.841,46.046,91.6,True
+33,car,No violation of traffic lights,34,tricycle,red-light running,crossing,5.205,40.841,46.046,91.6,True
 33,car,No violation of traffic lights,36,car,No violation of traffic lights,crossing,8.809,41.341,50.15,90.0,False
 42,tricycle,No violation of traffic lights,35,car,No violation of traffic lights,crossing,7.307,74.374,81.682,108.3,True
-43,motorcycle,No violation of traffic lights,35,car,No violation of traffic lights,crossing,9.81,77.978,87.788,51.1,True
+43,motorcycle,red-light running,35,car,No violation of traffic lights,crossing,9.81,77.978,87.788,51.1,True
 44,car,yellow-light running,35,car,No violation of traffic lights,crossing,5.205,76.076,81.281,134.7,True
-45,motorcycle,red-light running,35,car,No violation of traffic lights,crossing,4.805,77.878,82.683,94.9,True
+45,motorcycle,No violation of traffic lights,35,car,No violation of traffic lights,crossing,4.805,77.878,82.683,94.9,True
 48,car,No violation of traffic lights,35,car,No violation of traffic lights,crossing,4.304,80.48,84.785,141.9,True
 53,car,No violation of traffic lights,35,car,No violation of traffic lights,crossing,1.101,84.184,85.285,136.1,True
 37,motorcycle,No violation of traffic lights,36,car,No violation of traffic lights,crossing,5.005,48.549,53.554,135.8,True
 37,motorcycle,No violation of traffic lights,39,car,No violation of traffic lights,crossing,0.501,62.462,62.963,49.9,True
 42,tricycle,No violation of traffic lights,40,car,No violation of traffic lights,crossing,9.61,74.875,84.484,91.3,True
-45,motorcycle,red-light running,40,car,No violation of traffic lights,crossing,6.907,78.378,85.285,82.0,True
+45,motorcycle,No violation of traffic lights,40,car,No violation of traffic lights,crossing,6.907,78.378,85.285,82.0,True
 52,motorcycle,No violation of traffic lights,40,car,No violation of traffic lights,crossing,7.708,81.381,89.089,152.1,True
 44,car,yellow-light running,41,motorcycle,No violation of traffic lights,crossing,5.606,71.471,77.077,153.2,True
-42,tricycle,No violation of traffic lights,43,motorcycle,No violation of traffic lights,crossing,6.306,72.272,78.579,86.8,True
+42,tricycle,No violation of traffic lights,43,motorcycle,red-light running,crossing,6.306,72.272,78.579,86.8,True
 42,tricycle,No violation of traffic lights,44,car,yellow-light running,crossing,0.4,74.174,74.575,108.9,True
 42,tricycle,No violation of traffic lights,48,car,No violation of traffic lights,crossing,6.406,73.674,80.08,73.5,True
 42,tricycle,No violation of traffic lights,49,car,No violation of traffic lights,crossing,2.102,78.178,80.28,35.4,True
 42,tricycle,No violation of traffic lights,56,motorcycle,No violation of traffic lights,crossing,5.706,78.879,84.585,25.4,False
-45,motorcycle,red-light running,43,motorcycle,No violation of traffic lights,crossing,2.903,76.076,78.979,93.2,True
-51,car,No violation of traffic lights,43,motorcycle,No violation of traffic lights,crossing,-0.4,80.981,80.581,98.6,True
-43,motorcycle,No violation of traffic lights,54,car,No violation of traffic lights,crossing,4.905,76.176,81.081,87.3,True
-44,car,yellow-light running,45,motorcycle,red-light running,crossing,1.802,75.475,77.277,134.8,True
+45,motorcycle,No violation of traffic lights,43,motorcycle,red-light running,crossing,2.903,76.076,78.979,93.2,True
+51,car,No violation of traffic lights,43,motorcycle,red-light running,crossing,-0.4,80.981,80.581,98.6,True
+43,motorcycle,red-light running,54,car,No violation of traffic lights,crossing,4.905,76.176,81.081,87.3,True
+44,car,yellow-light running,45,motorcycle,No violation of traffic lights,crossing,1.802,75.475,77.277,134.8,True
 44,car,yellow-light running,51,car,No violation of traffic lights,crossing,0.901,79.68,80.581,164.0,True
-45,motorcycle,red-light running,48,car,No violation of traffic lights,crossing,2.703,77.377,80.08,90.4,True
-45,motorcycle,red-light running,53,car,No violation of traffic lights,crossing,6.907,77.177,84.084,90.6,True
+45,motorcycle,No violation of traffic lights,48,car,No violation of traffic lights,crossing,2.703,77.377,80.08,90.4,True
+45,motorcycle,No violation of traffic lights,53,car,No violation of traffic lights,crossing,6.907,77.177,84.084,90.6,True
 46,motorcycle,No violation of traffic lights,55,motorcycle,red-light running,crossing,7.508,78.478,85.986,174.7,True
-63,bicycle,No violation of traffic lights,47,car,No violation of traffic lights,crossing,3.103,105.806,108.909,155.8,True
+63,bicycle,yellow-light running,47,car,No violation of traffic lights,crossing,3.103,105.806,108.909,155.8,True
 47,car,No violation of traffic lights,76,car,No violation of traffic lights,crossing,7.307,113.514,120.821,150.8,False
 61,car,No violation of traffic lights,50,bicycle,No violation of traffic lights,crossing,9.51,100.901,110.41,109.7,True
 50,bicycle,No violation of traffic lights,71,car,No violation of traffic lights,crossing,5.405,109.51,114.915,36.5,True
 54,car,No violation of traffic lights,55,motorcycle,red-light running,crossing,7.407,82.783,90.19,152.7,True
 55,motorcycle,red-light running,61,car,No violation of traffic lights,crossing,2.102,93.093,95.195,151.2,False
 60,car,No violation of traffic lights,57,motorcycle,red-light running,crossing,5.105,91.291,96.396,84.0,True
-57,motorcycle,red-light running,63,bicycle,No violation of traffic lights,crossing,5.405,97.097,102.503,113.2,True
+57,motorcycle,red-light running,63,bicycle,yellow-light running,crossing,5.405,97.097,102.503,113.2,True
 61,car,No violation of traffic lights,58,car,No violation of traffic lights,crossing,6.106,102.503,108.609,138.6,True
 59,car,No violation of traffic lights,62,motorcycle,red-light running,crossing,8.809,96.096,104.905,26.2,True
 59,car,No violation of traffic lights,67,bicycle,No violation of traffic lights,crossing,4.605,96.096,100.701,61.3,False
@@ -84,7 +84,7 @@ first_track_id,first_agent_type,first_violation,second_track_id,second_agent_typ
 60,car,No violation of traffic lights,62,motorcycle,red-light running,crossing,8.208,93.293,101.502,82.5,True
 61,car,No violation of traffic lights,62,motorcycle,red-light running,crossing,0.701,100.801,101.502,119.5,True
 61,car,No violation of traffic lights,65,car,No violation of traffic lights,crossing,8.509,102.503,111.011,139.5,False
-63,bicycle,No violation of traffic lights,66,motorcycle,red-light running,crossing,1.401,103.203,104.605,119.4,True
+63,bicycle,yellow-light running,66,motorcycle,red-light running,crossing,1.401,103.203,104.605,119.4,True
 65,car,No violation of traffic lights,77,motorcycle,No violation of traffic lights,crossing,9.409,111.812,121.221,25.7,False
 66,motorcycle,red-light running,69,car,No violation of traffic lights,crossing,9.51,100.701,110.21,25.0,True
 69,car,No violation of traffic lights,74,bicycle,No violation of traffic lights,crossing,4.605,111.912,116.517,29.8,True
@@ -107,14 +107,14 @@ first_track_id,first_agent_type,first_violation,second_track_id,second_agent_typ
 87,motorcycle,red-light running,90,bicycle,No violation of traffic lights,crossing,6.106,149.049,155.155,154.6,True
 87,motorcycle,red-light running,93,car,No violation of traffic lights,crossing,5.706,145.946,151.652,75.8,True
 87,motorcycle,red-light running,95,motorcycle,No violation of traffic lights,crossing,7.307,150.15,157.457,152.7,True
-94,bicycle,No violation of traffic lights,88,car,No violation of traffic lights,crossing,7.407,166.767,174.174,89.5,True
-96,bicycle,No violation of traffic lights,88,car,No violation of traffic lights,crossing,7.708,166.767,174.474,78.1,True
+94,bicycle,yellow-light running,88,car,No violation of traffic lights,crossing,7.407,166.767,174.174,89.5,True
+96,bicycle,yellow-light running,88,car,No violation of traffic lights,crossing,7.708,166.767,174.474,78.1,True
 88,car,No violation of traffic lights,97,tricycle,red-light running,crossing,4.505,174.875,179.379,89.7,True
 92,bicycle,red-light running,89,bicycle,No violation of traffic lights,crossing,0.801,152.052,152.853,131.2,True
 93,car,No violation of traffic lights,89,bicycle,No violation of traffic lights,crossing,4.104,152.152,156.256,145.3,True
 92,bicycle,red-light running,90,bicycle,No violation of traffic lights,crossing,1.201,152.953,154.154,126.8,True
 93,car,No violation of traffic lights,90,bicycle,No violation of traffic lights,crossing,5.806,153.954,159.76,46.8,True
-92,bicycle,red-light running,94,bicycle,No violation of traffic lights,crossing,8.408,153.554,161.962,132.1,True
+92,bicycle,red-light running,94,bicycle,yellow-light running,crossing,8.408,153.554,161.962,132.1,True
 92,bicycle,red-light running,95,motorcycle,No violation of traffic lights,crossing,3.203,154.054,157.257,136.0,True
 93,car,No violation of traffic lights,95,motorcycle,No violation of traffic lights,crossing,5.506,155.355,160.861,25.1,True
 97,tricycle,red-light running,99,bicycle,No violation of traffic lights,crossing,8.408,179.379,187.788,89.5,True
@@ -170,16 +170,16 @@ first_track_id,first_agent_type,first_violation,second_track_id,second_agent_typ
 133,car,No violation of traffic lights,135,bicycle,red-light running,crossing,8.609,245.045,253.654,116.1,True
 141,motorcycle,yellow-light running,134,car,No violation of traffic lights,crossing,6.707,255.856,262.563,123.2,True
 134,car,No violation of traffic lights,148,bicycle,No violation of traffic lights,crossing,7.207,266.366,273.574,112.9,True
-451,car,No violation of traffic lights,136,tricycle,No violation of traffic lights,crossing,8.709,880.581,889.289,30.7,True
-136,tricycle,No violation of traffic lights,456,car,No violation of traffic lights,crossing,2.102,891.992,894.094,35.7,True
+451,car,No violation of traffic lights,136,tricycle,red-light running,crossing,8.709,880.581,889.289,30.7,True
+136,tricycle,red-light running,456,car,No violation of traffic lights,crossing,2.102,891.992,894.094,35.7,True
 143,car,No violation of traffic lights,137,car,No violation of traffic lights,crossing,3.303,267.267,270.571,161.7,True
 145,car,No violation of traffic lights,137,car,No violation of traffic lights,crossing,1.802,269.469,271.271,159.4,True
 141,motorcycle,yellow-light running,139,car,No violation of traffic lights,crossing,5.606,254.755,260.36,116.2,True
 139,car,No violation of traffic lights,143,car,No violation of traffic lights,crossing,4.404,261.962,266.366,147.1,True
 139,car,No violation of traffic lights,145,car,No violation of traffic lights,crossing,6.206,262.262,268.468,146.9,True
 139,car,No violation of traffic lights,146,car,No violation of traffic lights,crossing,0.4,259.259,259.66,123.9,True
-150,car,No violation of traffic lights,140,car,No violation of traffic lights,crossing,1.602,289.59,291.191,152.7,True
-140,car,No violation of traffic lights,157,motorcycle,red-light running,crossing,6.907,291.792,298.699,90.0,True
+150,car,No violation of traffic lights,140,car,red-light running,crossing,1.602,289.59,291.191,152.7,True
+140,car,red-light running,157,motorcycle,red-light running,crossing,6.907,291.792,298.699,90.0,True
 141,motorcycle,yellow-light running,144,car,No violation of traffic lights,crossing,8.408,254.855,263.263,118.3,True
 148,bicycle,No violation of traffic lights,142,motorcycle,red-light running,crossing,2.803,277.077,279.88,90.4,True
 142,motorcycle,red-light running,150,car,No violation of traffic lights,crossing,5.606,283.684,289.289,136.1,True
@@ -238,8 +238,8 @@ first_track_id,first_agent_type,first_violation,second_track_id,second_agent_typ
 183,car,No violation of traffic lights,190,car,No violation of traffic lights,crossing,5.806,360.36,366.166,148.4,True
 184,motorcycle,No violation of traffic lights,186,car,No violation of traffic lights,crossing,1.001,361.461,362.462,52.8,True
 184,motorcycle,No violation of traffic lights,189,car,No violation of traffic lights,crossing,4.004,363.063,367.067,28.4,True
-188,bicycle,No violation of traffic lights,200,bicycle,red-light running,crossing,8.408,380.881,389.289,162.8,True
-188,bicycle,No violation of traffic lights,202,car,No violation of traffic lights,crossing,2.402,387.788,390.19,62.8,True
+188,bicycle,red-light running,200,bicycle,red-light running,crossing,8.408,380.881,389.289,162.8,True
+188,bicycle,red-light running,202,car,No violation of traffic lights,crossing,2.402,387.788,390.19,62.8,True
 190,car,No violation of traffic lights,191,bus,No violation of traffic lights,crossing,7.307,368.569,375.876,26.4,False
 191,bus,No violation of traffic lights,196,car,No violation of traffic lights,crossing,7.708,379.88,387.588,33.7,False
 192,car,yellow-light running,194,motorcycle,red-light running,crossing,7.708,371.972,379.68,32.0,True
@@ -342,7 +342,7 @@ first_track_id,first_agent_type,first_violation,second_track_id,second_agent_typ
 243,motorcycle,red-light running,260,bicycle,No violation of traffic lights,crossing,9.109,492.292,501.401,164.2,True
 243,motorcycle,red-light running,262,car,No violation of traffic lights,crossing,0.4,501.001,501.401,56.0,True
 249,motorcycle,red-light running,245,bicycle,No violation of traffic lights,crossing,2.002,480.681,482.683,60.0,True
-245,bicycle,No violation of traffic lights,254,bicycle,red-light running,crossing,4.204,482.082,486.286,48.8,True
+245,bicycle,No violation of traffic lights,254,bicycle,No violation of traffic lights,crossing,4.204,482.082,486.286,48.8,True
 245,bicycle,No violation of traffic lights,256,bicycle,No violation of traffic lights,crossing,6.206,483.283,489.489,73.7,False
 247,car,No violation of traffic lights,249,motorcycle,red-light running,crossing,4.905,480.681,485.586,123.1,True
 248,car,No violation of traffic lights,258,motorcycle,No violation of traffic lights,crossing,7.007,481.782,488.789,63.3,False
@@ -353,10 +353,10 @@ first_track_id,first_agent_type,first_violation,second_track_id,second_agent_typ
 251,car,No violation of traffic lights,255,bicycle,No violation of traffic lights,crossing,2.903,496.897,499.8,123.8,True
 257,tricycle,No violation of traffic lights,251,car,No violation of traffic lights,crossing,4.905,492.993,497.898,149.8,True
 251,car,No violation of traffic lights,260,bicycle,No violation of traffic lights,crossing,6.707,502.402,509.109,77.1,True
-252,car,No violation of traffic lights,254,bicycle,red-light running,crossing,1.602,490.29,491.892,34.3,True
-253,motorcycle,No violation of traffic lights,254,bicycle,red-light running,crossing,6.907,487.788,494.695,117.2,True
-254,bicycle,red-light running,260,bicycle,No violation of traffic lights,crossing,8.208,494.895,503.103,162.5,True
-254,bicycle,red-light running,262,car,No violation of traffic lights,crossing,0.501,501.502,502.002,46.7,True
+252,car,No violation of traffic lights,254,bicycle,No violation of traffic lights,crossing,1.602,490.29,491.892,34.3,True
+253,motorcycle,No violation of traffic lights,254,bicycle,No violation of traffic lights,crossing,6.907,487.788,494.695,117.2,True
+254,bicycle,No violation of traffic lights,260,bicycle,No violation of traffic lights,crossing,8.208,494.895,503.103,162.5,True
+254,bicycle,No violation of traffic lights,262,car,No violation of traffic lights,crossing,0.501,501.502,502.002,46.7,True
 257,tricycle,No violation of traffic lights,255,bicycle,No violation of traffic lights,crossing,7.107,494.695,501.802,38.2,True
 259,car,No violation of traffic lights,255,bicycle,No violation of traffic lights,crossing,0.801,497.197,497.998,141.4,True
 255,bicycle,No violation of traffic lights,261,motorcycle,No violation of traffic lights,crossing,1.301,499.299,500.601,142.0,True
@@ -373,11 +373,11 @@ first_track_id,first_agent_type,first_violation,second_track_id,second_agent_typ
 270,tricycle,No violation of traffic lights,275,motorcycle,red-light running,crossing,5.005,545.546,550.551,109.9,True
 270,tricycle,No violation of traffic lights,277,bicycle,red-light running,crossing,5.105,546.647,551.752,102.7,True
 280,car,No violation of traffic lights,270,tricycle,No violation of traffic lights,crossing,4.204,550.551,554.755,103.8,True
-270,tricycle,No violation of traffic lights,283,motorcycle,No violation of traffic lights,crossing,5.606,548.048,553.654,96.9,True
+270,tricycle,No violation of traffic lights,283,motorcycle,red-light running,crossing,5.606,548.048,553.654,96.9,True
 276,bicycle,No violation of traffic lights,271,car,No violation of traffic lights,crossing,7.207,553.153,560.36,89.5,True
 278,car,No violation of traffic lights,271,car,No violation of traffic lights,crossing,9.009,550.15,559.159,142.7,True
 281,car,No violation of traffic lights,271,car,No violation of traffic lights,crossing,9.91,551.852,561.762,90.0,True
-271,car,No violation of traffic lights,285,motorcycle,red-light running,crossing,1.301,559.359,560.661,155.8,True
+271,car,No violation of traffic lights,285,motorcycle,yellow-light running,crossing,1.301,559.359,560.661,155.8,True
 279,motorcycle,red-light running,272,car,No violation of traffic lights,crossing,3.804,557.157,560.961,149.9,True
 281,car,No violation of traffic lights,272,car,No violation of traffic lights,crossing,7.908,552.452,560.36,90.0,True
 273,bicycle,No violation of traffic lights,274,bus,No violation of traffic lights,crossing,1.702,543.343,545.045,133.0,True
@@ -389,22 +389,22 @@ first_track_id,first_agent_type,first_violation,second_track_id,second_agent_typ
 281,car,No violation of traffic lights,275,motorcycle,red-light running,crossing,1.101,553.053,554.154,90.6,True
 278,car,No violation of traffic lights,276,bicycle,No violation of traffic lights,crossing,2.402,549.349,551.752,132.7,True
 276,bicycle,No violation of traffic lights,279,motorcycle,red-light running,crossing,2.002,552.252,554.254,128.0,True
-276,bicycle,No violation of traffic lights,283,motorcycle,No violation of traffic lights,crossing,7.107,549.95,557.057,93.4,True
+276,bicycle,No violation of traffic lights,283,motorcycle,red-light running,crossing,7.107,549.95,557.057,93.4,True
 276,bicycle,No violation of traffic lights,284,bicycle,No violation of traffic lights,crossing,-0.3,558.959,558.659,32.1,True
-276,bicycle,No violation of traffic lights,285,motorcycle,red-light running,crossing,1.101,555.255,556.356,123.4,True
+276,bicycle,No violation of traffic lights,285,motorcycle,yellow-light running,crossing,1.101,555.255,556.356,123.4,True
 276,bicycle,No violation of traffic lights,286,motorcycle,No violation of traffic lights,crossing,1.101,558.759,559.86,29.5,True
 276,bicycle,No violation of traffic lights,288,motorcycle,No violation of traffic lights,crossing,4.204,558.058,562.262,53.8,True
 276,bicycle,No violation of traffic lights,291,tricycle,red-light running,crossing,6.507,560.561,567.067,174.2,False
 277,bicycle,red-light running,279,motorcycle,red-light running,crossing,0.701,557.057,557.758,110.9,True
 281,car,No violation of traffic lights,277,bicycle,red-light running,crossing,2.903,552.853,555.756,85.2,True
 278,car,No violation of traffic lights,279,motorcycle,red-light running,crossing,3.504,549.65,553.153,108.4,True
-283,motorcycle,No violation of traffic lights,279,motorcycle,red-light running,crossing,1.101,556.056,557.157,132.9,True
-279,motorcycle,red-light running,285,motorcycle,red-light running,crossing,7.207,551.952,559.159,120.5,True
+283,motorcycle,red-light running,279,motorcycle,red-light running,crossing,1.101,556.056,557.157,132.9,True
+279,motorcycle,red-light running,285,motorcycle,yellow-light running,crossing,7.207,551.952,559.159,120.5,True
 279,motorcycle,red-light running,287,bicycle,No violation of traffic lights,crossing,4.805,558.559,563.363,104.6,True
-281,car,No violation of traffic lights,283,motorcycle,No violation of traffic lights,crossing,2.603,552.653,555.255,90.1,True
+281,car,No violation of traffic lights,283,motorcycle,red-light running,crossing,2.603,552.653,555.255,90.1,True
 284,bicycle,No violation of traffic lights,288,motorcycle,No violation of traffic lights,crossing,-0.1,559.159,559.059,86.0,True
 284,bicycle,No violation of traffic lights,291,tricycle,red-light running,crossing,8.208,560.26,568.468,152.5,False
-285,motorcycle,red-light running,289,motorcycle,No violation of traffic lights,crossing,6.707,560.761,567.467,162.9,True
+285,motorcycle,yellow-light running,289,motorcycle,No violation of traffic lights,crossing,6.707,560.761,567.467,162.9,True
 286,motorcycle,No violation of traffic lights,291,tricycle,red-light running,crossing,7.508,561.461,568.969,151.1,False
 288,motorcycle,No violation of traffic lights,291,tricycle,red-light running,crossing,7.107,562.863,569.97,138.2,False
 289,motorcycle,No violation of traffic lights,291,tricycle,red-light running,crossing,8.108,568.068,576.176,175.9,True
@@ -446,7 +446,7 @@ first_track_id,first_agent_type,first_violation,second_track_id,second_agent_typ
 317,motorcycle,No violation of traffic lights,320,motorcycle,red-light running,crossing,7.708,623.524,631.231,92.4,True
 318,car,No violation of traffic lights,320,motorcycle,red-light running,crossing,8.809,626.326,635.135,27.9,True
 318,car,No violation of traffic lights,324,motorcycle,No violation of traffic lights,crossing,2.603,623.724,626.326,124.0,True
-330,motorcycle,No violation of traffic lights,319,car,No violation of traffic lights,crossing,7.107,642.442,649.55,90.0,True
+330,motorcycle,yellow-light running,319,car,No violation of traffic lights,crossing,7.107,642.442,649.55,90.0,True
 331,motorcycle,red-light running,319,car,No violation of traffic lights,crossing,7.708,643.944,651.652,137.5,True
 319,car,No violation of traffic lights,338,car,No violation of traffic lights,crossing,5.105,652.452,657.558,151.5,True
 321,car,No violation of traffic lights,320,motorcycle,red-light running,crossing,4.905,627.928,632.833,93.0,True
@@ -456,10 +456,10 @@ first_track_id,first_agent_type,first_violation,second_track_id,second_agent_typ
 320,motorcycle,red-light running,331,motorcycle,red-light running,crossing,9.51,634.735,644.244,136.0,False
 323,car,No violation of traffic lights,325,bicycle,red-light running,crossing,6.707,630.531,637.237,95.1,True
 327,car,No violation of traffic lights,325,bicycle,red-light running,crossing,0.4,638.238,638.639,91.5,True
-325,bicycle,red-light running,330,motorcycle,No violation of traffic lights,crossing,4.705,637.938,642.643,94.1,True
+325,bicycle,red-light running,330,motorcycle,yellow-light running,crossing,4.705,637.938,642.643,94.1,True
 325,bicycle,red-light running,331,motorcycle,red-light running,crossing,3.103,641.341,644.444,123.2,True
 326,car,No violation of traffic lights,331,motorcycle,red-light running,crossing,8.008,633.333,641.341,37.5,False
-330,motorcycle,No violation of traffic lights,329,car,No violation of traffic lights,crossing,7.608,641.842,649.449,89.4,True
+330,motorcycle,yellow-light running,329,car,No violation of traffic lights,crossing,7.608,641.842,649.449,89.4,True
 331,motorcycle,red-light running,329,car,No violation of traffic lights,crossing,3.403,642.643,646.046,29.9,True
 329,car,No violation of traffic lights,336,car,No violation of traffic lights,crossing,5.506,650.35,655.856,149.0,False
 331,motorcycle,red-light running,333,car,No violation of traffic lights,crossing,7.708,642.643,650.35,30.3,True
@@ -484,13 +484,13 @@ first_track_id,first_agent_type,first_violation,second_track_id,second_agent_typ
 344,bicycle,red-light running,353,car,No violation of traffic lights,crossing,9.209,680.28,689.489,123.2,True
 344,bicycle,red-light running,354,bicycle,red-light running,crossing,7.007,681.381,688.388,84.8,True
 348,motorcycle,No violation of traffic lights,346,bicycle,No violation of traffic lights,crossing,5.506,669.77,675.275,26.6,True
-346,bicycle,No violation of traffic lights,350,motorcycle,No violation of traffic lights,crossing,1.401,673.373,674.775,102.4,True
-347,motorcycle,No violation of traffic lights,350,motorcycle,No violation of traffic lights,crossing,8.609,668.468,677.077,87.1,True
+346,bicycle,No violation of traffic lights,350,motorcycle,red-light running,crossing,1.401,673.373,674.775,102.4,True
+347,motorcycle,No violation of traffic lights,350,motorcycle,red-light running,crossing,8.609,668.468,677.077,87.1,True
 347,motorcycle,No violation of traffic lights,352,car,No violation of traffic lights,crossing,7.307,670.671,677.978,122.0,True
-348,motorcycle,No violation of traffic lights,350,motorcycle,No violation of traffic lights,crossing,0.2,667.367,667.568,125.1,True
+348,motorcycle,No violation of traffic lights,350,motorcycle,red-light running,crossing,0.2,667.367,667.568,125.1,True
 352,car,No violation of traffic lights,349,car,No violation of traffic lights,crossing,4.304,678.879,683.183,159.7,True
-350,motorcycle,No violation of traffic lights,352,car,No violation of traffic lights,crossing,2.102,676.977,679.079,127.9,True
-350,motorcycle,No violation of traffic lights,356,car,No violation of traffic lights,crossing,6.907,675.475,682.382,130.9,False
+350,motorcycle,red-light running,352,car,No violation of traffic lights,crossing,2.102,676.977,679.079,127.9,True
+350,motorcycle,red-light running,356,car,No violation of traffic lights,crossing,6.907,675.475,682.382,130.9,False
 351,car,No violation of traffic lights,354,bicycle,red-light running,crossing,6.406,684.985,691.391,120.8,True
 351,car,No violation of traffic lights,355,car,No violation of traffic lights,crossing,0.601,687.588,688.188,30.0,True
 351,car,No violation of traffic lights,358,car,No violation of traffic lights,crossing,2.603,687.588,690.19,30.1,True
@@ -509,7 +509,7 @@ first_track_id,first_agent_type,first_violation,second_track_id,second_agent_typ
 361,motorcycle,red-light running,362,motorcycle,No violation of traffic lights,crossing,8.509,695.596,704.104,127.1,True
 363,car,No violation of traffic lights,361,motorcycle,red-light running,crossing,3.804,695.796,699.6,147.2,True
 361,motorcycle,red-light running,364,car,No violation of traffic lights,crossing,1.702,702.402,704.104,85.9,True
-361,motorcycle,red-light running,368,car,red-light running,crossing,1.201,700.501,701.702,145.9,True
+361,motorcycle,red-light running,368,car,yellow-light running,crossing,1.201,700.501,701.702,145.9,True
 361,motorcycle,red-light running,370,bicycle,No violation of traffic lights,crossing,5.405,702.402,707.808,28.1,True
 362,motorcycle,No violation of traffic lights,364,car,No violation of traffic lights,crossing,3.303,704.104,707.407,123.6,True
 365,car,No violation of traffic lights,362,motorcycle,No violation of traffic lights,crossing,1.802,702.202,704.004,32.7,True
@@ -520,13 +520,13 @@ first_track_id,first_agent_type,first_violation,second_track_id,second_agent_typ
 362,motorcycle,No violation of traffic lights,375,car,No violation of traffic lights,crossing,9.109,703.704,712.813,125.6,False
 363,car,No violation of traffic lights,372,car,No violation of traffic lights,crossing,6.106,701.702,707.808,129.1,False
 363,car,No violation of traffic lights,374,car,No violation of traffic lights,crossing,4.204,704.004,708.208,30.9,False
-368,car,red-light running,364,car,No violation of traffic lights,crossing,6.306,704.204,710.511,123.1,True
+368,car,yellow-light running,364,car,No violation of traffic lights,crossing,6.306,704.204,710.511,123.1,True
 364,car,No violation of traffic lights,370,bicycle,No violation of traffic lights,crossing,0.2,715.015,715.215,47.7,True
 364,car,No violation of traffic lights,378,car,No violation of traffic lights,crossing,8.509,709.109,717.618,156.2,True
-368,car,red-light running,370,bicycle,No violation of traffic lights,crossing,8.308,702.903,711.211,134.0,True
-368,car,red-light running,372,car,No violation of traffic lights,crossing,0.801,706.507,707.307,130.5,True
-368,car,red-light running,374,car,No violation of traffic lights,crossing,0.4,707.808,708.208,27.7,False
-368,car,red-light running,378,car,No violation of traffic lights,crossing,7.908,706.406,714.314,140.6,False
+368,car,yellow-light running,370,bicycle,No violation of traffic lights,crossing,8.308,702.903,711.211,134.0,True
+368,car,yellow-light running,372,car,No violation of traffic lights,crossing,0.801,706.507,707.307,130.5,True
+368,car,yellow-light running,374,car,No violation of traffic lights,crossing,0.4,707.808,708.208,27.7,False
+368,car,yellow-light running,378,car,No violation of traffic lights,crossing,7.908,706.406,714.314,140.6,False
 374,car,No violation of traffic lights,369,truck,No violation of traffic lights,crossing,2.302,739.74,742.042,157.5,True
 385,car,yellow-light running,369,truck,No violation of traffic lights,crossing,4.004,735.536,739.54,136.6,True
 369,truck,No violation of traffic lights,388,motorcycle,red-light running,crossing,9.309,740.34,749.65,89.8,True
@@ -541,7 +541,7 @@ first_track_id,first_agent_type,first_violation,second_track_id,second_agent_typ
 377,car,No violation of traffic lights,378,car,No violation of traffic lights,crossing,0.801,716.817,717.618,158.6,True
 379,motorcycle,No violation of traffic lights,381,car,No violation of traffic lights,crossing,4.705,725.125,729.83,173.4,True
 381,car,No violation of traffic lights,386,bicycle,No violation of traffic lights,crossing,4.004,731.632,735.636,169.6,True
-382,car,No violation of traffic lights,383,motorcycle,No violation of traffic lights,crossing,4.404,733.634,738.038,34.6,True
+382,car,yellow-light running,383,motorcycle,No violation of traffic lights,crossing,4.404,733.634,738.038,34.6,True
 385,car,yellow-light running,383,motorcycle,No violation of traffic lights,crossing,2.002,734.334,736.336,118.5,True
 384,car,No violation of traffic lights,387,car,No violation of traffic lights,crossing,6.106,738.338,744.444,138.2,True
 384,car,No violation of traffic lights,388,motorcycle,red-light running,crossing,8.509,738.739,747.247,67.8,True
@@ -577,7 +577,7 @@ first_track_id,first_agent_type,first_violation,second_track_id,second_agent_typ
 407,tricycle,No violation of traffic lights,409,car,No violation of traffic lights,crossing,0.3,786.286,786.587,135.6,True
 546,motorcycle,No violation of traffic lights,410,motorcycle,No violation of traffic lights,crossing,7.307,1060.961,1068.268,133.8,True
 547,bicycle,No violation of traffic lights,410,motorcycle,No violation of traffic lights,crossing,5.506,1063.664,1069.169,90.0,True
-549,motorcycle,red-light running,410,motorcycle,No violation of traffic lights,crossing,5.606,1068.669,1074.274,80.0,True
+549,motorcycle,No violation of traffic lights,410,motorcycle,No violation of traffic lights,crossing,5.606,1068.669,1074.274,80.0,True
 410,motorcycle,No violation of traffic lights,554,bicycle,red-light running,crossing,4.204,1075.075,1079.279,77.7,True
 556,motorcycle,red-light running,410,motorcycle,No violation of traffic lights,crossing,0.3,1072.873,1073.173,77.8,True
 410,motorcycle,No violation of traffic lights,558,car,No violation of traffic lights,crossing,9.309,1073.373,1082.683,133.7,False
@@ -586,8 +586,8 @@ first_track_id,first_agent_type,first_violation,second_track_id,second_agent_typ
 412,car,No violation of traffic lights,416,bicycle,red-light running,crossing,3.904,811.612,815.516,30.3,True
 413,car,No violation of traffic lights,416,bicycle,red-light running,crossing,7.508,799.299,806.807,34.5,False
 414,motorcycle,No violation of traffic lights,416,bicycle,red-light running,crossing,9.91,804.104,814.014,85.4,True
-415,car,No violation of traffic lights,420,bicycle,No violation of traffic lights,crossing,9.409,833.333,842.743,32.5,True
-415,car,No violation of traffic lights,421,bicycle,No violation of traffic lights,crossing,6.707,833.333,840.04,26.2,True
+415,car,No violation of traffic lights,420,bicycle,red-light running,crossing,9.409,833.333,842.743,32.5,True
+415,car,No violation of traffic lights,421,bicycle,red-light running,crossing,6.707,833.333,840.04,26.2,True
 415,car,No violation of traffic lights,422,bicycle,yellow-light running,crossing,2.202,829.73,831.932,90.1,True
 415,car,No violation of traffic lights,423,bicycle,red-light running,crossing,1.301,831.932,833.233,72.8,True
 424,motorcycle,yellow-light running,415,car,No violation of traffic lights,crossing,6.807,826.126,832.933,26.5,True
@@ -600,12 +600,12 @@ first_track_id,first_agent_type,first_violation,second_track_id,second_agent_typ
 417,bicycle,red-light running,431,car,No violation of traffic lights,crossing,7.307,839.239,846.547,127.2,True
 418,car,No violation of traffic lights,424,motorcycle,yellow-light running,crossing,8.909,817.117,826.026,37.2,False
 419,tricycle,No violation of traffic lights,424,motorcycle,yellow-light running,crossing,4.104,818.118,822.222,159.5,True
-429,motorcycle,No violation of traffic lights,420,bicycle,No violation of traffic lights,crossing,6.807,829.83,836.637,155.9,True
-420,bicycle,No violation of traffic lights,436,bicycle,yellow-light running,crossing,8.509,841.642,850.15,169.5,False
-421,bicycle,No violation of traffic lights,422,bicycle,yellow-light running,crossing,3.203,830.631,833.834,91.4,True
-423,bicycle,red-light running,421,bicycle,No violation of traffic lights,crossing,2.002,835.435,837.437,84.0,True
-429,motorcycle,No violation of traffic lights,421,bicycle,No violation of traffic lights,crossing,8.408,829.329,837.738,176.5,True
-421,bicycle,No violation of traffic lights,436,bicycle,yellow-light running,crossing,2.803,845.145,847.948,172.0,False
+429,motorcycle,No violation of traffic lights,420,bicycle,red-light running,crossing,6.807,829.83,836.637,155.9,True
+420,bicycle,red-light running,436,bicycle,yellow-light running,crossing,8.509,841.642,850.15,169.5,False
+421,bicycle,red-light running,422,bicycle,yellow-light running,crossing,3.203,830.631,833.834,91.4,True
+423,bicycle,red-light running,421,bicycle,red-light running,crossing,2.002,835.435,837.437,84.0,True
+429,motorcycle,No violation of traffic lights,421,bicycle,red-light running,crossing,8.408,829.329,837.738,176.5,True
+421,bicycle,red-light running,436,bicycle,yellow-light running,crossing,2.803,845.145,847.948,172.0,False
 426,bicycle,No violation of traffic lights,422,bicycle,yellow-light running,crossing,0.2,828.028,828.228,76.0,True
 427,car,No violation of traffic lights,422,bicycle,yellow-light running,crossing,2.703,832.633,835.335,50.8,True
 422,bicycle,yellow-light running,428,motorcycle,No violation of traffic lights,crossing,4.805,825.726,830.531,143.9,True
@@ -682,8 +682,8 @@ first_track_id,first_agent_type,first_violation,second_track_id,second_agent_typ
 462,tricycle,red-light running,466,car,yellow-light running,crossing,5.005,906.807,911.812,90.0,True
 463,motorcycle,red-light running,466,car,yellow-light running,crossing,7.007,905.706,912.713,90.0,True
 463,motorcycle,red-light running,467,motorcycle,No violation of traffic lights,crossing,9.009,902.002,911.011,32.1,True
-466,car,yellow-light running,465,tricycle,No violation of traffic lights,crossing,4.905,913.313,918.218,92.7,True
-465,tricycle,No violation of traffic lights,470,tricycle,No violation of traffic lights,crossing,3.203,921.221,924.424,110.2,True
+466,car,yellow-light running,465,tricycle,red-light running,crossing,4.905,913.313,918.218,92.7,True
+465,tricycle,red-light running,470,tricycle,No violation of traffic lights,crossing,3.203,921.221,924.424,110.2,True
 466,car,yellow-light running,472,motorcycle,red-light running,crossing,8.308,914.414,922.723,160.7,False
 467,motorcycle,No violation of traffic lights,472,motorcycle,red-light running,crossing,4.505,918.819,923.323,173.3,False
 468,car,No violation of traffic lights,485,bicycle,No violation of traffic lights,crossing,3.403,953.854,957.257,139.6,True
@@ -804,7 +804,7 @@ first_track_id,first_agent_type,first_violation,second_track_id,second_agent_typ
 534,motorcycle,No violation of traffic lights,539,bicycle,red-light running,crossing,5.005,1052.352,1057.357,91.4,True
 534,motorcycle,No violation of traffic lights,544,car,No violation of traffic lights,crossing,3.103,1050.15,1053.253,120.4,True
 534,motorcycle,No violation of traffic lights,548,motorcycle,No violation of traffic lights,crossing,0.1,1056.356,1056.456,112.1,True
-534,motorcycle,No violation of traffic lights,549,motorcycle,red-light running,crossing,5.706,1051.952,1057.658,31.0,False
+534,motorcycle,No violation of traffic lights,549,motorcycle,No violation of traffic lights,crossing,5.706,1051.952,1057.658,31.0,False
 534,motorcycle,No violation of traffic lights,552,car,No violation of traffic lights,crossing,6.507,1056.356,1062.863,94.1,False
 535,motorcycle,No violation of traffic lights,541,motorcycle,No violation of traffic lights,crossing,6.507,1040.541,1047.047,80.8,False
 546,motorcycle,No violation of traffic lights,536,bicycle,red-light running,crossing,5.706,1059.76,1065.465,134.7,True
@@ -817,20 +817,20 @@ first_track_id,first_agent_type,first_violation,second_track_id,second_agent_typ
 539,bicycle,red-light running,548,motorcycle,No violation of traffic lights,crossing,3.303,1059.86,1063.163,96.8,True
 547,bicycle,No violation of traffic lights,540,car,No violation of traffic lights,crossing,8.108,1062.362,1070.47,91.1,True
 548,motorcycle,No violation of traffic lights,540,car,No violation of traffic lights,crossing,5.205,1063.163,1068.368,76.5,True
-540,car,No violation of traffic lights,549,motorcycle,red-light running,crossing,1.502,1068.669,1070.17,89.3,True
+540,car,No violation of traffic lights,549,motorcycle,No violation of traffic lights,crossing,1.502,1068.669,1070.17,89.3,True
 540,car,No violation of traffic lights,556,motorcycle,red-light running,crossing,4.204,1069.369,1073.574,96.7,True
 542,car,No violation of traffic lights,546,motorcycle,No violation of traffic lights,crossing,3.604,1054.354,1057.958,163.9,True
-544,car,No violation of traffic lights,549,motorcycle,red-light running,crossing,0.4,1057.257,1057.658,123.9,True
+544,car,No violation of traffic lights,549,motorcycle,No violation of traffic lights,crossing,0.4,1057.257,1057.658,123.9,True
 544,car,No violation of traffic lights,552,car,No violation of traffic lights,crossing,5.706,1057.157,1062.863,139.6,False
 546,motorcycle,No violation of traffic lights,547,bicycle,No violation of traffic lights,crossing,3.604,1060.16,1063.764,139.7,True
 547,bicycle,No violation of traffic lights,551,car,red-light running,crossing,8.609,1061.461,1070.07,89.0,True
 548,motorcycle,No violation of traffic lights,551,car,red-light running,crossing,2.503,1063.864,1066.366,78.2,True
 548,motorcycle,No violation of traffic lights,556,motorcycle,red-light running,crossing,6.607,1067.267,1073.874,116.6,True
-551,car,red-light running,549,motorcycle,red-light running,crossing,4.905,1066.867,1071.772,87.7,True
-549,motorcycle,red-light running,555,bicycle,No violation of traffic lights,crossing,8.709,1068.869,1077.578,79.7,True
-549,motorcycle,red-light running,558,car,No violation of traffic lights,crossing,9.91,1070.871,1080.781,32.1,True
-549,motorcycle,red-light running,559,car,No violation of traffic lights,crossing,8.208,1075.776,1083.984,124.1,False
-549,motorcycle,red-light running,561,motorcycle,No violation of traffic lights,crossing,3.704,1079.279,1082.983,65.6,False
+551,car,red-light running,549,motorcycle,No violation of traffic lights,crossing,4.905,1066.867,1071.772,87.7,True
+549,motorcycle,No violation of traffic lights,555,bicycle,No violation of traffic lights,crossing,8.709,1068.869,1077.578,79.7,True
+549,motorcycle,No violation of traffic lights,558,car,No violation of traffic lights,crossing,9.91,1070.871,1080.781,32.1,True
+549,motorcycle,No violation of traffic lights,559,car,No violation of traffic lights,crossing,8.208,1075.776,1083.984,124.1,False
+549,motorcycle,No violation of traffic lights,561,motorcycle,red-light running,crossing,3.704,1079.279,1082.983,65.6,False
 551,car,red-light running,556,motorcycle,red-light running,crossing,6.306,1068.068,1074.374,113.6,True
 552,car,No violation of traffic lights,564,truck,No violation of traffic lights,crossing,6.807,1101.401,1108.208,127.0,True
 565,car,No violation of traffic lights,552,car,No violation of traffic lights,crossing,7.608,1094.394,1102.002,112.5,True
@@ -848,9 +848,9 @@ first_track_id,first_agent_type,first_violation,second_track_id,second_agent_typ
 556,motorcycle,red-light running,563,car,No violation of traffic lights,crossing,6.106,1078.779,1084.885,160.2,False
 559,car,No violation of traffic lights,562,bicycle,No violation of traffic lights,crossing,1.802,1083.884,1085.686,27.3,True
 560,car,No violation of traffic lights,564,truck,No violation of traffic lights,crossing,2.903,1103.403,1106.306,146.5,True
-561,motorcycle,No violation of traffic lights,564,truck,No violation of traffic lights,crossing,8.408,1101.602,1110.01,171.5,True
-565,car,No violation of traffic lights,561,motorcycle,No violation of traffic lights,crossing,7.808,1094.394,1102.202,134.7,True
-561,motorcycle,No violation of traffic lights,569,car,No violation of traffic lights,crossing,5.105,1097.698,1102.803,29.8,True
+561,motorcycle,red-light running,564,truck,No violation of traffic lights,crossing,8.408,1101.602,1110.01,171.5,True
+565,car,No violation of traffic lights,561,motorcycle,red-light running,crossing,7.808,1094.394,1102.202,134.7,True
+561,motorcycle,red-light running,569,car,No violation of traffic lights,crossing,5.105,1097.698,1102.803,29.8,True
 562,bicycle,No violation of traffic lights,565,car,No violation of traffic lights,crossing,-0.4,1088.188,1087.788,30.0,True
 562,bicycle,No violation of traffic lights,566,car,No violation of traffic lights,crossing,6.006,1093.093,1099.099,89.1,True
 563,car,No violation of traffic lights,564,truck,No violation of traffic lights,crossing,1.502,1105.105,1106.607,36.2,True
@@ -869,8 +869,8 @@ first_track_id,first_agent_type,first_violation,second_track_id,second_agent_typ
 581,car,No violation of traffic lights,582,motorcycle,red-light running,crossing,2.402,1135.435,1137.838,90.0,True
 585,motorcycle,red-light running,591,car,No violation of traffic lights,crossing,6.206,1148.649,1154.855,27.3,False
 586,car,No violation of traffic lights,595,car,No violation of traffic lights,crossing,0.701,1163.764,1164.464,147.5,True
-587,bicycle,No violation of traffic lights,589,car,No violation of traffic lights,crossing,3.604,1162.963,1166.567,130.4,True
-591,car,No violation of traffic lights,587,bicycle,No violation of traffic lights,crossing,1.001,1154.154,1155.155,168.6,True
+587,bicycle,red-light running,589,car,No violation of traffic lights,crossing,3.604,1162.963,1166.567,130.4,True
+591,car,No violation of traffic lights,587,bicycle,red-light running,crossing,1.001,1154.154,1155.155,168.6,True
 593,car,No violation of traffic lights,589,car,No violation of traffic lights,crossing,1.702,1164.064,1165.766,128.9,True
 594,car,No violation of traffic lights,589,car,No violation of traffic lights,crossing,1.101,1162.763,1163.864,159.3,True
 596,motorcycle,red-light running,589,car,No violation of traffic lights,crossing,5.405,1161.862,1167.267,65.2,True
@@ -880,9 +880,9 @@ first_track_id,first_agent_type,first_violation,second_track_id,second_agent_typ
 590,car,No violation of traffic lights,595,car,No violation of traffic lights,crossing,3.804,1161.662,1165.465,127.3,True
 591,car,No violation of traffic lights,593,car,No violation of traffic lights,crossing,-0.2,1153.153,1152.953,28.9,True
 591,car,No violation of traffic lights,596,motorcycle,red-light running,crossing,7.207,1154.655,1161.862,25.7,False
-596,motorcycle,red-light running,592,car,No violation of traffic lights,crossing,8.709,1174.374,1183.083,46.6,True
-598,car,No violation of traffic lights,592,car,No violation of traffic lights,crossing,9.009,1175.976,1184.985,129.2,True
-592,car,No violation of traffic lights,601,motorcycle,No violation of traffic lights,crossing,5.606,1188.188,1193.794,137.6,True
+596,motorcycle,red-light running,592,car,red-light running,crossing,8.709,1174.374,1183.083,46.6,True
+598,car,No violation of traffic lights,592,car,red-light running,crossing,9.009,1175.976,1184.985,129.2,True
+592,car,red-light running,601,motorcycle,No violation of traffic lights,crossing,5.606,1188.188,1193.794,137.6,True
 593,car,No violation of traffic lights,600,motorcycle,No violation of traffic lights,crossing,3.504,1162.863,1166.366,57.0,True
 594,car,No violation of traffic lights,598,car,No violation of traffic lights,crossing,8.709,1161.662,1170.37,154.4,True
 599,motorcycle,No violation of traffic lights,596,motorcycle,red-light running,crossing,5.205,1165.866,1171.071,163.5,True

@@ -1,0 +1,109 @@
+track_id,agent_type,movement,since_red,until_green,phase_part,group
+102,bicycle,straight,24.356460637303996,6.641203693694024,middle of red,two-wheeler
+108,motorcycle,straight,4.088377307306985,26.909287023690013,middle of red,two-wheeler
+112,bicycle,straight,15.297357307306982,15.700307023690016,middle of red,two-wheeler
+117,motorcycle,left,24.170987307306973,6.826677023690024,middle of red,two-wheeler
+122,motorcycle,straight,5.442793977310998,25.554870353686994,middle of red,two-wheeler
+132,motorcycle,straight,19.581983977311012,11.41568035368698,middle of red,two-wheeler
+135,bicycle,straight,25.270093977311006,5.7275703536869855,middle of red,two-wheeler
+136,tricycle,straight,21.515823947279955,9.481840383717099,middle of red,two-wheeler
+140,car,straight,28.625050647314026,2.3726136836839373,end of red (<=3 s before green),car
+142,motorcycle,straight,22.925180647313994,8.07248368368397,middle of red,two-wheeler
+157,motorcycle,straight,11.404220617284011,19.593443713713953,middle of red,two-wheeler
+161,motorcycle,straight,21.18848061728403,9.809183713713935,middle of red,two-wheeler
+166,bicycle,left,1.7601239873209806,29.270907043709997,start of red (<=3 s),two-wheeler
+170,motorcycle,left,11.185063987320973,19.845967043710004,middle of red,two-wheeler
+177,motorcycle,straight,21.514133987320974,9.516897043710003,middle of red,two-wheeler
+180,bicycle,straight,15.919920657323985,15.077743673673979,middle of red,two-wheeler
+188,bicycle,straight,25.388210657323953,5.609453673674011,middle of red,two-wheeler
+194,motorcycle,left,3.2877706272939804,27.676527003670003,middle of red,two-wheeler
+200,bicycle,left,13.949890627293996,17.014407003669987,middle of red,two-wheeler
+208,motorcycle,straight,1.7062372972970365,29.29142703369996,start of red (<=3 s),two-wheeler
+215,motorcycle,straight,18.971927297296986,12.025737033700011,middle of red,two-wheeler
+226,bicycle,straight,5.569373967300976,25.39492366366403,middle of red,two-wheeler
+227,bicycle,straight,6.030393967300995,24.93390366366401,middle of red,two-wheeler
+229,motorcycle,straight,11.325613967300967,19.63868366366404,middle of red,two-wheeler
+23,motorcycle,straight,13.026403987320698,17.9378936436436,middle of red,two-wheeler
+235,bicycle,straight,25.827263967301008,5.137033663663999,middle of red,two-wheeler
+236,bicycle,straight,3.6790806373040255,27.285216993660015,middle of red,two-wheeler
+238,motorcycle,straight,3.3237606373040194,27.64053699366002,middle of red,two-wheeler
+243,motorcycle,straight,17.123540637304018,13.840756993660023,middle of red,two-wheeler
+249,motorcycle,straight,19.73616063730401,11.22813699366003,middle of red,two-wheeler
+26,motorcycle,left,17.0825739873207,13.8817236436436,middle of red,two-wheeler
+264,motorcycle,straight,15.906124007340964,15.058173623623986,middle of red,two-wheeler
+266,bicycle,straight,24.73735400734091,6.226943623624038,middle of red,two-wheeler
+267,bicycle,straight,25.90336400734094,5.06093362362401,middle of red,two-wheeler
+275,motorcycle,straight,23.943453977311037,7.054210353686926,middle of red,two-wheeler
+277,bicycle,straight,25.38982397731104,5.607840353686925,middle of red,two-wheeler
+279,motorcycle,left,26.05322397731095,4.944440353687014,middle of red,two-wheeler
+283,motorcycle,straight,29.41319397731104,1.5844703536869247,end of red (<=3 s before green),two-wheeler
+291,tricycle,left,16.893697347346915,14.103966983650025,middle of red,two-wheeler
+292,motorcycle,left,15.735627347346963,15.262036983649978,middle of red,two-wheeler
+298,motorcycle,straight,9.352877317317052,21.578053613613974,middle of red,two-wheeler
+30,bicycle,straight,20.4947039873207,10.469593643643599,middle of red,two-wheeler
+307,bicycle,straight,21.933567317317056,8.99736361361397,middle of red,two-wheeler
+31,bicycle,straight,21.133413987320704,9.830883643643595,middle of red,two-wheeler
+310,motorcycle,left,16.49874731731711,14.432183613613915,middle of red,two-wheeler
+313,motorcycle,left,24.816647317317006,6.11428361361402,middle of red,two-wheeler
+320,motorcycle,straight,8.352640687353983,22.611656943610114,middle of red,two-wheeler
+325,bicycle,straight,20.44979068735404,10.514506943610058,middle of red,two-wheeler
+331,motorcycle,left,28.868350687353995,2.0959469436101017,end of red (<=3 s before green),two-wheeler
+334,motorcycle,left,11.751137357357038,19.279893673673996,middle of red,two-wheeler
+34,tricycle,straight,28.2409439873207,2.7233536436435983,end of red (<=3 s before green),two-wheeler
+344,bicycle,straight,18.88462735735709,12.146403673673944,middle of red,two-wheeler
+350,motorcycle,straight,28.415747357357077,2.6152836736739573,end of red (<=3 s before green),two-wheeler
+354,bicycle,straight,3.9499473273269814,27.047717003670073,middle of red,two-wheeler
+361,motorcycle,left,20.61485732732706,10.382807003669996,middle of red,two-wheeler
+388,motorcycle,straight,7.5835839673009104,23.447447063730124,middle of red,two-wheeler
+395,bicycle,left,24.71078396730104,6.320247063729994,middle of red,two-wheeler
+4,motorcycle,left,19.0726963163163,10.9239670136803,middle of red,two-wheeler
+405,motorcycle,straight,15.10299063730406,15.894673693693903,middle of red,two-wheeler
+416,bicycle,straight,11.792127307306941,19.205537023690113,middle of red,two-wheeler
+417,bicycle,straight,16.47437730730701,14.523287023690045,middle of red,two-wheeler
+420,bicycle,straight,20.260367307307092,10.737297023689962,middle of red,two-wheeler
+421,bicycle,straight,20.175157307307018,10.822507023690036,middle of red,two-wheeler
+423,bicycle,straight,1.6685139773110222,29.32915035368694,start of red (<=3 s),two-wheeler
+425,motorcycle,straight,4.84587397731093,26.151790353687034,middle of red,two-wheeler
+43,motorcycle,straight,29.113853957290594,1.8838103737071066,end of red (<=3 s before green),two-wheeler
+441,motorcycle,straight,2.754753947280051,28.242910383717003,start of red (<=3 s),two-wheeler
+444,motorcycle,straight,9.92326394728002,21.074400383717034,middle of red,two-wheeler
+448,motorcycle,left,20.150543947280084,10.84712038371697,middle of red,two-wheeler
+452,motorcycle,left,24.66493394728002,6.332730383717035,middle of red,two-wheeler
+453,bicycle,left,10.77147061728408,20.226193713713997,middle of red,two-wheeler
+454,motorcycle,straight,6.065050617283987,24.93261371371409,middle of red,two-wheeler
+462,tricycle,straight,20.313270617284047,10.68439371371403,middle of red,two-wheeler
+463,motorcycle,straight,19.84395061728401,11.153713713714069,middle of red,two-wheeler
+465,tricycle,straight,24.864190617284066,6.133473713714011,middle of red,two-wheeler
+472,motorcycle,left,10.902297287286956,20.062000343677028,middle of red,two-wheeler
+474,motorcycle,straight,15.197667287287004,15.76663034367698,middle of red,two-wheeler
+475,bicycle,left,17.07727728728696,13.887020343677023,middle of red,two-wheeler
+486,bicycle,left,12.599673957290065,18.397990373706875,middle of red,two-wheeler
+495,motorcycle,left,24.3247039572899,6.672960373707042,middle of red,two-wheeler
+500,motorcycle,left,2.2548106272939776,28.776220403740126,start of red (<=3 s),two-wheeler
+513,tricycle,left,23.30214062729408,7.728890403740024,middle of red,two-wheeler
+514,motorcycle,left,22.11489062729413,8.916140403739973,middle of red,two-wheeler
+518,motorcycle,straight,8.740440597259976,22.223857033700142,middle of red,two-wheeler
+520,tricycle,straight,10.789460597260017,20.1748370337001,middle of red,two-wheeler
+536,bicycle,left,6.588307267270011,24.409357063730113,middle of red,two-wheeler
+538,bicycle,straight,10.423497267270022,20.5741670637301,middle of red,two-wheeler
+539,bicycle,straight,11.933777267269988,19.063887063730135,middle of red,two-wheeler
+55,motorcycle,left,9.689437327327298,21.341593703703992,middle of red,two-wheeler
+551,car,straight,27.513037267269965,3.4846270637301586,middle of red,car
+554,bicycle,straight,12.149723937269982,18.847940393729914,middle of red,two-wheeler
+556,motorcycle,straight,6.8708939372700115,24.126770393729885,middle of red,two-wheeler
+561,motorcycle,straight,29.17718393727,1.8204803937298948,end of red (<=3 s before green),two-wheeler
+57,motorcycle,straight,12.673667327327294,18.357363703703996,middle of red,two-wheeler
+571,tricycle,straight,17.045857307309916,13.951807023689753,middle of red,two-wheeler
+577,bicycle,straight,24.90566730731007,6.091997023689601,middle of red,two-wheeler
+580,bicycle,straight,14.462633977310134,16.56839705371999,middle of red,two-wheeler
+582,motorcycle,straight,11.729103977309933,19.301927053720192,middle of red,two-wheeler
+585,motorcycle,left,19.66135397731,11.369677053720125,middle of red,two-wheeler
+587,bicycle,straight,27.918243977310112,3.1127870537200124,middle of red,two-wheeler
+592,car,left,27.994210647309956,3.036820383720169,middle of red,car
+596,motorcycle,left,5.200590647310037,25.830440383720088,middle of red,two-wheeler
+62,motorcycle,straight,24.014737327327296,7.016293703703994,middle of red,two-wheeler
+66,motorcycle,straight,25.177297327327295,5.853733703703995,middle of red,two-wheeler
+87,motorcycle,left,11.582447267266986,19.415217063729983,middle of red,two-wheeler
+92,bicycle,left,16.925537267266975,14.072127063729994,middle of red,two-wheeler
+97,tricycle,straight,12.47476063730403,18.52290369369399,middle of red,two-wheeler
+98,motorcycle,straight,23.11880063730402,7.878863693694001,middle of red,two-wheeler

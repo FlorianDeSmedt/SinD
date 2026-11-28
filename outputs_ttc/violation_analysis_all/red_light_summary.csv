@@ -1,11 +1,11 @@
 agent_type,violation,n,mean_s,sd_s,n_any,sem_s,pct_any,pct_any_se
-car,No violation (reference),254,0.0355,0.208,13,0.013,5.1181,1.3827
-car,Red-light running (annotation),2,0.0,0.0,0,0.0,0.0,0.0
+car,No violation (reference),253,0.0356,0.2084,13,0.0131,5.1383,1.388
+car,Red-light running,3,0.1668,0.289,1,0.1668,33.3333,27.2166
 motorcycle,No violation (reference),90,0.0367,0.3275,2,0.0345,2.2222,1.5538
-motorcycle,Red-light running (annotation),59,0.0628,0.2191,5,0.0285,8.4746,3.6258
-bicycle,No violation (reference),75,0.2229,0.7016,13,0.081,17.3333,4.3709
-bicycle,Red-light running (annotation),34,0.3327,0.8015,7,0.1374,20.5882,6.9345
+motorcycle,Red-light running,59,0.0628,0.2191,5,0.0285,8.4746,3.6258
+bicycle,No violation (reference),73,0.2208,0.7111,11,0.0832,15.0685,4.187
+bicycle,Red-light running,37,0.3706,0.7952,9,0.1307,24.3243,7.0534
 tricycle,No violation (reference),21,0.0,0.0,0,0.0,0.0,0.0
-tricycle,Red-light running (annotation),6,0.0,0.0,0,0.0,0.0,0.0
-all vehicles,No violation (reference),447,0.0649,0.3643,28,0.0172,6.264,1.1461
-all vehicles,Red-light running (annotation),101,0.1487,0.5074,12,0.0505,11.8812,3.2196
+tricycle,Red-light running,8,0.0,0.0,0,0.0,0.0,0.0
+all vehicles,No violation (reference),444,0.064,0.3652,26,0.0173,5.8559,1.1143
+all vehicles,Red-light running,107,0.1675,0.515,15,0.0498,14.0187,3.3563

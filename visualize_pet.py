@@ -6,8 +6,22 @@ import seaborn as sns
 INPUT_CSV = os.path.join("outputs_pet", "pet_conflicts_8_2_1.csv")
 OUTPUT_DIR = "outputs_pet"
 
+def apply_own_labels(df):
+    """Replace the violation labels in the PET table by OUR OWN labels (its_common.own_labels, v4 reconstruction).
+    SinD's original labels are only used for validation. Writes the relabelled table back to INPUT_CSV."""
+    from its_common import own_labels
+    lab = own_labels().set_index("track_id")["own_violation"]
+    for side in ("first", "second"):
+        df[f"{side}_violation"] = df[f"{side}_track_id"].map(lab).fillna("Unknown")
+    df.to_csv(INPUT_CSV, index=False)
+    s = (df.groupby(["second_violation", "second_agent_type"])["pet_sec"]
+         .agg(count="count", mean_pet="mean", median_pet="median", min_pet="min").round(3))
+    s.to_csv(os.path.join(OUTPUT_DIR, "pet_by_violation_and_type.csv"))
+    return df
+
+
 def main():
-    df = pd.read_csv(INPUT_CSV)
+    df = apply_own_labels(pd.read_csv(INPUT_CSV))
     sns.set_theme(style="whitegrid", context="talk")
 
     # 1. Plot: PET distribution by Encroaching Vehicle Type

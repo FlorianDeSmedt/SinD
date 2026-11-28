@@ -1,0 +1,8 @@
+measure,pct_involving_ww,pct_during_ww_episode
+Share of vehicles,10.310965630114566,
+"Expected share of vehicle pairs
+(if they mixed like everyone else)",19.558771137975096,
+TTC: all conflict pairs (< 5 s),16.015625,
+TTC: critical pairs (< 1 s),14.285714285714285,10.714285714285714
+PET: all conflicts,24.692737430167597,
+PET: critical conflicts (< 1.5 s),22.058823529411764,7.352941176470589

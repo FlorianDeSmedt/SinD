@@ -1,26 +1,13 @@
-import os
 import matplotlib.pyplot as plt
 import pandas as pd
 
-# 1. Elérési utak automatikus kezelése
-my_path = (
-    r"SinD\my_Veh_tracks_meta.csv"
-    if os.path.exists(r"SinD\my_Veh_tracks_meta.csv")
-    else "my_Veh_tracks_meta.csv"
-)
-ref_path = (
-    r"SinD\Data\Tianjin\8_2_1\Veh_tracks_meta.csv"
-    if os.path.exists(r"SinD\Data\Tianjin\8_2_1\Veh_tracks_meta.csv")
-    else r"Data\Tianjin\8_2_1\Veh_tracks_meta.csv"
-)
+from its_common import own_labels
 
-# 2. Beolvasás és összekapcsolás trackId alapján
-df_me = pd.read_csv(my_path)
-df_ref = pd.read_csv(ref_path)
-m = df_me.merge(df_ref, on="trackId", suffixes=("_me", "_ref"))
+# 1-2. OUR OWN traffic-light labels (v4 reconstruction), not SinD's original Signal_Violation_Behavior
+m = own_labels()
 
-modal_col = "class_ref"
-signal_col = "Signal_Violation_Behavior_ref"
+modal_col = "agent_type"
+signal_col = "own_violation"
 
 # 3. Kereszttábla készítése (darabszámok és arányok)
 ct_counts = pd.crosstab(m[modal_col], m[signal_col])
@@ -111,4 +98,4 @@ for p in axes[1].patches:
 plt.tight_layout()
 plt.savefig("modal_violation_chart_en.png", dpi=300)
 print("\nChart successfully saved as: modal_violation_chart_en.png")
-plt.show()
+# plt.show()

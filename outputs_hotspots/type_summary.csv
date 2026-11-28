@@ -1,0 +1,8 @@
+,,conflicts,critical,pct_critical,share_of_all_critical
+by_type,Crossing paths,528,63,11.9,46.3
+by_type,Left turn vs oncoming,224,44,19.6,32.4
+by_type,Same approach,123,28,22.8,20.6
+by_type,Other,20,1,5.0,0.7
+by_users,car/bus/truck – two-wheeler,472,66,14.0,48.5
+by_users,two-wheeler – two-wheeler,277,39,14.1,28.7
+by_users,car/bus/truck – car/bus/truck,146,31,21.2,22.8

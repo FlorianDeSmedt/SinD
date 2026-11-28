@@ -1,6 +1,6 @@
 """
 Time spent below a TTC threshold, per vehicle type, for EVERY violation type in per_voertuig.csv
-(red-light running, yellow-light running, suspected red-light violation, wrong-way driving).
+(red-light running, yellow-light running, wrong-way driving), all from OUR OWN labels.
 
 For each violation the script compares
     vehicles WITH that violation   versus   "clean" vehicles (no violation of any kind below)
@@ -41,13 +41,13 @@ REF_LABEL = "No violation (reference)"
 REF_COLOUR = "#7f8c9b"
 
 # key: (label, colour, rule that is True for vehicles WITH this violation)
+# All labels are OUR OWN (its_common.own_labels, from the v4 reconstruction). SinD's original labels
+# (meta_Signal_Violation_Behavior) are only used to validate ours, not for the analysis.
 VIOLATIONS = {
-    "red_light": ("Red-light running (annotation)", "#d62728",
-                  lambda d: d["meta_Signal_Violation_Behavior"].eq("red-light running")),
-    "yellow_light": ("Yellow-light running (annotation)", "#e0a800",
-                     lambda d: d["meta_Signal_Violation_Behavior"].eq("yellow-light running")),
-    "red_light_detected": ("Suspected red-light violation (own detection)", "#8c1c13",
-                           lambda d: d["signal_status"].eq("suspected_red_light_violation")),
+    "red_light": ("Red-light running", "#d62728",
+                  lambda d: d["own_violation"].eq("red-light running")),
+    "yellow_light": ("Yellow-light running", "#e0a800",
+                     lambda d: d["own_violation"].eq("yellow-light running")),
     "wrong_way": ("Wrong-way driving", "#6a3d9a",
                   lambda d: d["wrong_way_status"].eq("wrong_way_detected")),
 }
@@ -75,6 +75,8 @@ def load():
         df = df[df["n_frames_excluded_stationary"] == 0]
         print(f"Dropped {n_drop} long-stationary (parked) vehicles")
 
+    from its_common import own_labels
+    df = df.merge(own_labels()[["track_id", "own_violation"]], on="track_id", how="left")
     for k in ACTIVE:
         df[k] = VIOLATIONS[k][2](df).fillna(False).astype(bool)
     df["clean"] = ~df[ACTIVE].any(axis=1)

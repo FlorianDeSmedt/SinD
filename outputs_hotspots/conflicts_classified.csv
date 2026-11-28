@@ -1,0 +1,1408 @@
+measure,ctype,users,x,y,critical,red_runner_involved,pet_sec,ttc
+PET,Other,car/bus/truck – two-wheeler,24.763757101598344,19.771036193755787,False,True,3.504,
+PET,Crossing paths,car/bus/truck – two-wheeler,22.75263158095087,18.810499316422582,True,True,1.201,
+PET,Crossing paths,car/bus/truck – two-wheeler,12.204889097237746,12.122676845086058,False,True,3.504,
+PET,Crossing paths,car/bus/truck – two-wheeler,16.005535773521608,9.661649706307072,False,True,4.404,
+PET,Crossing paths,car/bus/truck – two-wheeler,15.017937078778496,15.80332662676031,False,True,7.307,
+PET,Crossing paths,two-wheeler – two-wheeler,11.24301842556746,-3.4938996839720398,False,True,2.402,
+PET,Same approach,car/bus/truck – two-wheeler,51.33337420150053,19.925048214011778,False,True,9.309,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,15.79215203569572,18.75754715279677,False,False,9.51,
+PET,Same approach,car/bus/truck – car/bus/truck,54.47447960952426,19.82359969345178,False,False,7.207,
+PET,Same approach,two-wheeler – two-wheeler,54.900705591066725,21.907944052643128,False,False,8.408,
+PET,Crossing paths,car/bus/truck – car/bus/truck,14.952776203403127,17.293185340271638,False,False,7.708,
+PET,Crossing paths,car/bus/truck – car/bus/truck,18.77350357048526,17.35610806246923,False,False,6.006,
+PET,Crossing paths,car/bus/truck – car/bus/truck,18.0356954953134,17.341083252721678,False,False,4.304,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,4.668743792818033,17.27600496811565,False,False,2.202,
+PET,Crossing paths,car/bus/truck – two-wheeler,6.639249978723647,18.856235379066984,False,True,8.909,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,12.82895322176424,-1.473996087433512,False,False,1.602,
+PET,Crossing paths,car/bus/truck – car/bus/truck,15.017514684824558,19.948401104460068,False,False,9.81,
+PET,Crossing paths,car/bus/truck – car/bus/truck,8.923903725238716,25.365067426785288,False,False,9.109,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,13.354400012786504,18.11769865698433,True,False,1.001,
+PET,Crossing paths,car/bus/truck – car/bus/truck,18.28784113265291,20.125394525001703,False,False,7.508,
+PET,Crossing paths,car/bus/truck – car/bus/truck,15.68812514532994,19.985507119124232,False,False,6.907,
+PET,Crossing paths,car/bus/truck – car/bus/truck,8.923903725238716,25.365067426785288,False,False,6.807,
+PET,Crossing paths,car/bus/truck – two-wheeler,-6.1730586178768,14.668843277668143,True,False,0.801,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,7.924616844561948,19.678610710844183,False,False,3.203,
+PET,Crossing paths,car/bus/truck – two-wheeler,6.521694253810378,20.9943671745886,False,True,6.406,
+PET,Crossing paths,car/bus/truck – two-wheeler,6.515204716327289,24.869919983631487,False,True,8.609,
+PET,Crossing paths,car/bus/truck – two-wheeler,13.29304813115964,38.441324448956365,False,True,5.706,
+PET,Crossing paths,car/bus/truck – two-wheeler,-0.8527982476222877,19.47638777023894,False,False,2.603,
+PET,Crossing paths,car/bus/truck – two-wheeler,8.60132744918212,19.776701227824585,False,True,1.902,
+PET,Crossing paths,car/bus/truck – two-wheeler,8.63911088171026,17.829881547283073,False,True,3.403,
+PET,Crossing paths,car/bus/truck – two-wheeler,4.56381719795578,11.73852469900823,False,True,1.702,
+PET,Crossing paths,car/bus/truck – two-wheeler,5.372991102389168,13.894074701004342,False,True,8.909,
+PET,Crossing paths,two-wheeler – two-wheeler,32.6668005382178,24.64815273876137,False,True,1.902,
+PET,Crossing paths,car/bus/truck – two-wheeler,6.667981150452548,21.33472947399165,False,True,7.107,
+PET,Crossing paths,car/bus/truck – two-wheeler,8.362070701958443,21.54418182298986,False,True,7.608,
+PET,Crossing paths,car/bus/truck – two-wheeler,6.384531248484546,19.396324180192888,False,True,6.106,
+PET,Crossing paths,car/bus/truck – two-wheeler,7.752965623211322,19.594798589441705,False,True,6.807,
+PET,Crossing paths,car/bus/truck – two-wheeler,6.865635777484654,13.508687024034652,False,True,8.809,
+PET,Crossing paths,car/bus/truck – two-wheeler,8.120908177627342,13.509203572188296,False,True,9.91,
+PET,Crossing paths,car/bus/truck – two-wheeler,6.605804431483853,15.340348785889324,True,True,1.401,
+PET,Crossing paths,car/bus/truck – two-wheeler,7.704586575730526,15.544717849097214,False,True,2.202,
+PET,Crossing paths,two-wheeler – two-wheeler,17.611891437969913,35.46392893852599,False,False,6.206,
+PET,Crossing paths,car/bus/truck – two-wheeler,10.927913419062095,15.397901206491351,False,True,5.205,
+PET,Crossing paths,car/bus/truck – car/bus/truck,15.609636980116226,11.210903821004388,False,False,8.809,
+PET,Crossing paths,car/bus/truck – two-wheeler,3.5283749322231026,14.78049979750221,False,False,7.307,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,13.631104393335365,20.027743031256183,False,True,9.81,
+PET,Crossing paths,car/bus/truck – car/bus/truck,2.5018940239500123,14.760443516307353,False,False,5.205,
+PET,Crossing paths,car/bus/truck – two-wheeler,6.029701165539184,14.86432302902403,False,False,4.805,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,10.261675188296158,15.569033411690704,False,False,4.304,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,11.040715628600193,16.029136836655788,True,False,1.101,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,14.773975393632655,35.511624639123674,False,False,5.005,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,31.206861958493885,13.53633987674597,True,False,0.501,
+PET,Crossing paths,car/bus/truck – two-wheeler,3.0408360554336937,13.508816233922314,False,False,9.61,
+PET,Crossing paths,car/bus/truck – two-wheeler,5.8618148819080265,13.039880698202976,False,False,6.907,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,26.728836991880154,12.11803493879511,False,False,7.708,
+PET,Crossing paths,car/bus/truck – two-wheeler,17.093204515474017,0.5585166152464138,False,False,5.606,
+PET,Crossing paths,two-wheeler – two-wheeler,10.400344435906282,23.021079734540997,False,True,6.306,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,9.28619510454106,13.88519804179593,True,False,0.4,
+PET,Crossing paths,car/bus/truck – two-wheeler,10.679182858660738,17.819780591140937,False,False,6.406,
+PET,Crossing paths,car/bus/truck – two-wheeler,2.845878654264932,8.495689008619394,False,False,2.102,
+PET,Crossing paths,two-wheeler – two-wheeler,6.132885240024209,3.6422766329733394,False,False,5.706,
+PET,Crossing paths,two-wheeler – two-wheeler,8.957481434441009,23.0124189612851,False,True,2.903,
+PET,Crossing paths,car/bus/truck – two-wheeler,2.4400633831513194,22.631330862759494,True,True,-0.4,
+PET,Same approach,car/bus/truck – two-wheeler,49.520693846049525,20.594136652389317,False,True,4.905,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,8.400495159542372,16.70707929370889,False,False,1.802,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,-4.84484918034658,21.565735610372528,True,False,0.901,
+PET,Crossing paths,car/bus/truck – two-wheeler,10.679182858660738,17.819780591140937,False,False,2.703,
+PET,Crossing paths,car/bus/truck – two-wheeler,10.331568639844448,18.562512379894777,False,False,6.907,
+PET,Crossing paths,two-wheeler – two-wheeler,26.396104991136408,25.864250243920303,False,True,7.508,
+PET,Crossing paths,car/bus/truck – two-wheeler,11.359833421878232,26.23964231077924,False,False,3.103,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,14.031390793146253,5.681363545683354,False,False,7.307,
+PET,Crossing paths,car/bus/truck – two-wheeler,20.397498361173408,12.272871475047356,False,False,9.51,
+PET,Same approach,car/bus/truck – two-wheeler,18.931988617391397,5.11234073508804,False,False,5.405,
+PET,Crossing paths,car/bus/truck – two-wheeler,39.07339828827241,22.20020621466193,False,True,7.407,
+PET,Crossing paths,car/bus/truck – two-wheeler,50.31043931140111,17.75559370615653,False,True,2.102,
+PET,Crossing paths,car/bus/truck – two-wheeler,6.437306713351438,15.739811634080931,False,True,5.105,
+PET,Crossing paths,two-wheeler – two-wheeler,5.506937189390227,13.907390172040522,False,True,5.405,
+PET,Crossing paths,car/bus/truck – car/bus/truck,16.27851119586776,4.413229334006596,False,False,6.106,
+PET,Crossing paths,car/bus/truck – two-wheeler,19.492841286707044,26.693208294219744,False,True,8.809,
+PET,Same approach,car/bus/truck – two-wheeler,54.868502884847935,21.552417491730026,False,False,4.605,
+PET,Same approach,car/bus/truck – two-wheeler,54.94129164574765,20.599941908278726,False,False,6.306,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,24.80134043857032,16.266727802202162,False,False,5.105,
+PET,Crossing paths,car/bus/truck – two-wheeler,20.424018499728525,12.388541749648164,False,True,8.208,
+PET,Crossing paths,car/bus/truck – two-wheeler,20.424018499728525,12.388541749648164,True,True,0.701,
+PET,Crossing paths,car/bus/truck – car/bus/truck,16.248943346314142,5.047856271848433,False,False,8.509,
+PET,Crossing paths,two-wheeler – two-wheeler,6.468387207923224,16.112307291621217,True,True,1.401,
+PET,Same approach,car/bus/truck – two-wheeler,17.828459829858886,1.7476455283724506,False,False,9.409,
+PET,Same approach,car/bus/truck – two-wheeler,10.34994515661343,32.71446385321381,False,True,9.51,
+PET,Same approach,car/bus/truck – two-wheeler,8.200919762843732,31.541831742564348,False,False,4.605,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,13.894352040769796,22.894638273196925,False,False,2.903,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,13.540661504071489,22.714637741560104,False,False,7.508,
+PET,Same approach,car/bus/truck – two-wheeler,18.505893063509347,-0.3860437763176222,False,False,5.506,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,20.1344052652538,13.20029775651036,True,False,1.001,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,8.635284349950137,14.10503521237876,True,False,0.901,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,7.595612991832902,15.531519287936394,False,False,3.604,
+PET,Same approach,car/bus/truck – two-wheeler,17.686998397714092,2.074810362849849,False,False,3.303,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,10.785452209747117,14.09821214714845,False,False,3.103,
+PET,Same approach,car/bus/truck – two-wheeler,17.235905585781477,-3.7345341952403306,False,False,1.602,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,10.785452209747117,14.09821214714845,True,False,1.401,
+PET,Crossing paths,car/bus/truck – two-wheeler,16.609672000903295,1.798700953331566,False,True,4.204,
+PET,Crossing paths,two-wheeler – two-wheeler,7.564273231371252,-1.4395450862553465,False,True,2.903,
+PET,Same approach,two-wheeler – two-wheeler,54.55570546758308,20.84599074472793,False,False,9.81,
+PET,Crossing paths,two-wheeler – two-wheeler,20.900208767789508,-2.93941165441788,False,True,2.102,
+PET,Same approach,two-wheeler – two-wheeler,54.55570546758308,20.84599074472793,True,False,-0.4,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,-9.204464662130649,17.79405064195759,False,True,6.406,
+PET,Crossing paths,two-wheeler – two-wheeler,6.664382241289168,7.217212904805093,False,True,6.106,
+PET,Same approach,car/bus/truck – two-wheeler,17.13213823711137,-1.4676411446691664,False,True,5.706,
+PET,Crossing paths,two-wheeler – two-wheeler,2.8283457766961937,10.228009872810496,False,True,7.307,
+PET,Crossing paths,car/bus/truck – two-wheeler,12.195428659563252,11.05205980018038,False,False,7.407,
+PET,Crossing paths,car/bus/truck – two-wheeler,12.26649909989203,9.078757254130691,False,False,7.708,
+PET,Crossing paths,car/bus/truck – two-wheeler,10.300818190533892,9.128609658199988,False,True,4.505,
+PET,Crossing paths,two-wheeler – two-wheeler,5.751557804515678,4.748040676598979,True,True,0.801,
+PET,Crossing paths,car/bus/truck – two-wheeler,15.595621799710802,0.3043401603771494,False,False,4.104,
+PET,Crossing paths,two-wheeler – two-wheeler,4.000615481142422,7.284245514584867,True,True,1.201,
+PET,Crossing paths,car/bus/truck – two-wheeler,19.086576880025326,6.590280401094874,False,False,5.806,
+PET,Crossing paths,two-wheeler – two-wheeler,2.586619724545232,8.815795311778851,False,True,8.408,
+PET,Crossing paths,two-wheeler – two-wheeler,1.5847904710315364,10.28223913994656,False,True,3.203,
+PET,Crossing paths,car/bus/truck – two-wheeler,23.935063630511472,10.385049603270875,False,False,5.506,
+PET,Crossing paths,two-wheeler – two-wheeler,8.875623506955645,10.186182095809816,False,True,8.408,
+PET,Crossing paths,two-wheeler – two-wheeler,12.000188801710422,10.35004029070652,False,True,6.507,
+PET,Same approach,car/bus/truck – two-wheeler,26.961791955247502,24.64596006328437,True,True,0.701,
+PET,Same approach,car/bus/truck – two-wheeler,1.2942743660297165,23.183169505846102,False,True,4.404,
+PET,Crossing paths,car/bus/truck – two-wheeler,9.048266709487526,7.631540520767901,True,False,1.301,
+PET,Crossing paths,two-wheeler – two-wheeler,8.03466064185862,7.588437209374402,False,True,2.402,
+PET,Same approach,car/bus/truck – two-wheeler,2.615909556654761,7.714732856403594,False,True,3.103,
+PET,Same approach,car/bus/truck – car/bus/truck,54.88226915899727,20.21147269055693,True,False,-0.2,
+PET,Crossing paths,two-wheeler – two-wheeler,10.712745165625048,7.336672908016143,False,True,5.105,
+PET,Crossing paths,two-wheeler – two-wheeler,18.21436207488849,5.701131278203193,False,True,3.504,
+PET,Crossing paths,car/bus/truck – two-wheeler,17.13344714479271,20.11951229773554,True,True,1.301,
+PET,Crossing paths,car/bus/truck – two-wheeler,18.98073586229514,23.20887334511085,False,True,9.61,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,6.400045777674137,19.68235199709884,False,False,8.909,
+PET,Crossing paths,car/bus/truck – two-wheeler,16.86449201601263,12.938681127340551,False,True,1.802,
+PET,Same approach,two-wheeler – two-wheeler,19.595986844147426,-1.3107544989703692,False,False,2.002,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,20.2394027486506,15.24391410275926,False,False,3.504,
+PET,Crossing paths,two-wheeler – two-wheeler,20.7405161205505,24.67285542390968,False,True,2.703,
+PET,Crossing paths,two-wheeler – two-wheeler,20.85450500305974,22.78646102384943,False,True,7.908,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,15.24450053321059,17.066535962773443,False,False,4.304,
+PET,Crossing paths,car/bus/truck – two-wheeler,16.649773988424197,25.03315740812265,False,True,6.306,
+PET,Crossing paths,two-wheeler – two-wheeler,20.24007579492004,22.055925868809105,False,True,2.302,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,11.572805108069188,21.62320731719693,False,False,3.403,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,11.648692020971698,18.62720582652983,True,False,0.701,
+PET,Crossing paths,two-wheeler – two-wheeler,26.062203044436178,24.204541121816064,False,True,7.307,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,5.289193233888453,19.4193173627784,False,False,4.204,
+PET,Crossing paths,two-wheeler – two-wheeler,12.518703735366405,23.185779352867005,False,False,9.91,
+PET,Crossing paths,two-wheeler – two-wheeler,20.003575286469207,31.63472285948971,False,True,7.508,
+PET,Crossing paths,car/bus/truck – two-wheeler,17.456882678207197,13.508784669778924,False,True,4.505,
+PET,Crossing paths,two-wheeler – two-wheeler,20.2567014677935,33.20438524838884,True,True,0.4,
+PET,Crossing paths,car/bus/truck – two-wheeler,12.255750868242584,23.480478157315545,False,False,7.207,
+PET,Same approach,car/bus/truck – two-wheeler,-2.738911608207036,12.562717702279436,False,False,3.403,
+PET,Same approach,car/bus/truck – two-wheeler,-8.482654075732633,9.67804397546834,True,False,0.1,
+PET,Crossing paths,car/bus/truck – car/bus/truck,14.802012743061823,-1.7386539322526244,False,False,9.71,
+PET,Crossing paths,two-wheeler – two-wheeler,9.778609150585812,25.771430930928386,True,False,0.801,
+PET,Crossing paths,car/bus/truck – two-wheeler,13.2556889184996,25.10410733924976,False,True,4.004,
+PET,Crossing paths,two-wheeler – two-wheeler,11.78623575976904,26.18483169624868,False,True,9.71,
+PET,Crossing paths,car/bus/truck – car/bus/truck,-1.0356797623797882,14.577475415146754,False,False,8.709,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,19.25736119901437,16.317105218482418,False,False,2.703,
+PET,Crossing paths,car/bus/truck – two-wheeler,17.086644753560503,14.101605404135196,False,False,3.504,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,18.91023147659504,16.183128156496487,True,False,0.601,
+PET,Crossing paths,car/bus/truck – two-wheeler,16.822389222882265,13.882881747773174,False,False,5.506,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,11.961651886053852,13.889765531458428,False,False,6.106,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,12.02148578331338,11.531397682782506,False,False,4.204,
+PET,Crossing paths,car/bus/truck – car/bus/truck,4.986242435174971,17.922078110422145,False,False,8.408,
+PET,Crossing paths,car/bus/truck – two-wheeler,20.644911626468048,17.640271630550373,False,False,2.903,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,-0.7565107472559999,15.84911440281424,False,False,2.202,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,-1.8600884378531728,15.847402334678703,False,False,5.806,
+PET,Crossing paths,car/bus/truck – two-wheeler,13.488806748335012,23.45277039647886,False,True,7.808,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,14.65723155817312,4.871851450047718,False,False,2.503,
+PET,Crossing paths,two-wheeler – two-wheeler,12.39674030696212,24.377731281656057,False,True,6.206,
+PET,Crossing paths,car/bus/truck – two-wheeler,11.716966576678203,6.453221517715357,False,True,8.609,
+PET,Crossing paths,car/bus/truck – two-wheeler,21.67002233524623,16.799400131417148,False,False,6.707,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,10.757314042252345,8.299397214322141,False,False,7.207,
+PET,Crossing paths,car/bus/truck – two-wheeler,19.644388752032377,24.968787557554997,False,True,8.709,
+PET,Crossing paths,car/bus/truck – two-wheeler,22.414794542570142,25.59179830646736,False,True,2.102,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,10.6085139297054,17.559099278458266,False,False,3.303,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,7.782487452744887,17.591211840694072,False,False,1.802,
+PET,Crossing paths,car/bus/truck – two-wheeler,17.063748700015562,20.60942154722603,False,False,5.606,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,5.896227395631498,18.222594094113287,False,False,4.404,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,3.225165279174945,18.085995009266487,False,False,6.206,
+PET,Same approach,car/bus/truck – car/bus/truck,54.3898121454227,20.588428136364797,True,False,0.4,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,15.273969914885347,21.29254042374878,False,True,1.602,
+PET,Crossing paths,car/bus/truck – two-wheeler,16.784019617444326,22.867795949188004,False,True,6.907,
+PET,Crossing paths,car/bus/truck – two-wheeler,17.650985333631787,20.21958247053681,False,False,8.408,
+PET,Crossing paths,two-wheeler – two-wheeler,18.595475057530106,7.802986181524401,False,True,2.803,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,17.065131300713453,23.660598337165386,False,True,5.606,
+PET,Crossing paths,car/bus/truck – two-wheeler,18.701935595496185,10.999191464661005,False,True,1.902,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,5.375583405595214,17.939737840005158,True,False,1.101,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,14.25412544346278,30.115993178091323,False,False,1.802,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,13.03916871546082,22.825082154796544,False,False,4.004,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,2.835728516941747,17.854225992389626,False,False,3.003,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,13.73857423641887,31.295590009853267,False,False,4.204,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,11.533941658582489,23.009893085351155,False,False,2.102,
+PET,Same approach,two-wheeler – two-wheeler,54.66690453062935,21.373802304990456,False,True,9.209,
+PET,Crossing paths,two-wheeler – two-wheeler,20.135053436215227,7.444590713930588,False,False,9.409,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,18.804833513674147,18.6743195624911,True,False,0.2,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,17.810615695716226,20.352397350911048,False,False,2.202,
+PET,Crossing paths,car/bus/truck – two-wheeler,20.04820410139873,22.892091337364697,False,True,7.508,
+PET,Crossing paths,car/bus/truck – two-wheeler,19.947841830976216,10.446246596016104,False,False,9.209,
+PET,Crossing paths,two-wheeler – two-wheeler,19.72508775885366,22.894009258230703,False,True,6.006,
+PET,Crossing paths,two-wheeler – two-wheeler,18.726374199853108,22.89119320209944,False,True,5.105,
+PET,Other,two-wheeler – two-wheeler,8.392562004351408,23.13245882882306,False,True,2.002,
+PET,Crossing paths,two-wheeler – two-wheeler,10.981484292602865,24.025582954262784,False,True,6.707,
+PET,Crossing paths,two-wheeler – two-wheeler,-1.2263869000283836,22.56167690975773,False,True,6.807,
+PET,Other,car/bus/truck – two-wheeler,3.560945108811688,25.68476953727256,False,False,4.805,
+PET,Crossing paths,car/bus/truck – two-wheeler,38.37736268335485,19.221939076485864,False,True,8.609,
+PET,Other,two-wheeler – two-wheeler,10.820420407538228,22.86126116167797,False,True,5.105,
+PET,Other,two-wheeler – two-wheeler,18.802604104565173,15.190290940283086,False,False,1.502,
+PET,Other,two-wheeler – two-wheeler,11.009237412058278,23.371244435345293,False,False,2.603,
+PET,Crossing paths,two-wheeler – two-wheeler,21.05949975208551,21.46298025284329,True,True,1.301,
+PET,Crossing paths,two-wheeler – two-wheeler,12.45407477108897,22.931032058649446,True,True,0.801,
+PET,Crossing paths,two-wheeler – two-wheeler,0.3261799249514601,23.58807232734997,False,True,3.003,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,19.00325118212248,27.843646627934,False,True,5.806,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,17.842481722482244,38.41123635721872,False,True,8.709,
+PET,Crossing paths,two-wheeler – two-wheeler,10.525244576526967,9.043677890820462,False,False,9.91,
+PET,Crossing paths,car/bus/truck – two-wheeler,38.74933071958989,19.0387838136408,False,True,4.304,
+PET,Same approach,car/bus/truck – two-wheeler,1.0367354107707791,10.542257101829176,False,False,6.006,
+PET,Same approach,car/bus/truck – two-wheeler,3.5648953147424898,7.415831847268833,False,False,3.003,
+PET,Same approach,car/bus/truck – two-wheeler,1.4819723356595675,8.652336098634963,False,False,3.103,
+PET,Crossing paths,two-wheeler – two-wheeler,23.569277846081068,27.955695150083194,False,True,6.406,
+PET,Same approach,car/bus/truck – two-wheeler,0.8662921598606304,9.292560904623675,False,False,3.904,
+PET,Crossing paths,two-wheeler – two-wheeler,8.202264445039944,8.466928477113516,False,True,7.107,
+PET,Crossing paths,car/bus/truck – two-wheeler,7.6596784639956015,15.875649569703263,False,True,9.309,
+PET,Crossing paths,two-wheeler – two-wheeler,8.068328541334411,10.094801401689772,False,True,6.507,
+PET,Crossing paths,car/bus/truck – two-wheeler,8.370956975584207,6.248473040463635,True,True,1.201,
+PET,Crossing paths,two-wheeler – two-wheeler,-2.716584194257403,16.783859617383392,False,True,2.603,
+PET,Other,car/bus/truck – two-wheeler,-1.6640594619841704,17.45312527535353,False,False,7.508,
+PET,Crossing paths,two-wheeler – two-wheeler,19.227194407079484,24.960176210351488,False,True,3.403,
+PET,Crossing paths,car/bus/truck – two-wheeler,9.967858725847217,24.545191401093863,False,True,5.506,
+PET,Same approach,car/bus/truck – two-wheeler,19.94275943567328,24.94817490139336,True,True,0.3,
+PET,Crossing paths,car/bus/truck – two-wheeler,13.242444106837052,24.617301872158656,False,True,3.103,
+PET,Crossing paths,car/bus/truck – two-wheeler,15.75308586979693,22.67522269880321,False,True,5.706,
+PET,Crossing paths,car/bus/truck – two-wheeler,12.031145485497897,26.178371166894188,False,True,2.903,
+PET,Same approach,two-wheeler – two-wheeler,54.52226074047442,21.507502034552022,False,True,6.106,
+PET,Same approach,two-wheeler – two-wheeler,54.974244738598046,21.90101147003163,False,True,8.108,
+PET,Same approach,car/bus/truck – two-wheeler,20.41292802599368,4.950980144639473,False,False,2.503,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,-4.303896891816315,16.88719704858064,False,False,2.603,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,-4.931849673864472,19.959758821460333,True,False,0.1,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,11.938811697706022,11.492916443633852,False,False,5.806,
+PET,Crossing paths,car/bus/truck – two-wheeler,20.730865637536485,22.52926786756872,True,False,1.001,
+PET,Crossing paths,car/bus/truck – two-wheeler,20.615335188307064,26.038747466280675,False,False,4.004,
+PET,Crossing paths,two-wheeler – two-wheeler,25.676639274974946,26.510085665108136,False,True,8.408,
+PET,Crossing paths,car/bus/truck – two-wheeler,9.535488295707957,26.93100673637286,False,True,2.402,
+PET,Crossing paths,car/bus/truck – car/bus/truck,6.900111611439147,8.349346335964965,False,False,7.307,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,15.304254966956831,4.047477622188372,False,False,7.708,
+PET,Same approach,car/bus/truck – two-wheeler,17.66647423769343,6.648730735991626,False,True,7.708,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,14.349842618243002,10.943461456450036,False,True,8.709,
+PET,Crossing paths,car/bus/truck – two-wheeler,19.248662400865,10.431537876858664,False,True,5.606,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,-2.207678744206334,18.59198329268313,False,True,7.107,
+PET,Crossing paths,car/bus/truck – two-wheeler,-0.990172389235417,14.750757242265408,False,True,7.908,
+PET,Same approach,car/bus/truck – two-wheeler,18.210251753234324,19.803280466686804,True,False,0.901,
+PET,Same approach,car/bus/truck – car/bus/truck,54.62644100702772,17.61700522453593,True,False,0.2,
+PET,Crossing paths,car/bus/truck – two-wheeler,37.946508047660245,18.988850232625936,False,True,9.51,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,15.463238009621117,11.349478199789624,False,False,8.909,
+PET,Crossing paths,two-wheeler – two-wheeler,35.55529825738375,21.12888255240477,False,True,6.306,
+PET,Crossing paths,car/bus/truck – two-wheeler,6.457255954073456,22.047443778100597,False,False,2.102,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,9.609930105349155,17.70573502419485,False,False,6.707,
+PET,Crossing paths,two-wheeler – two-wheeler,32.38632518440684,23.64824955747757,True,True,0.801,
+PET,Crossing paths,car/bus/truck – two-wheeler,10.220075923776308,23.49100994111872,False,False,1.502,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,13.294122959020008,20.9237266968478,False,False,3.003,
+PET,Same approach,two-wheeler – two-wheeler,54.4633601265302,20.942198957148804,False,True,1.902,
+PET,Crossing paths,two-wheeler – two-wheeler,35.841532460543725,22.880164842017308,False,True,4.905,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,16.66043045169228,22.00554310401369,False,False,9.51,
+PET,Crossing paths,car/bus/truck – two-wheeler,12.024329540598494,22.724112310552464,False,False,4.404,
+PET,Crossing paths,car/bus/truck – two-wheeler,7.265284308509634,23.050176480899893,False,False,4.605,
+PET,Crossing paths,two-wheeler – two-wheeler,7.983334684663843,23.82945049225446,False,False,1.902,
+PET,Crossing paths,car/bus/truck – two-wheeler,13.097209492365076,25.483854392659747,False,False,5.305,
+PET,Crossing paths,car/bus/truck – two-wheeler,10.906067720656916,24.7347622795137,False,False,4.905,
+PET,Crossing paths,car/bus/truck – two-wheeler,37.4008244757947,19.441117855640005,False,True,5.906,
+PET,Crossing paths,two-wheeler – two-wheeler,35.315590838366234,21.379728354804957,True,True,1.201,
+PET,Crossing paths,two-wheeler – two-wheeler,38.96436860239248,19.88462398309949,False,True,9.51,
+PET,Crossing paths,car/bus/truck – car/bus/truck,3.527037782957552,20.186605915598765,True,False,1.001,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,2.3665725293928763,15.24911119037239,False,False,3.003,
+PET,Crossing paths,car/bus/truck – two-wheeler,9.713927987753683,22.90413372931036,False,False,3.103,
+PET,Same approach,car/bus/truck – car/bus/truck,11.278853250169412,38.43116787146383,False,False,9.409,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,12.590327115697018,20.019091419830136,True,False,1.001,
+PET,Crossing paths,car/bus/truck – two-wheeler,10.441167595346842,12.023837690073467,False,False,8.809,
+PET,Crossing paths,car/bus/truck – two-wheeler,12.040204113949224,21.86309961965599,False,True,1.602,
+PET,Crossing paths,car/bus/truck – two-wheeler,6.775851342426277,22.72061250402715,True,True,0.4,
+PET,Crossing paths,two-wheeler – two-wheeler,7.983334684663843,23.82945049225446,False,True,6.206,
+PET,Crossing paths,car/bus/truck – two-wheeler,13.373718601994364,24.308261031783456,False,True,8.509,
+PET,Crossing paths,car/bus/truck – two-wheeler,10.906067720656916,24.7347622795137,False,True,8.509,
+PET,Same approach,car/bus/truck – two-wheeler,8.243300701107437,30.707601453585667,False,False,6.406,
+PET,Crossing paths,two-wheeler – two-wheeler,-10.981118247230686,8.277757403750822,False,False,4.805,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,17.962669579806263,15.008334416282691,False,False,4.905,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,19.695222744663603,17.426941433589956,False,False,6.707,
+PET,Crossing paths,car/bus/truck – two-wheeler,22.94548777486655,24.20029584870145,False,False,3.203,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,16.145467345359013,16.795170723085803,True,False,0.601,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,17.170795753998846,19.713019558646067,False,False,2.603,
+PET,Crossing paths,car/bus/truck – two-wheeler,20.970134631995,26.11382805823879,True,False,0.801,
+PET,Crossing paths,two-wheeler – two-wheeler,7.461674223005524,8.075874868817468,False,True,6.006,
+PET,Crossing paths,car/bus/truck – two-wheeler,10.516929581804016,7.7051122098817215,False,True,6.406,
+PET,Crossing paths,two-wheeler – two-wheeler,15.165190474185913,7.478955504597272,False,True,4.204,
+PET,Same approach,two-wheeler – two-wheeler,7.322923060043601,34.51074506119502,False,False,3.103,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,15.360674133070548,14.605928145029084,False,False,4.104,
+PET,Same approach,car/bus/truck – two-wheeler,9.07304276667519,32.078512719691766,True,False,1.401,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,14.636973992709953,21.230368517228904,False,False,4.004,
+PET,Crossing paths,car/bus/truck – two-wheeler,16.662700262202378,22.452147342796508,False,False,8.308,
+PET,Same approach,car/bus/truck – car/bus/truck,54.70616886928831,20.61519181324673,False,False,3.103,
+PET,Crossing paths,car/bus/truck – two-wheeler,19.495440710621352,20.395662142234087,False,True,9.51,
+PET,Crossing paths,car/bus/truck – two-wheeler,20.679674900275497,20.100023955332848,False,True,9.81,
+PET,Same approach,car/bus/truck – car/bus/truck,54.418414665293525,20.91582487462812,True,False,-0.3,
+PET,Same approach,car/bus/truck – two-wheeler,54.97901258331822,20.533789060596867,False,False,7.407,
+PET,Crossing paths,car/bus/truck – two-wheeler,22.263888990594403,17.949693647375856,False,True,3.904,
+PET,Crossing paths,car/bus/truck – two-wheeler,23.184879742611407,17.951639487634726,False,True,3.504,
+PET,Crossing paths,car/bus/truck – two-wheeler,19.76826910803049,16.21502930445543,False,True,5.806,
+PET,Crossing paths,car/bus/truck – two-wheeler,19.56396184146856,19.766487927294843,False,True,2.903,
+PET,Crossing paths,two-wheeler – two-wheeler,19.18233542298623,12.089203289756544,False,True,9.009,
+PET,Crossing paths,two-wheeler – two-wheeler,20.258696660086123,23.16483106271671,False,True,2.803,
+PET,Crossing paths,car/bus/truck – two-wheeler,20.696219198768688,19.79788906320885,False,True,3.303,
+PET,Crossing paths,two-wheeler – two-wheeler,20.429207163960275,12.176274298742838,False,True,9.009,
+PET,Crossing paths,two-wheeler – two-wheeler,21.980053338508228,23.207711911989325,False,True,2.302,
+PET,Crossing paths,two-wheeler – two-wheeler,20.111806969994163,10.709961281698538,False,True,1.602,
+PET,Crossing paths,two-wheeler – two-wheeler,19.556539263655708,21.78216884173912,False,True,7.908,
+PET,Crossing paths,car/bus/truck – two-wheeler,16.744277687552877,27.90875195706685,False,True,5.806,
+PET,Crossing paths,car/bus/truck – two-wheeler,14.213081876681176,8.812666072661328,True,True,0.601,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,13.571197683495791,20.094072678382823,False,False,2.202,
+PET,Crossing paths,two-wheeler – two-wheeler,22.596829142983957,11.249325087483248,False,True,7.508,
+PET,Same approach,car/bus/truck – two-wheeler,4.141140273435923,6.490787809149405,False,False,3.003,
+PET,Crossing paths,two-wheeler – two-wheeler,9.439980688481736,4.129101662804021,False,False,3.504,
+PET,Crossing paths,two-wheeler – two-wheeler,21.644613852863603,9.404693538424096,False,True,8.809,
+PET,Crossing paths,two-wheeler – two-wheeler,12.25464271520051,27.692885438285096,False,True,8.909,
+PET,Same approach,two-wheeler – two-wheeler,53.91521432492941,20.2584520713539,False,True,2.002,
+PET,Crossing paths,two-wheeler – two-wheeler,19.97601150601464,9.374683876886074,False,True,3.103,
+PET,Crossing paths,two-wheeler – two-wheeler,8.968383015710144,9.60889498969181,False,True,3.504,
+PET,Crossing paths,car/bus/truck – two-wheeler,20.86668185616904,6.616134314040544,True,True,1.401,
+PET,Crossing paths,car/bus/truck – two-wheeler,21.207231343700197,7.174281767291483,False,True,4.304,
+PET,Crossing paths,car/bus/truck – two-wheeler,14.262438279201485,6.336846246667864,False,True,9.309,
+PET,Same approach,car/bus/truck – two-wheeler,18.67143129055312,3.2915802587330774,False,False,5.005,
+PET,Same approach,car/bus/truck – two-wheeler,18.912363871603016,3.6896000453031834,False,False,7.608,
+PET,Crossing paths,car/bus/truck – two-wheeler,21.79421060479269,26.640938130343205,False,False,8.408,
+PET,Same approach,two-wheeler – two-wheeler,9.364572926899012,38.3924771915816,True,False,0.1,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,21.20314156268412,10.167615366180202,False,False,4.905,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,21.025556001058103,10.298209942150406,False,False,2.102,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,5.666995230678141,15.550773127551574,False,False,1.802,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,11.880521878305208,20.77902432243953,False,False,9.209,
+PET,Crossing paths,car/bus/truck – two-wheeler,2.8564896803313085,13.00420979466534,False,False,4.505,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,12.097809656967064,21.183499778916268,True,False,1.201,
+PET,Crossing paths,car/bus/truck – two-wheeler,7.598348295671046,18.75756902702425,False,True,9.71,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,11.02089025999954,11.25635723976037,False,False,8.408,
+PET,Same approach,car/bus/truck – two-wheeler,3.04286309965736,9.036493367953286,True,True,0.4,
+PET,Crossing paths,two-wheeler – two-wheeler,8.271683945038365,6.446414075972687,False,True,1.802,
+PET,Crossing paths,two-wheeler – two-wheeler,11.563669485383665,4.888841259879167,False,True,9.109,
+PET,Crossing paths,car/bus/truck – two-wheeler,17.9109933647107,3.9565881702412886,True,True,0.4,
+PET,Crossing paths,two-wheeler – two-wheeler,-9.046045138403947,8.590670451527654,False,True,2.002,
+PET,Crossing paths,two-wheeler – two-wheeler,-9.359537292548646,7.563486109450848,False,False,4.204,
+PET,Crossing paths,two-wheeler – two-wheeler,-10.728061983098875,8.060367169342042,False,False,6.206,
+PET,Crossing paths,car/bus/truck – two-wheeler,9.950301883376053,10.047407720821717,False,True,4.905,
+PET,Same approach,car/bus/truck – two-wheeler,54.601432425891055,20.21216600230085,False,False,7.007,
+PET,Crossing paths,two-wheeler – two-wheeler,8.589231086278772,8.951241612707054,False,True,2.402,
+PET,Crossing paths,car/bus/truck – two-wheeler,34.54880691810326,14.702045918424115,False,False,8.008,
+PET,Crossing paths,car/bus/truck – two-wheeler,2.7892093547341377,13.22335345816365,False,False,2.102,
+PET,Crossing paths,car/bus/truck – two-wheeler,7.970200640762617,16.903543781973063,False,True,8.108,
+PET,Crossing paths,car/bus/truck – two-wheeler,35.55091849470193,19.22101901565197,False,False,2.903,
+PET,Crossing paths,car/bus/truck – two-wheeler,29.22231043952946,17.610714854564765,False,False,4.905,
+PET,Crossing paths,car/bus/truck – two-wheeler,1.95246335029864,16.058240824444987,False,False,6.707,
+PET,Same approach,car/bus/truck – two-wheeler,1.8282462749976929,7.763899738595713,False,False,1.602,
+PET,Crossing paths,two-wheeler – two-wheeler,7.950152761550978,7.549809093915353,False,False,6.907,
+PET,Crossing paths,two-wheeler – two-wheeler,8.63392940053317,6.454248656732127,False,False,8.208,
+PET,Crossing paths,car/bus/truck – two-wheeler,19.09664372141966,6.32155964850698,True,False,0.501,
+PET,Same approach,two-wheeler – two-wheeler,37.82080247503008,14.67367534020134,False,False,7.107,
+PET,Crossing paths,car/bus/truck – two-wheeler,33.36824003011088,22.13832538605909,True,False,0.801,
+PET,Crossing paths,two-wheeler – two-wheeler,35.54070526737203,20.947475623014387,True,False,1.301,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,35.73515107506666,13.042972588529768,False,False,1.702,
+PET,Crossing paths,two-wheeler – two-wheeler,8.41008166905513,-4.993196051341184,False,False,9.81,
+PET,Crossing paths,two-wheeler – two-wheeler,19.356968893225822,22.838789893483597,False,False,3.504,
+PET,Crossing paths,two-wheeler – two-wheeler,0.9519973360886076,22.07806434320108,False,False,5.405,
+PET,Crossing paths,two-wheeler – two-wheeler,7.037523254146834,24.432215445406317,False,True,7.708,
+PET,Crossing paths,two-wheeler – two-wheeler,8.645435773021301,-1.1342391589008454,False,False,2.603,
+PET,Crossing paths,two-wheeler – two-wheeler,6.864400790850832,4.550537767069757,False,False,2.703,
+PET,Other,two-wheeler – two-wheeler,10.032702680893252,-1.3133213019542505,False,False,3.403,
+PET,Crossing paths,car/bus/truck – two-wheeler,5.942639630845911,18.20829713349368,False,False,9.109,
+PET,Crossing paths,car/bus/truck – two-wheeler,0.840643610955147,14.359763714667777,False,False,7.307,
+PET,Crossing paths,two-wheeler – two-wheeler,4.426012765317624,7.456129312407845,False,True,5.005,
+PET,Crossing paths,two-wheeler – two-wheeler,4.184921126866366,8.91807368551946,False,True,5.105,
+PET,Other,car/bus/truck – two-wheeler,2.290172935283658,21.130651724405155,False,False,4.204,
+PET,Crossing paths,two-wheeler – two-wheeler,3.758843157709344,10.629727188997576,False,True,5.606,
+PET,Crossing paths,car/bus/truck – two-wheeler,22.30255327454408,18.11464731965309,False,False,7.207,
+PET,Crossing paths,car/bus/truck – car/bus/truck,27.60398959572353,17.972926675442434,False,False,9.009,
+PET,Crossing paths,car/bus/truck – car/bus/truck,14.874369736500098,18.25865522931691,False,False,9.91,
+PET,Crossing paths,car/bus/truck – two-wheeler,28.626728686172758,19.589141506185054,True,False,1.301,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,12.610346042023476,14.11276891317655,False,True,3.804,
+PET,Crossing paths,car/bus/truck – car/bus/truck,9.016889743532648,14.19233353640479,False,False,7.908,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,16.289611715104567,20.54043938510137,False,False,1.702,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,17.096551380520378,21.61244969956106,False,False,3.904,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,20.135780449497787,14.01131752958249,False,False,3.904,
+PET,Crossing paths,car/bus/truck – two-wheeler,22.419638951629327,18.22333483701899,False,True,6.707,
+PET,Crossing paths,two-wheeler – two-wheeler,19.05744393990821,8.56030401663836,False,True,8.909,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,12.24635922402909,9.338019220311963,False,True,2.803,
+PET,Crossing paths,car/bus/truck – two-wheeler,10.847134359980624,8.006586874200499,True,True,1.101,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,19.99718835413594,16.44232309331236,False,False,2.402,
+PET,Crossing paths,two-wheeler – two-wheeler,21.07327902087648,17.11233369490517,False,True,2.002,
+PET,Crossing paths,two-wheeler – two-wheeler,19.616738797715566,10.979148059723752,False,True,7.107,
+PET,Crossing paths,two-wheeler – two-wheeler,20.853006344347516,30.1263444498918,True,False,-0.3,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,18.85077649814541,24.779923114342036,True,False,1.101,
+PET,Crossing paths,two-wheeler – two-wheeler,21.49806932688088,27.9634426873005,True,False,1.101,
+PET,Crossing paths,two-wheeler – two-wheeler,21.400231970135177,29.029219860528386,False,False,4.204,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,18.201687414797505,38.477190589114194,False,True,6.507,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,12.80709890913056,10.54463193831735,True,True,0.701,
+PET,Crossing paths,car/bus/truck – two-wheeler,10.84006714373348,9.632562462352857,False,True,2.903,
+PET,Crossing paths,car/bus/truck – two-wheeler,23.34611462415495,18.897840544919116,False,True,3.504,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,14.265841438826284,12.371779677791183,True,True,1.101,
+PET,Crossing paths,two-wheeler – two-wheeler,24.940087027610865,21.498934536125457,False,True,7.207,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,10.42162104582834,7.854120436988646,False,True,4.805,
+PET,Crossing paths,car/bus/truck – two-wheeler,10.815700726848654,11.29521536364761,False,True,2.603,
+PET,Same approach,two-wheeler – two-wheeler,48.881056070919264,21.289559668120983,True,False,-0.1,
+PET,Crossing paths,two-wheeler – two-wheeler,18.818159582081403,35.877858228059004,False,True,8.208,
+PET,Crossing paths,two-wheeler – two-wheeler,28.896431030151437,20.34922941381939,False,False,6.707,
+PET,Crossing paths,two-wheeler – two-wheeler,19.05328103134821,34.91903273059656,False,True,7.508,
+PET,Crossing paths,two-wheeler – two-wheeler,19.470696809858016,33.13288021325794,False,True,7.107,
+PET,Crossing paths,two-wheeler – two-wheeler,25.83241135609074,22.134111817108195,False,True,8.108,
+PET,Crossing paths,two-wheeler – two-wheeler,-3.851456211213555,22.035837635554252,False,False,6.707,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,12.732787339337468,32.397139983268055,True,False,1.001,
+PET,Crossing paths,two-wheeler – two-wheeler,5.459124618120191,4.405556985162965,False,False,3.604,
+PET,Other,two-wheeler – two-wheeler,0.6733589421335163,22.42552689512046,False,False,4.304,
+PET,Other,car/bus/truck – two-wheeler,2.9018088188236466,23.618813878345197,False,False,9.009,
+PET,Crossing paths,car/bus/truck – two-wheeler,7.623559569169831,14.144742569580051,False,False,3.604,
+PET,Crossing paths,car/bus/truck – two-wheeler,19.746153527610502,14.236663284674949,True,False,0.801,
+PET,Crossing paths,two-wheeler – two-wheeler,7.203277840398162,8.99127247637497,False,True,2.703,
+PET,Crossing paths,car/bus/truck – two-wheeler,13.712660591934188,10.176734319916832,False,True,8.408,
+PET,Crossing paths,two-wheeler – two-wheeler,6.933131266990025,8.95252586357817,False,True,1.602,
+PET,Crossing paths,car/bus/truck – two-wheeler,14.090983897490656,10.24871696787092,False,True,5.105,
+PET,Crossing paths,car/bus/truck – two-wheeler,10.453058355479016,9.550435864510447,False,True,2.703,
+PET,Crossing paths,car/bus/truck – two-wheeler,14.47450653122702,10.31786561730602,False,True,3.103,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,22.489781815780823,11.269366618612288,False,True,2.002,
+PET,Crossing paths,two-wheeler – two-wheeler,10.041085179411072,10.876852375966218,False,True,1.802,
+PET,Same approach,car/bus/truck – two-wheeler,8.551797420185485,30.10864541264642,False,False,1.902,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,15.13118036250162,23.258792669246866,False,False,1.902,
+PET,Same approach,car/bus/truck – two-wheeler,8.551797420185485,30.10864541264642,True,False,0.601,
+PET,Crossing paths,car/bus/truck – two-wheeler,7.967331547866099,14.30497339348292,False,False,6.006,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,15.522166791866336,22.497516104948836,False,False,4.905,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,16.280403610707303,21.753485528762827,False,False,6.607,
+PET,Crossing paths,car/bus/truck – two-wheeler,32.46380339040644,17.052307749318224,False,True,3.203,
+PET,Crossing paths,two-wheeler – two-wheeler,31.37937061791566,17.993564745019984,False,True,2.803,
+PET,Crossing paths,car/bus/truck – two-wheeler,32.61690960498516,20.47871561355956,False,False,6.607,
+PET,Crossing paths,car/bus/truck – two-wheeler,17.57924553016173,5.028589763681491,False,True,8.308,
+PET,Crossing paths,car/bus/truck – two-wheeler,-16.967762471791602,19.08208689449917,False,True,5.906,
+PET,Crossing paths,two-wheeler – two-wheeler,10.718880279347765,22.270191199229195,False,True,2.603,
+PET,Same approach,car/bus/truck – two-wheeler,54.51891484373327,20.626550589477432,False,True,7.808,
+PET,Crossing paths,car/bus/truck – two-wheeler,18.191764021941715,5.552781566100557,False,True,5.806,
+PET,Same approach,car/bus/truck – car/bus/truck,54.51891484373327,20.626550589477432,False,False,2.302,
+PET,Crossing paths,two-wheeler – two-wheeler,7.613591096930974,35.58321039341892,False,True,1.902,
+PET,Crossing paths,car/bus/truck – two-wheeler,11.828994576620898,18.23872850023825,False,False,6.306,
+PET,Crossing paths,two-wheeler – two-wheeler,9.035540321365689,9.172650278207314,False,False,6.106,
+PET,Crossing paths,car/bus/truck – two-wheeler,22.20048261673004,18.11570892100948,True,False,1.301,
+PET,Crossing paths,car/bus/truck – two-wheeler,19.259470095485025,14.51428744684628,False,False,8.308,
+PET,Crossing paths,two-wheeler – two-wheeler,20.21390482278552,8.302327479319356,False,True,7.708,
+PET,Crossing paths,car/bus/truck – two-wheeler,19.45951537420789,23.19219289580025,False,True,8.809,
+PET,Same approach,car/bus/truck – two-wheeler,54.674523221417125,21.47056663322717,False,False,2.603,
+PET,Crossing paths,car/bus/truck – two-wheeler,16.19363132698806,8.100018918761124,False,False,7.107,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,15.87956549068774,20.17130003181385,False,True,7.708,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,13.339370713850617,24.400295986258747,False,False,5.105,
+PET,Crossing paths,car/bus/truck – two-wheeler,20.68621903495389,13.15213852328381,False,True,4.905,
+PET,Crossing paths,car/bus/truck – two-wheeler,20.472508388714434,10.153871112395558,True,True,1.301,
+PET,Crossing paths,two-wheeler – two-wheeler,19.67696355365743,21.269193766128566,False,True,3.704,
+PET,Crossing paths,car/bus/truck – two-wheeler,18.207540014858317,15.190717268000746,False,True,3.904,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,18.491534961975063,21.26299556187493,False,True,9.51,
+PET,Crossing paths,car/bus/truck – two-wheeler,20.252832648890024,10.198087518488334,False,True,6.707,
+PET,Crossing paths,car/bus/truck – two-wheeler,19.94176196078025,13.478194588845763,True,True,0.4,
+PET,Crossing paths,two-wheeler – two-wheeler,19.18893712360764,10.67392287889134,False,True,4.705,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,19.35867386473029,20.50416597591542,False,True,3.103,
+PET,Same approach,car/bus/truck – two-wheeler,9.374393004455383,34.0086612669245,False,True,8.008,
+PET,Crossing paths,car/bus/truck – two-wheeler,11.38851446394761,12.774779807379112,False,False,7.608,
+PET,Same approach,car/bus/truck – two-wheeler,11.151222321124012,35.00483233373953,False,True,3.403,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,13.963738424708897,5.676509755915321,False,False,5.506,
+PET,Same approach,car/bus/truck – two-wheeler,11.295170955895532,34.94263716121176,False,True,7.708,
+PET,Crossing paths,two-wheeler – two-wheeler,54.118562839675896,13.43167278378736,False,True,7.708,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,12.974515278675758,25.377989140828216,False,False,2.202,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,13.783020431897432,6.073345100922434,True,False,1.401,
+PET,Crossing paths,car/bus/truck – two-wheeler,5.107940120230322,16.097020930458548,True,True,1.401,
+PET,Crossing paths,car/bus/truck – two-wheeler,51.30067557386746,14.120086476625938,False,False,4.805,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,10.119118130860809,14.464762483737411,False,False,2.903,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,12.751676865815613,13.120466215554725,False,False,5.005,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,11.5127686889924,14.509055924542102,False,False,6.707,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,14.971355912471395,4.912271649794552,False,False,9.109,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,14.152893365962594,4.689067071557608,False,False,7.407,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,9.948144091267942,4.46356048277651,False,False,3.504,
+PET,Crossing paths,car/bus/truck – two-wheeler,15.45073458902962,7.681980954381706,False,False,8.308,
+PET,Crossing paths,car/bus/truck – two-wheeler,6.804360128958188,7.210559831707006,False,False,4.304,
+PET,Crossing paths,car/bus/truck – two-wheeler,6.513967377182323,7.112774470748776,False,False,6.106,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,16.554173796863246,19.0149313068725,True,False,0.901,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,15.671685942075614,14.807934296050618,True,False,0.601,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,19.215776055295287,14.47117651418829,False,False,8.509,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,16.519292970397974,9.32071232099999,False,True,5.005,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,16.931980357867047,9.48557823310868,False,True,9.209,
+PET,Crossing paths,two-wheeler – two-wheeler,18.86044873859048,5.916499542239011,False,True,7.007,
+PET,Crossing paths,two-wheeler – two-wheeler,18.79787524309224,30.97568337560064,False,False,5.506,
+PET,Crossing paths,two-wheeler – two-wheeler,20.95423334654217,24.995999289691785,True,True,1.401,
+PET,Crossing paths,two-wheeler – two-wheeler,7.900086396428662,23.696032736055376,False,True,8.609,
+PET,Crossing paths,car/bus/truck – two-wheeler,4.31493185939228,17.10644291308804,False,False,7.307,
+PET,Same approach,two-wheeler – two-wheeler,53.90339274352565,21.54672855806369,True,True,0.2,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,9.67575448362492,17.07873182681426,False,False,4.304,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,9.225053874219448,21.251173945791145,False,True,2.102,
+PET,Same approach,car/bus/truck – two-wheeler,54.18302614990979,20.4943785246797,False,True,6.907,
+PET,Crossing paths,car/bus/truck – two-wheeler,19.91232127949325,10.247752907680033,False,True,6.406,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,9.643191563324828,3.733065891170412,True,False,0.601,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,9.517084756266978,3.1196033776013765,False,False,2.603,
+PET,Crossing paths,car/bus/truck – two-wheeler,14.313825929780696,-0.1804855177888075,False,True,6.707,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,16.758342970646368,29.190655483090897,False,False,6.607,
+PET,Crossing paths,car/bus/truck – two-wheeler,19.95009232057103,10.973917968356917,False,True,2.603,
+PET,Crossing paths,car/bus/truck – two-wheeler,14.41539784323687,-0.506765696062404,True,True,0.601,
+PET,Crossing paths,car/bus/truck – two-wheeler,19.17694551229085,23.30274590643428,False,True,8.609,
+PET,Crossing paths,two-wheeler – two-wheeler,18.786436607539564,29.73647256764374,False,True,2.202,
+PET,Crossing paths,two-wheeler – two-wheeler,20.897700816068568,17.967375546403836,False,True,4.905,
+PET,Crossing paths,car/bus/truck – two-wheeler,20.863785865481702,25.26432879836086,False,True,9.009,
+PET,Crossing paths,car/bus/truck – two-wheeler,11.46068924699244,4.391590621867759,False,True,6.807,
+PET,Same approach,car/bus/truck – two-wheeler,54.88247394134721,21.317060237360856,False,False,4.805,
+PET,Crossing paths,car/bus/truck – two-wheeler,10.691371586018509,5.091279059523514,False,True,5.405,
+PET,Same approach,two-wheeler – two-wheeler,54.96411065213214,21.87127360051161,False,False,2.603,
+PET,Crossing paths,two-wheeler – two-wheeler,11.906696830729288,5.668410141009243,False,True,8.509,
+PET,Crossing paths,car/bus/truck – two-wheeler,-6.353889243149676,12.972528590540144,False,True,3.804,
+PET,Same approach,car/bus/truck – two-wheeler,16.1677487492379,-6.009437705586773,False,True,1.702,
+PET,Crossing paths,car/bus/truck – two-wheeler,-11.32042864641992,14.29923509400732,True,True,1.201,
+PET,Same approach,two-wheeler – two-wheeler,3.618095793108603,7.108146256942827,False,True,5.405,
+PET,Crossing paths,car/bus/truck – two-wheeler,14.36358656920919,4.31087024437999,False,False,3.303,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,12.08375601013089,6.056279172826096,False,False,1.802,
+PET,Same approach,two-wheeler – two-wheeler,54.96411065213214,21.87127360051161,False,False,5.506,
+PET,Crossing paths,two-wheeler – two-wheeler,9.54710661791831,-4.573380048206087,False,False,3.403,
+PET,Same approach,car/bus/truck – two-wheeler,29.29384487336569,21.02842267079375,False,False,8.108,
+PET,Crossing paths,two-wheeler – two-wheeler,18.9665810643292,14.786514666701684,False,False,7.808,
+PET,Crossing paths,car/bus/truck – two-wheeler,14.976884043277224,6.0386640760878425,False,False,9.109,
+PET,Crossing paths,car/bus/truck – car/bus/truck,12.109181555804907,27.84124896650584,False,False,6.106,
+PET,Same approach,car/bus/truck – car/bus/truck,-19.8070640174387,14.574712707292203,False,False,4.204,
+PET,Crossing paths,car/bus/truck – car/bus/truck,6.470482352910471,14.998064441550293,False,False,6.306,
+PET,Same approach,car/bus/truck – two-wheeler,-11.381022958689384,19.20640868728254,True,False,0.2,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,12.842814233091536,12.710618050094894,False,False,8.509,
+PET,Crossing paths,car/bus/truck – two-wheeler,-2.6591752534885744,13.76080316022602,False,False,8.308,
+PET,Crossing paths,car/bus/truck – car/bus/truck,11.659489122200918,29.91253823073193,True,False,0.801,
+PET,Same approach,car/bus/truck – car/bus/truck,-19.8070640174387,14.574712707292203,True,False,0.4,
+PET,Crossing paths,car/bus/truck – car/bus/truck,11.688569809120557,29.677664735031914,False,False,7.908,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,10.478923935716828,17.77584210359638,False,False,2.302,
+PET,Crossing paths,car/bus/truck – car/bus/truck,24.54722029206896,17.723673992669042,False,False,4.004,
+PET,Crossing paths,car/bus/truck – two-wheeler,22.419071781347093,16.39357979839704,False,True,9.309,
+PET,Same approach,car/bus/truck – two-wheeler,15.60016325119482,19.134563136436416,False,False,8.108,
+PET,Same approach,car/bus/truck – two-wheeler,-7.449487975542321,19.527406521657905,False,False,2.102,
+PET,Same approach,car/bus/truck – two-wheeler,-4.313409249768659,17.905244304156664,False,False,5.105,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,16.570316373026927,19.381967096745708,True,False,1.001,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,8.932917577224682,20.445079526222838,False,False,2.102,
+PET,Crossing paths,car/bus/truck – car/bus/truck,11.006883569451077,23.09098413533301,False,False,6.306,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,11.296975391580837,17.61611725980215,False,False,8.709,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,12.62550112952746,15.271228961279018,False,False,1.802,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,12.842814233091536,12.710618050094894,True,False,0.801,
+PET,Crossing paths,car/bus/truck – two-wheeler,4.7261149183864575,6.849210212512868,False,False,4.705,
+PET,Crossing paths,car/bus/truck – two-wheeler,8.22926376260749,-0.5198101242044981,False,False,4.004,
+PET,Crossing paths,car/bus/truck – two-wheeler,5.825165791133568,23.02065431621104,False,False,4.404,
+PET,Crossing paths,car/bus/truck – two-wheeler,17.12764924932063,22.787341367643503,False,False,2.002,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,18.57608042677274,14.347679093966375,False,False,6.106,
+PET,Crossing paths,car/bus/truck – two-wheeler,21.314470982720422,9.790959561446575,False,True,8.509,
+PET,Crossing paths,car/bus/truck – car/bus/truck,26.33886180744139,17.151326132791915,False,False,6.907,
+PET,Crossing paths,car/bus/truck – two-wheeler,22.43308035538954,14.169805139384213,False,True,4.705,
+PET,Crossing paths,car/bus/truck – two-wheeler,22.440688452170445,15.716811546878535,False,True,2.202,
+PET,Crossing paths,two-wheeler – two-wheeler,22.137425715833903,19.323987763701783,True,True,1.101,
+PET,Crossing paths,car/bus/truck – two-wheeler,24.14839915993094,23.353369185513618,True,True,0.701,
+PET,Crossing paths,two-wheeler – two-wheeler,22.339258168343807,24.259450781894746,False,True,9.81,
+PET,Crossing paths,two-wheeler – two-wheeler,22.71492447256472,21.27486868651666,False,True,7.808,
+PET,Same approach,car/bus/truck – two-wheeler,15.60016325119482,19.134563136436416,False,False,1.502,
+PET,Same approach,car/bus/truck – two-wheeler,54.64363532108127,20.556745879383307,True,False,1.301,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,4.291674330811841,11.839675156256968,False,False,6.406,
+PET,Crossing paths,two-wheeler – two-wheeler,9.25866582755723,-4.466612737727593,False,False,8.809,
+PET,Same approach,car/bus/truck – two-wheeler,54.43543753979214,20.96995377535794,True,False,0.0,
+PET,Crossing paths,car/bus/truck – two-wheeler,16.924205200871175,22.144273421767583,False,False,7.207,
+PET,Crossing paths,two-wheeler – two-wheeler,3.5739946881625317,27.17937462312692,False,False,2.703,
+PET,Crossing paths,two-wheeler – two-wheeler,5.433757541655111,27.190756963810752,False,False,4.505,
+PET,Crossing paths,two-wheeler – two-wheeler,3.4199080120166885,27.41721506550128,False,False,3.403,
+PET,Crossing paths,two-wheeler – two-wheeler,-0.4312908307605981,23.49792095047712,False,False,9.81,
+PET,Crossing paths,two-wheeler – two-wheeler,3.712491419757576,23.85668684470245,False,False,9.61,
+PET,Same approach,car/bus/truck – two-wheeler,16.645054660874372,0.5940442701572295,False,True,4.304,
+PET,Crossing paths,car/bus/truck – two-wheeler,12.328739356046354,10.074445900056508,False,True,4.805,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,-1.3224252532195966,22.94899487687918,True,True,0.601,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,1.6740020846364907,21.83966879660817,False,True,3.003,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,-4.492054183156766,23.41089920318987,True,True,-0.2,
+PET,Crossing paths,car/bus/truck – car/bus/truck,16.93192116211074,8.669038790872793,False,False,8.609,
+PET,Crossing paths,car/bus/truck – two-wheeler,18.61950062629408,20.61394259971552,False,True,7.608,
+PET,Crossing paths,two-wheeler – two-wheeler,1.7212023557698983,20.49637293288537,True,True,1.201,
+PET,Crossing paths,car/bus/truck – two-wheeler,1.9282611864143469,11.92304696705365,False,True,9.309,
+PET,Crossing paths,two-wheeler – two-wheeler,18.42156252953528,18.90949820098245,False,True,6.106,
+PET,Crossing paths,car/bus/truck – two-wheeler,13.902140762172005,23.37984120760887,False,True,4.204,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,15.916302716179914,18.528485706671344,True,False,0.3,
+PET,Crossing paths,two-wheeler – two-wheeler,18.881966362770655,4.027419469424817,False,False,7.307,
+PET,Crossing paths,two-wheeler – two-wheeler,18.831929406371422,7.624075640061258,False,False,5.506,
+PET,Crossing paths,two-wheeler – two-wheeler,18.427292588554675,21.40599482622296,False,False,5.606,
+PET,Crossing paths,two-wheeler – two-wheeler,19.60242478708527,23.19816312121942,False,True,4.204,
+PET,Crossing paths,two-wheeler – two-wheeler,18.55812262586593,17.55482570138336,True,True,0.3,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,16.30282106736792,17.7255204396944,False,False,9.309,
+PET,Crossing paths,car/bus/truck – two-wheeler,-4.84217664095934,20.517164427094613,True,False,-0.1,
+PET,Crossing paths,two-wheeler – two-wheeler,4.056668030383861,21.983608799216142,False,True,9.109,
+PET,Crossing paths,car/bus/truck – two-wheeler,1.836788970356095,12.125494580009777,False,True,3.904,
+PET,Same approach,car/bus/truck – two-wheeler,6.068239345325225,28.4884092374161,False,True,7.508,
+PET,Crossing paths,two-wheeler – two-wheeler,1.246825299797947,15.400437180566003,False,True,9.91,
+PET,Same approach,car/bus/truck – two-wheeler,10.526499529771684,-4.113041708148964,False,True,9.409,
+PET,Same approach,car/bus/truck – two-wheeler,10.589204615923286,2.7970870518470363,False,True,6.707,
+PET,Crossing paths,car/bus/truck – two-wheeler,13.485228730624083,22.53757110800318,False,False,2.202,
+PET,Crossing paths,car/bus/truck – two-wheeler,13.707521689830584,7.921659944632463,True,True,1.301,
+PET,Crossing paths,car/bus/truck – two-wheeler,12.2091726969256,-4.060570767903836,False,False,6.807,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,12.068337743745444,6.289884479000108,False,False,2.903,
+PET,Crossing paths,two-wheeler – two-wheeler,2.466611990850447,10.582778791403165,False,True,3.003,
+PET,Crossing paths,two-wheeler – two-wheeler,27.347226375078225,6.666521512224755,False,True,7.808,
+PET,Crossing paths,two-wheeler – two-wheeler,24.86074749385721,24.499413691285184,False,True,6.206,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,26.59689580294736,19.727092082172515,False,True,8.308,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,26.89506085495496,13.297908431003334,False,True,7.608,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,24.410071747665665,16.058131929014014,False,True,7.307,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,13.273630097586532,-6.506812261439323,False,False,8.909,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,29.133920244649477,11.817489740786849,False,False,4.104,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,8.194052413615823,9.178081642003194,False,True,6.807,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,10.876765341772286,-2.6018973357307824,False,True,8.509,
+PET,Crossing paths,two-wheeler – two-wheeler,9.167590282142008,22.82000252086876,False,True,3.203,
+PET,Crossing paths,two-wheeler – two-wheeler,9.8060704379366,8.122953939700635,False,True,2.002,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,9.853747107728418,7.480524994501805,False,True,8.408,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,14.989285877765608,-7.406656626922349,False,True,2.803,
+PET,Crossing paths,two-wheeler – two-wheeler,19.378430067076795,22.4542085670854,True,False,0.2,
+PET,Crossing paths,car/bus/truck – two-wheeler,5.479465357590568,22.95818426855612,False,False,2.703,
+PET,Crossing paths,two-wheeler – two-wheeler,24.529922903893112,23.58378534207564,False,False,4.805,
+PET,Crossing paths,two-wheeler – two-wheeler,15.708933819615488,23.57833257186555,False,False,7.908,
+PET,Same approach,two-wheeler – two-wheeler,23.747533179111755,7.148548737466906,False,True,4.004,
+PET,Crossing paths,two-wheeler – two-wheeler,18.78452507674719,8.193893684172386,True,True,1.201,
+PET,Other,two-wheeler – two-wheeler,-14.00271965110692,7.948261789156092,False,True,3.504,
+PET,Crossing paths,two-wheeler – two-wheeler,18.571157140315595,4.703502452978806,False,False,8.609,
+PET,Crossing paths,two-wheeler – two-wheeler,14.80854287764186,-5.51977677084027,True,False,0.801,
+PET,Crossing paths,two-wheeler – two-wheeler,20.727395429263908,25.799243086181384,False,True,9.81,
+PET,Crossing paths,car/bus/truck – two-wheeler,9.030423579180487,26.8107190491813,False,True,7.808,
+PET,Crossing paths,two-wheeler – two-wheeler,24.35017262615375,25.788647274474947,False,True,5.305,
+PET,Crossing paths,two-wheeler – two-wheeler,15.728776437714728,27.134558422489075,True,True,0.4,
+PET,Crossing paths,car/bus/truck – two-wheeler,12.177877685514014,30.084713151196343,False,True,3.203,
+PET,Crossing paths,two-wheeler – two-wheeler,15.241152213758635,28.39166343427765,False,True,9.61,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,-10.41487190344617,20.09521989840454,True,False,0.2,
+PET,Crossing paths,car/bus/truck – two-wheeler,44.79135720390929,16.137609321998703,False,False,8.408,
+PET,Crossing paths,car/bus/truck – two-wheeler,41.03489509913154,15.818113675814384,False,False,7.007,
+PET,Crossing paths,car/bus/truck – two-wheeler,20.53590078593548,14.17677490018301,False,False,9.209,
+PET,Crossing paths,car/bus/truck – two-wheeler,0.9311361419770624,14.387910249005325,False,False,2.002,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,39.431055537723815,14.349676771872913,False,False,5.806,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,28.72315686480337,14.238850065140545,False,False,6.006,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,19.854062585019264,16.477694391256154,False,False,7.407,
+PET,Crossing paths,two-wheeler – two-wheeler,25.28730333908605,7.44856518500002,False,False,9.51,
+PET,Crossing paths,two-wheeler – two-wheeler,25.91097700218393,10.81782586409781,False,False,4.304,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,14.529900184142177,29.44322709834885,False,False,8.509,
+PET,Crossing paths,car/bus/truck – two-wheeler,0.7802272493375193,14.771319985159971,False,False,3.804,
+PET,Crossing paths,car/bus/truck – two-wheeler,7.608091662945777,19.67790941627497,False,True,9.91,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,13.042191081921676,19.667421615652955,False,False,6.507,
+PET,Crossing paths,car/bus/truck – two-wheeler,16.04897707995375,38.24327348332278,False,True,9.81,
+PET,Crossing paths,two-wheeler – two-wheeler,5.731179034484473,7.02685307259198,False,False,3.203,
+PET,Crossing paths,car/bus/truck – two-wheeler,-0.5879736909066267,15.434657668653848,False,False,5.606,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,28.664339965578712,7.642974487655432,False,False,2.503,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,18.495365935220804,6.636824289958181,False,False,1.602,
+PET,Crossing paths,car/bus/truck – two-wheeler,7.573930931734369,21.36640895006988,False,True,6.607,
+PET,Crossing paths,car/bus/truck – two-wheeler,6.338649701607822,20.64225434920626,False,True,7.608,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,11.31492293388662,19.339207370884893,False,False,4.605,
+PET,Crossing paths,car/bus/truck – two-wheeler,16.04897707995375,38.24327348332278,False,True,7.608,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,11.913780306255276,14.168610805773746,False,False,3.704,
+PET,Crossing paths,car/bus/truck – two-wheeler,-7.945082983039321,18.55791312514815,False,True,1.502,
+PET,Same approach,car/bus/truck – two-wheeler,16.798010737507184,-7.312455036231937,False,False,3.003,
+PET,Crossing paths,two-wheeler – two-wheeler,17.992610152747677,1.2533629212151085,False,True,5.806,
+PET,Other,two-wheeler – two-wheeler,25.798803869990845,4.369897007208531,False,False,9.309,
+PET,Crossing paths,car/bus/truck – two-wheeler,7.922962722087153,16.17766740709291,False,True,5.405,
+PET,Crossing paths,two-wheeler – two-wheeler,7.600686718235753,19.94161574626623,False,True,2.002,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,10.29025471966166,9.810176357356484,False,True,1.802,
+PET,Crossing paths,car/bus/truck – two-wheeler,6.237417700221997,16.06384765708853,False,True,5.906,
+PET,Crossing paths,two-wheeler – two-wheeler,6.313292258000965,19.45379368347716,False,True,2.302,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,7.672374883039727,11.086623641818866,False,True,2.803,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,19.403328518618096,16.251917211347713,True,False,0.601,
+PET,Crossing paths,car/bus/truck – two-wheeler,15.220758402336408,6.785704930203359,False,True,2.603,
+PET,Same approach,car/bus/truck – two-wheeler,54.212528187028326,20.34408522213624,False,False,6.106,
+PET,Same approach,car/bus/truck – two-wheeler,12.597257196109148,5.979231240426171,False,True,6.707,
+PET,Crossing paths,car/bus/truck – two-wheeler,10.365642367144964,7.526065872039767,False,True,8.709,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,11.97809504774019,11.967080192666462,False,False,1.802,
+PET,Other,car/bus/truck – car/bus/truck,14.607519822201752,4.879872945658225,True,False,0.601,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,13.563387716886998,6.032798532771452,False,False,3.804,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,14.2632517058468,6.328351529066194,False,False,6.707,
+PET,Crossing paths,car/bus/truck – two-wheeler,36.40028469546118,20.688055974612517,False,True,9.51,
+PET,Same approach,two-wheeler – two-wheeler,-15.693308814778398,9.476414115638946,False,True,4.705,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,13.88428455621789,37.74032327440956,False,True,5.405,
+PET,Crossing paths,two-wheeler – two-wheeler,11.17271370162317,7.537904867654181,False,True,4.304,
+PET,Same approach,car/bus/truck – two-wheeler,3.4508040566100697,10.81134277481546,False,True,4.605,
+PET,Crossing paths,car/bus/truck – two-wheeler,12.02981095974496,7.593743080256917,False,True,1.602,
+PET,Crossing paths,two-wheeler – two-wheeler,32.47142498064358,8.744853814995121,False,True,2.002,
+PET,Crossing paths,car/bus/truck – two-wheeler,15.874401599476874,5.180868731522502,False,True,7.007,
+PET,Same approach,car/bus/truck – two-wheeler,54.82476491631159,20.61187217268676,False,True,4.905,
+PET,Crossing paths,two-wheeler – two-wheeler,4.43599816454105,14.22918366337248,False,True,4.204,
+PET,Crossing paths,two-wheeler – two-wheeler,-8.976145824544533,21.66952967287401,False,True,5.305,
+PET,Crossing paths,car/bus/truck – car/bus/truck,18.808219844700726,13.330226362190915,False,False,7.808,
+PET,Crossing paths,car/bus/truck – two-wheeler,14.11658420419627,-5.77389826330124,False,True,1.902,
+PET,Crossing paths,car/bus/truck – two-wheeler,5.502276278942219,14.185064703898131,True,True,1.401,
+PET,Crossing paths,car/bus/truck – two-wheeler,-13.289004739949384,21.453737319834577,False,True,3.604,
+PET,Crossing paths,car/bus/truck – two-wheeler,15.90190323211896,11.268878499940216,False,True,5.005,
+PET,Crossing paths,car/bus/truck – two-wheeler,15.845441389782543,20.17236113535508,False,True,7.007,
+PET,Same approach,two-wheeler – two-wheeler,54.676990447632775,21.39066471832545,False,True,9.009,
+PET,Crossing paths,car/bus/truck – two-wheeler,17.7556197232976,23.52863328931829,False,True,4.905,
+PET,Other,two-wheeler – two-wheeler,2.9026226072746955,24.07589160093627,False,True,3.203,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,16.630759891528747,38.428360201887045,False,True,8.308,
+PET,Crossing paths,two-wheeler – two-wheeler,18.215584407073056,34.941252263141244,False,True,4.505,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,18.19058738780496,17.63447673181836,False,False,3.403,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,14.736177854128051,19.802223801189356,False,False,8.609,
+PET,Crossing paths,car/bus/truck – two-wheeler,43.3536544948557,15.00792025794585,False,True,6.607,
+PET,Crossing paths,car/bus/truck – two-wheeler,13.464359564298132,6.2949091708596985,False,False,7.908,
+PET,Crossing paths,car/bus/truck – two-wheeler,15.36976034674186,1.4081410488129034,False,False,3.203,
+PET,Crossing paths,car/bus/truck – car/bus/truck,11.798758967125666,8.92217446342217,False,False,8.609,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,12.1016537117382,13.454227606006183,False,False,9.409,
+PET,Other,two-wheeler – two-wheeler,6.912830020404096,8.745741151629588,False,False,3.203,
+PET,Other,two-wheeler – two-wheeler,11.489995382638453,0.1168025451920801,False,False,3.103,
+PET,Other,car/bus/truck – two-wheeler,4.418597249412491,12.05413000176685,False,False,5.305,
+PET,Crossing paths,two-wheeler – two-wheeler,42.78934850855664,17.76867497800234,False,True,7.508,
+PET,Crossing paths,two-wheeler – two-wheeler,13.254230606813648,8.966245224585084,False,True,9.409,
+PET,Crossing paths,car/bus/truck – two-wheeler,12.213474873195972,12.570903550391815,False,True,8.709,
+PET,Crossing paths,two-wheeler – two-wheeler,33.90695835636836,15.513449757593872,True,True,1.201,
+PET,Same approach,car/bus/truck – two-wheeler,54.50642797618406,20.3246546946644,False,False,8.809,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,20.81212909880153,9.545065161681343,True,False,0.4,
+PET,Crossing paths,car/bus/truck – two-wheeler,20.57251514466676,6.78510963387513,False,False,8.809,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,24.82899087555974,13.262937367060088,True,False,1.401,
+PET,Crossing paths,car/bus/truck – two-wheeler,18.78869220736539,4.300284283288765,False,False,9.009,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,12.898464265730144,20.364542512007915,False,False,2.102,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,10.127270646305696,20.36725476042016,True,False,0.501,
+PET,Crossing paths,car/bus/truck – car/bus/truck,4.01967690070253,23.83124003889892,True,False,1.201,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,2.940469979315764,17.733085014006235,False,False,4.004,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,10.396777084130523,17.741061676638722,False,False,2.703,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,7.387937994335438,17.734372431481585,True,False,1.101,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,-1.8610283324877703,15.46386871583907,False,False,3.003,
+PET,Crossing paths,car/bus/truck – two-wheeler,44.26810843840815,15.255829873258437,False,True,8.709,
+PET,Same approach,car/bus/truck – two-wheeler,12.735898255516464,26.68792370046281,False,True,8.809,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,10.219244331768817,17.63186489969548,False,False,4.805,
+PET,Crossing paths,car/bus/truck – two-wheeler,12.735898255516464,26.68792370046281,False,True,6.607,
+PET,Same approach,car/bus/truck – car/bus/truck,-19.43379727930308,14.732463687606105,False,False,3.203,
+PET,Crossing paths,car/bus/truck – two-wheeler,15.18809304056988,38.38340056327546,False,True,7.608,
+PET,Crossing paths,car/bus/truck – two-wheeler,12.6564355654443,30.068419933082804,False,True,5.305,
+PET,Crossing paths,car/bus/truck – two-wheeler,12.95129785222249,30.135142916595417,False,True,1.802,
+PET,Crossing paths,two-wheeler – two-wheeler,6.572190280734822,31.149863954650417,False,True,6.507,
+PET,Crossing paths,two-wheeler – two-wheeler,5.44375443023277,31.117230075842567,False,True,8.408,
+PET,Crossing paths,two-wheeler – two-wheeler,13.463773001529264,31.343429491957487,False,True,3.203,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,6.936880882981194,17.66156563287799,False,False,3.003,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,-2.3880290332747416,15.296844790309212,False,False,1.502,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,9.796211920214294,15.391484116643104,False,False,8.909,
+PET,Crossing paths,car/bus/truck – two-wheeler,41.49374405531892,14.484975290192494,False,True,2.402,
+PET,Crossing paths,two-wheeler – two-wheeler,49.965165956471445,10.819652661848272,False,False,6.907,
+PET,Crossing paths,car/bus/truck – two-wheeler,9.17235703439254,31.436238269522374,True,False,0.4,
+PET,Crossing paths,car/bus/truck – two-wheeler,12.60463163603047,28.3243076892133,False,True,9.81,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,7.145569662889707,17.679677992098394,False,False,9.61,
+PET,Crossing paths,car/bus/truck – two-wheeler,15.18809304056988,38.38340056327546,False,True,5.105,
+PET,Crossing paths,car/bus/truck – two-wheeler,16.883385826456472,5.243250812132234,False,True,6.206,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,13.245568072295816,31.68004754643557,False,True,8.609,
+PET,Same approach,car/bus/truck – two-wheeler,10.832656010285916,38.13704639700861,False,True,5.906,
+PET,Crossing paths,car/bus/truck – two-wheeler,43.58600591508919,17.55849123820246,False,True,1.702,
+PET,Crossing paths,car/bus/truck – two-wheeler,43.73335660319136,17.735268732586206,False,True,3.604,
+PET,Crossing paths,two-wheeler – two-wheeler,39.35438014088852,20.21501963829816,False,True,7.808,
+PET,Crossing paths,car/bus/truck – two-wheeler,15.021258625574308,6.540050316045704,False,False,8.108,
+PET,Crossing paths,car/bus/truck – two-wheeler,12.022415537176911,8.505177400318772,False,True,6.607,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,1.7321645273108546,21.3169647720966,True,False,0.901,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,2.134191134295359,21.141047948152877,False,False,5.305,
+PET,Same approach,two-wheeler – two-wheeler,-11.209783677679496,22.217016898342543,True,False,-0.1,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,13.2105632481111,25.526827957699854,False,False,7.407,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,15.95440671166014,22.71801888662167,True,False,0.4,
+PET,Crossing paths,two-wheeler – two-wheeler,23.548687246715957,26.397397043708853,False,True,3.403,
+PET,Crossing paths,two-wheeler – two-wheeler,26.835143495255966,26.061683163557785,False,True,4.204,
+PET,Crossing paths,car/bus/truck – two-wheeler,12.058237796663857,27.825469666994064,False,False,3.504,
+PET,Crossing paths,car/bus/truck – two-wheeler,9.001150921278676,28.053182375444035,False,False,4.705,
+PET,Crossing paths,car/bus/truck – two-wheeler,8.687862852967474,27.9465964687616,False,False,7.207,
+PET,Crossing paths,car/bus/truck – two-wheeler,3.691678885211021,21.123120470500027,False,False,2.102,
+PET,Crossing paths,two-wheeler – two-wheeler,19.599122967537923,22.611875874374945,False,True,4.605,
+PET,Crossing paths,two-wheeler – two-wheeler,20.350090875991903,8.633312050358828,True,True,0.601,
+PET,Same approach,car/bus/truck – two-wheeler,20.89612993699193,4.66110346815975,False,False,3.804,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,16.556807427193696,21.57087057855556,False,False,1.902,
+PET,Crossing paths,car/bus/truck – two-wheeler,20.78653094464912,26.12995870397942,False,False,7.608,
+PET,Other,two-wheeler – two-wheeler,27.464970401514307,10.044174916916685,False,False,4.304,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,15.470160468581954,17.064938830131357,False,False,5.606,
+PET,Other,two-wheeler – two-wheeler,27.572565236590663,8.917863074908283,False,False,8.609,
+PET,Crossing paths,car/bus/truck – two-wheeler,5.625822231329424,22.01004044708081,True,False,0.2,
+PET,Crossing paths,car/bus/truck – two-wheeler,4.01089317727598,22.66947715376206,False,False,5.906,
+PET,Crossing paths,car/bus/truck – two-wheeler,2.998029443839601,22.840767027914733,False,False,6.206,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,8.37325140055043,17.672852035832392,True,False,1.301,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,8.414527721855503,18.0329178593792,False,False,3.203,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,9.963976713592864,21.01281008295736,False,False,3.303,
+PET,Crossing paths,car/bus/truck – two-wheeler,13.886351440364706,35.901707887400704,True,True,1.101,
+PET,Crossing paths,car/bus/truck – car/bus/truck,11.268301738282762,33.89468822059565,False,False,9.309,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,9.48662247266547,15.271567916315805,False,False,2.202,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,10.10552339311209,15.52274466323285,True,False,0.501,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,13.965031832171404,18.45588790817003,False,False,1.802,
+PET,Crossing paths,car/bus/truck – two-wheeler,15.922680547568158,33.4817667977516,False,True,8.208,
+PET,Crossing paths,car/bus/truck – car/bus/truck,13.484106054405224,24.460465812185955,False,False,4.505,
+PET,Same approach,car/bus/truck – two-wheeler,0.9417502857908016,9.973681867933252,False,False,5.205,
+PET,Crossing paths,car/bus/truck – two-wheeler,20.65180886538973,6.729513711713718,False,False,7.708,
+PET,Crossing paths,two-wheeler – two-wheeler,30.19515739953477,21.66321902554172,False,True,9.309,
+PET,Same approach,car/bus/truck – two-wheeler,34.76962396658856,14.576927290838722,True,True,0.701,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,37.23827764799375,12.839038653384751,False,True,6.507,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,-1.2573142421794643,16.10463950104125,False,False,6.006,
+PET,Crossing paths,car/bus/truck – two-wheeler,7.367305571706347,22.251367669043667,False,True,9.61,
+PET,Crossing paths,car/bus/truck – two-wheeler,5.39121154510858,22.06981859834557,False,True,6.206,
+PET,Crossing paths,two-wheeler – two-wheeler,8.656633039154078,22.34274141404941,False,True,8.208,
+PET,Crossing paths,two-wheeler – two-wheeler,22.05962288321949,22.52031520943185,True,True,0.701,
+PET,Crossing paths,car/bus/truck – two-wheeler,17.848457488773878,22.569202888566387,False,True,3.804,
+PET,Same approach,car/bus/truck – two-wheeler,54.75198326135149,20.37892586530097,True,True,1.201,
+PET,Crossing paths,two-wheeler – two-wheeler,-2.525742434653291,22.267016337338514,False,True,1.702,
+PET,Crossing paths,car/bus/truck – two-wheeler,27.15048041372645,17.421659981313656,False,False,4.404,
+PET,Crossing paths,car/bus/truck – car/bus/truck,26.06433958970423,17.43815199702223,False,False,7.508,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,1.987608926914105,15.486553604120171,True,False,1.301,
+PET,Crossing paths,two-wheeler – two-wheeler,10.661847448863316,8.532508234089242,True,True,0.1,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,-8.516969983941605,17.298655829641106,True,False,0.601,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,8.15647455668857,13.90247243647091,False,False,9.309,
+PET,Same approach,car/bus/truck – two-wheeler,8.187335834669948,30.509679837234412,False,False,7.007,
+PET,Same approach,car/bus/truck – two-wheeler,8.127637380757433,29.29187888618323,False,False,3.003,
+PET,Crossing paths,two-wheeler – two-wheeler,20.59061350660914,31.21464953887885,False,False,5.405,
+PET,Same approach,two-wheeler – two-wheeler,54.70286898223666,21.45583153272541,False,False,4.404,
+PET,Same approach,car/bus/truck – two-wheeler,8.173285605823445,30.211452876731958,True,False,0.3,
+PET,Crossing paths,car/bus/truck – two-wheeler,22.15012065264393,14.512448236328256,False,False,7.808,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,14.814888942218497,29.629473177733683,False,False,3.203,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,15.516829897936702,24.263142473730404,False,False,4.705,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,10.702322225757252,17.364838533622123,False,False,9.51,
+PET,Crossing paths,two-wheeler – two-wheeler,6.56391531287527,23.06321156197576,False,True,4.204,
+PET,Crossing paths,two-wheeler – two-wheeler,8.165365327292928,23.514317146486256,False,True,5.005,
+PET,Same approach,car/bus/truck – two-wheeler,54.04161132799425,20.45070868015655,False,False,3.103,
+PET,Same approach,two-wheeler – two-wheeler,52.89276565979559,20.53657702311531,True,False,0.1,
+PET,Same approach,two-wheeler – two-wheeler,54.64642137054541,21.3095629170264,False,False,5.706,
+PET,Same approach,car/bus/truck – two-wheeler,54.66606097423863,20.37150510097087,False,False,6.507,
+PET,Same approach,two-wheeler – two-wheeler,6.51258310447743,34.70429862816689,False,False,6.507,
+PET,Crossing paths,two-wheeler – two-wheeler,22.161017854020432,10.923243698795396,False,True,5.706,
+PET,Crossing paths,two-wheeler – two-wheeler,8.009567537809959,20.727071196023083,False,True,4.605,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,33.57498489805917,15.663688271956987,False,False,6.106,
+PET,Crossing paths,car/bus/truck – two-wheeler,6.018450134320146,19.06676280324514,False,True,6.306,
+PET,Crossing paths,two-wheeler – two-wheeler,6.961940542596068,10.165446244713763,False,True,3.303,
+PET,Crossing paths,car/bus/truck – two-wheeler,9.686848053866298,19.103681863450955,False,True,5.405,
+PET,Crossing paths,two-wheeler – two-wheeler,9.563448253066705,9.908923600782842,False,True,2.803,
+PET,Crossing paths,two-wheeler – two-wheeler,10.300118233028895,20.97667039769529,False,True,3.303,
+PET,Crossing paths,car/bus/truck – two-wheeler,12.216201395062305,10.47235762705393,False,False,8.108,
+PET,Crossing paths,car/bus/truck – two-wheeler,11.824138069881895,23.49835755842911,False,False,5.205,
+PET,Crossing paths,car/bus/truck – two-wheeler,13.258366973197097,23.700908243019796,False,False,1.502,
+PET,Crossing paths,car/bus/truck – two-wheeler,13.733811061396787,19.920308932669418,False,True,4.204,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,32.913716397553266,15.480617014083547,False,False,3.604,
+PET,Same approach,car/bus/truck – two-wheeler,54.64642137054541,21.3095629170264,True,False,0.4,
+PET,Same approach,car/bus/truck – car/bus/truck,54.66606097423863,20.37150510097087,False,False,5.706,
+PET,Left turn vs oncoming,two-wheeler – two-wheeler,20.255348060657827,9.07782302090014,False,False,3.604,
+PET,Crossing paths,car/bus/truck – two-wheeler,8.114482411155343,10.645936172863816,False,True,8.609,
+PET,Crossing paths,car/bus/truck – two-wheeler,7.286864537727376,22.599246816948884,False,True,2.503,
+PET,Same approach,two-wheeler – two-wheeler,12.075348368577949,19.96211251281147,False,True,6.607,
+PET,Crossing paths,car/bus/truck – two-wheeler,8.450494808215533,23.2229133033428,False,True,4.905,
+PET,Crossing paths,two-wheeler – two-wheeler,17.94674804878688,21.841077419057417,False,False,8.709,
+PET,Crossing paths,car/bus/truck – two-wheeler,12.343654306965515,26.103281922607326,False,False,9.91,
+PET,Crossing paths,car/bus/truck – two-wheeler,5.471060319408518,25.392674415597725,False,False,8.208,
+PET,Same approach,two-wheeler – two-wheeler,54.837132158349846,21.341864668537355,False,True,3.704,
+PET,Crossing paths,car/bus/truck – two-wheeler,9.283445188419824,19.971386148687653,False,True,6.306,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,9.688312034495924,17.243251597806644,False,False,6.807,
+PET,Crossing paths,car/bus/truck – car/bus/truck,5.051926758548916,21.14663530514528,False,False,7.608,
+PET,Same approach,car/bus/truck – car/bus/truck,54.205496510329006,20.15578219771005,False,False,4.805,
+PET,Crossing paths,car/bus/truck – two-wheeler,-0.4757343967632038,23.00664755769504,False,False,6.006,
+PET,Crossing paths,car/bus/truck – two-wheeler,6.019706605866399,14.71078349511379,False,False,6.907,
+PET,Crossing paths,two-wheeler – two-wheeler,19.096530935790508,23.282354122150217,True,True,1.001,
+PET,Crossing paths,car/bus/truck – two-wheeler,13.588745146477397,27.108314187563455,False,True,1.602,
+PET,Crossing paths,car/bus/truck – two-wheeler,10.338061845961338,31.52000923460391,True,True,1.001,
+PET,Crossing paths,two-wheeler – two-wheeler,18.147813833667843,17.949793174847684,False,True,3.303,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,16.034360640700765,18.041058049493195,False,False,6.306,
+PET,Crossing paths,car/bus/truck – two-wheeler,13.436755054633252,22.550221243994567,False,True,7.708,
+PET,Crossing paths,car/bus/truck – two-wheeler,-6.373203960998401,20.924912443541302,False,True,8.108,
+PET,Same approach,car/bus/truck – two-wheeler,54.60327256184795,17.439205358899358,False,True,4.404,
+PET,Same approach,car/bus/truck – two-wheeler,54.83527316325564,17.525242128872232,False,True,6.106,
+PET,Same approach,car/bus/truck – two-wheeler,8.614273872146386,32.82201920799853,False,False,1.802,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,6.557066168001582,15.284647461859498,False,False,2.903,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,12.490847086243065,21.619348098303472,False,True,8.408,
+PET,Crossing paths,car/bus/truck – two-wheeler,9.56455577261118,25.592272561254585,False,True,7.808,
+PET,Same approach,car/bus/truck – two-wheeler,54.205496510329006,20.15578219771005,False,True,5.105,
+PET,Same approach,car/bus/truck – two-wheeler,10.11900844631134,30.84941984607361,True,False,-0.4,
+PET,Crossing paths,car/bus/truck – two-wheeler,5.92420666920672,11.220230774750812,False,False,6.006,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,7.029479604313586,15.46649855359116,False,False,1.502,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,14.31668087575189,30.172883316294385,False,False,2.903,
+PET,Crossing paths,two-wheeler – two-wheeler,20.502243875204996,7.988128851410488,True,True,1.001,
+PET,Crossing paths,two-wheeler – two-wheeler,19.40127396620191,9.444114576202516,False,True,3.003,
+PET,Crossing paths,two-wheeler – two-wheeler,20.130326867804246,8.462415677149062,False,False,7.207,
+PET,Crossing paths,two-wheeler – two-wheeler,19.153705179420125,9.997995758383832,False,True,6.406,
+PET,Crossing paths,car/bus/truck – two-wheeler,15.926573335619898,7.027694256213008,False,False,5.205,
+PET,Crossing paths,car/bus/truck – two-wheeler,14.274080306447134,9.799000861832448,False,True,8.609,
+PET,Crossing paths,two-wheeler – two-wheeler,6.376958406584041,10.369039229963096,False,True,4.204,
+PET,Crossing paths,car/bus/truck – two-wheeler,12.520162149204396,6.4927664096984286,False,False,9.61,
+PET,Crossing paths,car/bus/truck – two-wheeler,5.009736017344441,19.967535322821487,True,True,1.101,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,8.843537927617103,10.889931971014253,False,True,8.008,
+PET,Crossing paths,car/bus/truck – two-wheeler,8.096709512889365,9.455722385472962,False,True,3.704,
+PET,Crossing paths,car/bus/truck – two-wheeler,14.274080306447134,9.799000861832448,False,True,2.402,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,16.539443581125806,33.64758354885912,False,True,6.206,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,21.13034263923828,16.290900301337093,True,False,0.701,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,9.96340469430989,23.511257907634885,False,True,3.604,
+PET,Same approach,car/bus/truck – two-wheeler,23.00918894543982,26.36403487744774,True,True,1.001,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,6.378252930005691,20.14838117534629,False,False,1.702,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,-3.0754433232570872,15.68617626253924,True,False,1.101,
+PET,Crossing paths,car/bus/truck – two-wheeler,12.49912313691578,27.346756841271432,False,True,5.405,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,9.028161244196047,18.23621368447848,False,False,2.102,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,11.4397955478532,22.68868961762367,False,False,4.605,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,10.749243756547392,21.62378080538792,False,False,6.206,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,17.985435464687637,13.73888678565467,False,False,3.804,
+PET,Same approach,car/bus/truck – car/bus/truck,54.36806455646084,20.510105556615954,True,False,-0.2,
+PET,Crossing paths,car/bus/truck – two-wheeler,15.750093919183715,29.70690852168545,False,True,7.207,
+PET,Same approach,car/bus/truck – two-wheeler,11.768333936532196,32.855800310503035,False,True,8.709,
+PET,Crossing paths,car/bus/truck – car/bus/truck,13.065563205781556,29.0301460224586,False,True,9.009,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,18.822996396202267,19.28934051947393,False,True,5.606,
+PET,Same approach,car/bus/truck – two-wheeler,54.68069912912036,20.131367676348525,False,False,3.504,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,5.626883667337231,15.406420232958732,False,False,8.709,
+PET,Crossing paths,two-wheeler – two-wheeler,42.79246086694117,21.0943007473144,False,True,5.205,
+PET,Crossing paths,two-wheeler – two-wheeler,43.11837565126243,20.9024741556034,False,True,3.103,
+PET,Left turn vs oncoming,car/bus/truck – car/bus/truck,6.921770849389594,15.82326906459845,False,False,2.202,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,13.11952847105992,20.27816522455684,False,False,2.703,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,12.43458042152814,19.435354296877293,True,False,1.001,
+PET,Crossing paths,car/bus/truck – two-wheeler,20.20620066581474,10.813749355842916,False,False,9.009,
+PET,Left turn vs oncoming,car/bus/truck – two-wheeler,16.435795541269705,20.153652569615247,False,False,4.404,
+PET,Crossing paths,car/bus/truck – car/bus/truck,11.722117386431972,15.01888513029042,False,False,8.308,
+PET,Crossing paths,car/bus/truck – two-wheeler,11.071665744590169,-6.580758944305567,False,False,3.604,
+TTC,Same approach,two-wheeler – two-wheeler,53.632689271939114,22.31638342607663,False,False,,1.3846898425298846
+TTC,Crossing paths,car/bus/truck – two-wheeler,7.3698879478182535,17.075594802251857,False,False,,2.4340877318470637
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,31.118432230897486,20.47083909195041,False,False,,2.3377084568698763
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,14.764314356036696,28.524339342547204,False,False,,4.31062598519445
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,20.205559319063706,4.418221777300928,False,True,,4.109790574761666
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,-7.159967478258222,24.238957726462907,True,False,,0.0
+TTC,Crossing paths,car/bus/truck – two-wheeler,5.630254582986883,7.155841434692084,False,True,,3.622636357336829
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,8.357200047441717,7.625153130436319,False,False,,3.580526918179451
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,9.931753002171368,7.390566813152214,False,False,,3.882118167984187
+TTC,Crossing paths,two-wheeler – two-wheeler,12.49443311943964,2.4716802118818073,False,False,,4.7062655814541685
+TTC,Crossing paths,two-wheeler – two-wheeler,12.247926359266007,0.8119234849514376,False,False,,4.218079819832623
+TTC,Crossing paths,car/bus/truck – two-wheeler,10.28845310078072,-0.25367261812191577,False,False,,2.731565470376593
+TTC,Same approach,two-wheeler – two-wheeler,21.012261913108624,-1.802428314700932,False,False,,2.226335030697522
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,19.025835339059217,7.022986570916448,False,True,,1.7718886133363294
+TTC,Crossing paths,car/bus/truck – two-wheeler,14.919070671532683,1.2752434192753381,False,False,,2.7999906095117337
+TTC,Crossing paths,car/bus/truck – car/bus/truck,13.623796356249642,-1.2428357015678333,True,False,,0.8870249990372859
+TTC,Same approach,car/bus/truck – car/bus/truck,15.700308107896213,-0.08535974992833117,False,False,,2.546717129567152
+TTC,Left turn vs oncoming,car/bus/truck – two-wheeler,15.255265000648414,19.919591331156155,False,False,,2.657643808299973
+TTC,Same approach,two-wheeler – two-wheeler,37.47761115044998,21.97433937563412,False,False,,3.17302163169581
+TTC,Crossing paths,car/bus/truck – two-wheeler,7.506678858959708,19.851271200603794,False,True,,3.4237048685100056
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,7.073964245633955,17.878718865294196,False,False,,1.1234537543686172
+TTC,Crossing paths,two-wheeler – two-wheeler,22.18428947924619,32.669965619563456,False,True,,1.5348242016326763
+TTC,Crossing paths,car/bus/truck – two-wheeler,14.319579040548488,24.12886048242714,False,True,,3.782246989686771
+TTC,Same approach,car/bus/truck – car/bus/truck,-4.6979468781852916,14.66030149608272,False,False,,2.77789163302639
+TTC,Crossing paths,car/bus/truck – car/bus/truck,30.940626642317007,13.018267850826266,False,False,,2.623110641532248
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,35.90748337724905,10.72220778566011,False,False,,2.864105012244848
+TTC,Same approach,car/bus/truck – car/bus/truck,-13.547803969715456,14.573424567120568,False,False,,4.708103113806904
+TTC,Crossing paths,car/bus/truck – two-wheeler,-4.162071127614655,21.639863252302924,False,False,,4.249544582792235
+TTC,Left turn vs oncoming,car/bus/truck – car/bus/truck,16.535431316465086,15.753720432854495,False,False,,2.099839925344555
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,-2.3721653921986823,18.80529054534447,False,False,,1.8577386643400653
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,0.3522383887450673,21.74520471091776,False,False,,3.080574305292309
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,-4.887913849027725,20.23243189361446,False,False,,1.946117412037686
+TTC,Crossing paths,car/bus/truck – car/bus/truck,6.758176999451909,22.737116161214562,False,False,,2.91429152613246
+TTC,Same approach,car/bus/truck – car/bus/truck,43.69152006968021,17.503457074830703,False,False,,2.910973634374876
+TTC,Crossing paths,car/bus/truck – car/bus/truck,10.295644308530868,1.3970516959064225,False,False,,2.088476266309994
+TTC,Crossing paths,car/bus/truck – two-wheeler,21.406919895609235,12.46648972499681,False,True,,3.661180625822517
+TTC,Left turn vs oncoming,car/bus/truck – car/bus/truck,9.46611516574122,16.119392327061306,False,False,,2.8001030797727644
+TTC,Crossing paths,car/bus/truck – two-wheeler,13.092541875254248,2.17913334744832,False,True,,2.170098724972263
+TTC,Crossing paths,two-wheeler – two-wheeler,13.466794816288935,13.997854301559562,False,True,,2.6031559998155607
+TTC,Other,two-wheeler – two-wheeler,23.80939574879827,1.4972229339228167,False,True,,4.66830989987426
+TTC,Left turn vs oncoming,car/bus/truck – car/bus/truck,14.395214605567647,17.481166865512584,False,False,,3.8401834430683146
+TTC,Left turn vs oncoming,car/bus/truck – car/bus/truck,8.744705921521758,16.957152432984778,False,False,,2.6931774578878964
+TTC,Left turn vs oncoming,car/bus/truck – two-wheeler,13.834104499010927,13.007987911046559,False,True,,3.0559212525897728
+TTC,Crossing paths,car/bus/truck – two-wheeler,10.880597322336516,1.9529868057582,False,True,,4.74055730639026
+TTC,Left turn vs oncoming,car/bus/truck – car/bus/truck,14.67829833855032,17.638173775669152,False,True,,3.117087674814234
+TTC,Same approach,car/bus/truck – two-wheeler,17.324978916525744,16.062454016476043,False,True,,3.7746785120654183
+TTC,Same approach,car/bus/truck – two-wheeler,17.324188899922838,7.666719812918177,False,True,,3.2184893125243605
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,18.46684706890121,12.373854863493928,False,False,,4.598098882219373
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,13.156702042762792,28.91812521079764,False,False,,3.594067422286194
+TTC,Left turn vs oncoming,car/bus/truck – two-wheeler,17.314632515161925,18.811986040033375,False,False,,2.044019123525668
+TTC,Left turn vs oncoming,car/bus/truck – two-wheeler,16.219629654268797,15.735499234957134,False,False,,2.963732871334157
+TTC,Crossing paths,car/bus/truck – two-wheeler,23.991334474173733,11.897990764893079,False,False,,4.854959871763342
+TTC,Crossing paths,two-wheeler – two-wheeler,25.247700723143012,18.14492935433462,False,False,,3.5020529002344043
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,7.4067444984183375,20.859145771937435,False,True,,3.5223742145660037
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,4.558616403324954,20.78802913135239,False,False,,3.436899864815368
+TTC,Same approach,car/bus/truck – car/bus/truck,42.3498636930382,17.82005058958412,False,False,,1.598465140548297
+TTC,Crossing paths,car/bus/truck – two-wheeler,23.891332935844904,25.385009443691516,False,True,,4.433662083217932
+TTC,Other,two-wheeler – two-wheeler,14.81887392189121,15.89811451367563,False,False,,2.7679361630577355
+TTC,Crossing paths,car/bus/truck – two-wheeler,28.8054560746021,24.08022733106709,False,True,,4.824898594340014
+TTC,Crossing paths,car/bus/truck – car/bus/truck,13.305110587754381,-2.663296679835112,True,False,,0.8882304132770085
+TTC,Crossing paths,car/bus/truck – car/bus/truck,12.22130575059374,-2.256974300528456,False,False,,1.5888773651895574
+TTC,Crossing paths,car/bus/truck – two-wheeler,-6.2215208057002265,12.864932279819689,False,False,,1.4371119292265306
+TTC,Same approach,two-wheeler – two-wheeler,24.53503047792833,8.360530723040123,True,False,,0.0
+TTC,Crossing paths,car/bus/truck – two-wheeler,8.586462351975783,5.738757179758377,False,False,,4.594009151481398
+TTC,Crossing paths,car/bus/truck – two-wheeler,-0.9863058297366902,16.752812345732192,False,False,,3.5870273503132277
+TTC,Crossing paths,two-wheeler – two-wheeler,-0.8182505841001699,17.361696811641906,False,True,,2.326451487140683
+TTC,Other,car/bus/truck – two-wheeler,-3.2897431761115903,20.33784861021631,True,False,,0.9403436386639176
+TTC,Crossing paths,car/bus/truck – two-wheeler,10.98951925719848,23.98886016507244,False,False,,2.756257928095174
+TTC,Crossing paths,car/bus/truck – two-wheeler,31.889590044455506,15.197418600441361,False,True,,3.388029605730996
+TTC,Same approach,car/bus/truck – two-wheeler,22.866842798059494,23.481064796692603,False,True,,2.623011955644221
+TTC,Crossing paths,car/bus/truck – two-wheeler,18.757409144839638,30.7546195698246,False,True,,4.93375325904644
+TTC,Crossing paths,car/bus/truck – car/bus/truck,24.21268499223987,26.561297586205313,False,False,,3.8930302653249194
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,10.987806663202965,28.790499149717803,False,False,,3.865478903670412
+TTC,Crossing paths,car/bus/truck – car/bus/truck,15.43090693248087,26.606045296360797,False,False,,1.285291171989173
+TTC,Crossing paths,car/bus/truck – two-wheeler,17.92200906827062,18.184222536327404,False,False,,3.356575971430652
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,14.454144008467681,3.2670968442009416,False,False,,3.221603361047461
+TTC,Crossing paths,car/bus/truck – two-wheeler,12.760977388055489,3.5608942758920152,False,True,,2.8507893091101955
+TTC,Crossing paths,car/bus/truck – two-wheeler,23.800302066342397,14.632917818205108,False,True,,2.3382534588324786
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,15.189152637938019,7.145094679168916,False,False,,2.16293782715267
+TTC,Crossing paths,two-wheeler – two-wheeler,32.890746466065096,25.842342579219565,False,True,,2.8741072526185185
+TTC,Crossing paths,two-wheeler – two-wheeler,40.07323331669643,22.50502338195335,False,True,,2.331369723479236
+TTC,Crossing paths,car/bus/truck – two-wheeler,15.430626478639432,28.888266580663,False,False,,3.518787168629373
+TTC,Same approach,two-wheeler – two-wheeler,14.400893718298153,21.682731800458093,False,True,,4.3550873714850935
+TTC,Crossing paths,two-wheeler – two-wheeler,23.34747713187383,8.65839191210925,False,False,,4.274871018517589
+TTC,Crossing paths,car/bus/truck – two-wheeler,13.832735517196387,30.226631750849698,False,False,,3.205603143498038
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,14.680336937305457,29.236416548682733,False,False,,4.979050467917744
+TTC,Same approach,two-wheeler – two-wheeler,5.655999194203951,30.730677913106923,False,False,,1.3206279718627327
+TTC,Crossing paths,two-wheeler – two-wheeler,35.88452770074227,24.885771564948005,False,True,,3.7072412874912
+TTC,Left turn vs oncoming,car/bus/truck – car/bus/truck,-5.930242948616918,16.050618935083612,False,False,,1.0128806159045045
+TTC,Crossing paths,car/bus/truck – two-wheeler,14.369794568386425,24.58509042663359,False,True,,1.8107455840523496
+TTC,Left turn vs oncoming,car/bus/truck – two-wheeler,8.975871729714985,6.932102017497852,False,False,,3.424595203981978
+TTC,Crossing paths,two-wheeler – two-wheeler,14.629025265470496,2.6477546441414304,False,False,,2.0831440374058405
+TTC,Crossing paths,two-wheeler – two-wheeler,31.983043021395133,11.05319554343432,False,True,,2.759809780662805
+TTC,Crossing paths,car/bus/truck – two-wheeler,13.067681866156828,28.444261245401307,False,True,,2.4951210763389158
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,4.215599986879453,18.031802784051173,False,False,,3.013229370940006
+TTC,Crossing paths,two-wheeler – two-wheeler,-3.7740312356438577,7.1428131995358495,False,True,,3.280838404697868
+TTC,Crossing paths,two-wheeler – two-wheeler,-2.1080602601986076,7.015231832719724,False,False,,2.121049201562931
+TTC,Same approach,two-wheeler – two-wheeler,18.648049661162517,-5.225074278841896,False,False,,4.099044656202872
+TTC,Crossing paths,car/bus/truck – two-wheeler,19.871297946858668,19.07243708725906,False,False,,2.799086562997925
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,13.708776501400846,28.538988147404332,False,False,,4.637066420834242
+TTC,Same approach,car/bus/truck – two-wheeler,44.271062161478,19.20346219211787,False,False,,2.08733305605319
+TTC,Same approach,two-wheeler – two-wheeler,20.964623623016664,4.174158810257194,True,True,,0.2211810995721786
+TTC,Crossing paths,car/bus/truck – car/bus/truck,12.591111829684863,-1.915122102836065,False,False,,1.622172159281588
+TTC,Crossing paths,car/bus/truck – two-wheeler,8.50272288521051,4.794735946048048,False,True,,2.602675023009308
+TTC,Same approach,car/bus/truck – two-wheeler,17.647327741906224,21.537094510718443,False,False,,3.6140529293273
+TTC,Crossing paths,car/bus/truck – two-wheeler,7.810822407323766,4.948816223129395,False,True,,3.535942549985189
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,21.074238343220685,1.6938851612100325,False,False,,1.0476450621764508
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,21.075308597736424,2.3583632287244862,False,False,,2.574777833121324
+TTC,Crossing paths,two-wheeler – two-wheeler,30.03125349068481,8.080588874513198,False,False,,1.0508404790199604
+TTC,Crossing paths,two-wheeler – two-wheeler,9.869086731475178,10.969908060361412,False,False,,2.766116762934025
+TTC,Crossing paths,car/bus/truck – two-wheeler,13.491180657158207,-2.013511597770216,False,False,,3.146261757200741
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,22.079537735227596,26.332312810686922,False,True,,3.337617425839261
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,22.419836306307772,26.034824370218963,False,True,,3.7700547784067577
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,25.35571203248034,28.10587546875394,False,True,,3.14005393049569
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,25.641359396352627,28.225433022181786,False,True,,2.8648997005583343
+TTC,Crossing paths,two-wheeler – two-wheeler,24.90927459832586,18.19637183515912,False,True,,3.505895992922832
+TTC,Crossing paths,car/bus/truck – two-wheeler,3.538158065021472,20.124994559301378,False,True,,2.55246496803173
+TTC,Crossing paths,two-wheeler – two-wheeler,35.58009747619036,10.162741410426243,False,True,,3.56937042236766
+TTC,Same approach,car/bus/truck – two-wheeler,47.29060935420877,14.002229263568598,False,False,,2.9813497943384584
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,21.313346428762163,21.792768484850413,False,False,,2.6292189268671806
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,21.796186302072993,19.448073032684047,False,False,,4.478785849438384
+TTC,Crossing paths,two-wheeler – two-wheeler,28.042862644048775,27.61836623023467,False,True,,3.49903573832699
+TTC,Crossing paths,two-wheeler – two-wheeler,27.492126711760356,7.64460082879679,False,True,,2.7767177714751545
+TTC,Left turn vs oncoming,car/bus/truck – two-wheeler,15.811871061754495,8.402569232411487,False,False,,2.917933238707041
+TTC,Same approach,two-wheeler – two-wheeler,24.06141513730126,15.03028064183919,False,False,,2.8047657660658185
+TTC,Same approach,car/bus/truck – two-wheeler,25.264615498351603,12.278058221535057,False,False,,2.002506369273327
+TTC,Crossing paths,two-wheeler – two-wheeler,27.384579778728313,7.883508011160869,False,True,,1.419823729644393
+TTC,Crossing paths,two-wheeler – two-wheeler,24.868354414075178,8.305967345891872,False,True,,4.0506452857021005
+TTC,Same approach,car/bus/truck – two-wheeler,24.74739689944061,13.553947343253459,False,False,,3.1049290481023477
+TTC,Same approach,car/bus/truck – car/bus/truck,-2.8602234467417356,14.685392558075849,False,False,,2.413371785990673
+TTC,Crossing paths,two-wheeler – two-wheeler,-2.7749897081162933,7.4935687640613775,True,True,,0.1048564197381097
+TTC,Same approach,two-wheeler – two-wheeler,11.02179330212888,6.8136227247601715,False,True,,4.759859327095174
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,19.603578990070666,12.66545796552797,False,False,,4.437630079826172
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,20.2501841746963,13.072553014879947,False,False,,4.174110982014576
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,20.20392780611508,11.649118665517552,False,False,,3.055849337436525
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,21.33694458724769,12.408046070121742,False,False,,2.823829575948368
+TTC,Crossing paths,car/bus/truck – car/bus/truck,36.65466310409938,14.977102396727798,False,False,,2.621669097918216
+TTC,Crossing paths,car/bus/truck – car/bus/truck,27.19885011056222,12.491671064286267,False,False,,4.654984079613463
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,14.578395396227599,28.642777455424884,False,False,,4.511638810532334
+TTC,Crossing paths,two-wheeler – two-wheeler,8.121837721833298,2.8294464458338195,False,True,,3.0922178789013053
+TTC,Crossing paths,two-wheeler – two-wheeler,45.546753396265274,11.786617954942006,False,True,,2.9829284680079247
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,-1.273426261444624,6.749993313725589,False,False,,2.508098953983343
+TTC,Crossing paths,car/bus/truck – two-wheeler,5.797066525993178,7.400164377153617,False,False,,2.684286188965016
+TTC,Same approach,two-wheeler – two-wheeler,0.7712169009779682,7.443589848453682,False,False,,1.5705557129137553
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,22.261753765555685,29.528803528211842,False,False,,2.0844038821483712
+TTC,Crossing paths,two-wheeler – two-wheeler,39.320879806717535,20.61941158125434,False,False,,1.383941924799033
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,12.743220386207323,28.63319425346444,False,False,,4.527848124049144
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,18.005299740104615,25.764568584577162,False,False,,2.431175701811902
+TTC,Crossing paths,two-wheeler – two-wheeler,35.06231925822979,23.57510046760035,True,True,,0.6513057038424646
+TTC,Same approach,two-wheeler – two-wheeler,19.231165702657425,34.4267444787605,True,True,,0.988640674204768
+TTC,Crossing paths,two-wheeler – two-wheeler,9.601390407865232,0.6997413541414597,False,False,,3.364371412211758
+TTC,Other,car/bus/truck – two-wheeler,6.230025930903147,21.0719211170611,False,False,,2.689986636269625
+TTC,Same approach,car/bus/truck – two-wheeler,42.07676128658441,18.20355419267446,True,True,,0.5569738541560768
+TTC,Crossing paths,car/bus/truck – two-wheeler,27.525754325466032,21.526691367030573,False,False,,4.647936657798649
+TTC,Crossing paths,car/bus/truck – car/bus/truck,-4.3748127947423345,18.639667651531997,False,False,,2.085294572250461
+TTC,Crossing paths,car/bus/truck – two-wheeler,32.246777540981526,14.865459004050246,False,False,,1.37691382862683
+TTC,Left turn vs oncoming,car/bus/truck – two-wheeler,16.185716797515422,11.429434742863025,False,False,,3.695922821899868
+TTC,Same approach,two-wheeler – two-wheeler,8.392076666319706,8.585551759404769,False,True,,3.99233648125738
+TTC,Crossing paths,car/bus/truck – two-wheeler,6.756986295006916,19.898793771092564,False,True,,4.663630717399152
+TTC,Same approach,two-wheeler – two-wheeler,52.45924650833365,10.51074589432462,False,True,,1.6790207996936712
+TTC,Left turn vs oncoming,car/bus/truck – two-wheeler,16.918142634729065,14.981940809838955,False,False,,2.821747207346488
+TTC,Crossing paths,two-wheeler – two-wheeler,25.07329176392598,15.838075960501163,False,True,,3.411658007294377
+TTC,Same approach,two-wheeler – two-wheeler,-0.15155765369355834,9.07726578196987,False,True,,3.0672529510756394
+TTC,Left turn vs oncoming,two-wheeler – two-wheeler,13.84269359967849,14.049392656349998,False,True,,2.1134066578830506
+TTC,Crossing paths,two-wheeler – two-wheeler,27.051431184996314,28.21337646404202,False,False,,4.881644614959479
+TTC,Same approach,two-wheeler – two-wheeler,48.3916171514127,21.72171805584179,False,False,,4.057231578486264
+TTC,Crossing paths,two-wheeler – two-wheeler,36.798329353095056,21.45498648075973,False,False,,1.6660602606800463
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,14.27830792526945,30.29674555289059,False,False,,2.93782113344557
+TTC,Crossing paths,car/bus/truck – two-wheeler,12.203739974465051,-1.8697507220069394,False,False,,1.9352890462407013
+TTC,Same approach,two-wheeler – two-wheeler,33.34519178800793,15.083349375707172,False,True,,1.118205534659334
+TTC,Other,two-wheeler – two-wheeler,4.629948625600775,17.689335366909518,False,False,,2.661463604729206
+TTC,Same approach,car/bus/truck – car/bus/truck,-12.732708887477798,14.53638860881736,False,False,,2.403933133083633
+TTC,Crossing paths,car/bus/truck – car/bus/truck,-2.5937322698821,18.770838815722797,False,False,,1.8807431356104332
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,28.430737128372755,9.583915825249221,False,True,,2.1991839881526625
+TTC,Crossing paths,two-wheeler – two-wheeler,4.765376559012978,13.955930756716768,False,True,,2.6604311632500792
+TTC,Crossing paths,two-wheeler – two-wheeler,4.993062380991383,14.555717386739818,False,True,,3.02886263097445
+TTC,Crossing paths,two-wheeler – two-wheeler,38.06021195342461,13.439790751201013,False,True,,1.0935885956292923
+TTC,Crossing paths,car/bus/truck – two-wheeler,8.026461276739573,1.0654241081669058,False,True,,4.715377092572926
+TTC,Crossing paths,two-wheeler – two-wheeler,8.71840392408117,19.163375696388158,False,True,,3.057098048439997
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,8.163003603538401,4.015174699019671,False,False,,4.702104965480314
+TTC,Same approach,car/bus/truck – two-wheeler,10.165106527665735,13.816433315514162,False,False,,1.5286936694628477
+TTC,Same approach,two-wheeler – two-wheeler,7.307695135494679,20.519851228433183,False,True,,2.103579816526068
+TTC,Left turn vs oncoming,car/bus/truck – car/bus/truck,14.316589255641816,18.756277183355042,False,False,,2.0640657253325525
+TTC,Same approach,car/bus/truck – two-wheeler,8.161846271626448,29.619283541049185,False,False,,3.324869981190937
+TTC,Crossing paths,car/bus/truck – car/bus/truck,-7.086302531015108,18.228626721485806,False,False,,1.9080731858445603
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,36.99038369127529,11.20388176620021,False,False,,2.8108686749842287
+TTC,Crossing paths,two-wheeler – two-wheeler,36.48188218128552,24.617648874734904,False,True,,4.863400858179074
+TTC,Crossing paths,car/bus/truck – two-wheeler,38.38606770656387,20.987601632440082,False,False,,4.541846303909418
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,3.5398350755330394,16.55489575038645,False,False,,4.657154296524182
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,3.594444833645597,16.828683645185627,False,False,,4.628068600598391
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,4.357665205899378,23.777225875612274,False,False,,2.183231992990021
+TTC,Same approach,car/bus/truck – two-wheeler,25.244740548667203,21.418172651280393,False,True,,3.155904076524217
+TTC,Crossing paths,two-wheeler – two-wheeler,15.315585863064943,30.187770373489634,False,True,,3.102095610180286
+TTC,Same approach,two-wheeler – two-wheeler,10.04618130415426,0.836959665581492,False,True,,2.6448515567723314
+TTC,Crossing paths,car/bus/truck – two-wheeler,17.36038278014552,30.813001633496214,False,False,,1.7402252309819386
+TTC,Crossing paths,two-wheeler – two-wheeler,5.665369469672077,30.72879316126135,False,True,,1.4671585780625835
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,-8.612588690947184,7.957060359700408,False,False,,2.12717996417888
+TTC,Crossing paths,two-wheeler – two-wheeler,10.99887965722953,2.891721886809535,False,True,,3.322122716434439
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,12.86158938504808,28.66660251242341,False,False,,4.500122773024716
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,12.704980212128813,24.28441386111836,False,False,,4.767017245373769
+TTC,Crossing paths,car/bus/truck – car/bus/truck,12.307192794434087,-0.8894171394016626,False,False,,2.1516763426648717
+TTC,Crossing paths,car/bus/truck – two-wheeler,10.125935415866744,8.162665251902117,False,True,,3.962304180399304
+TTC,Crossing paths,car/bus/truck – car/bus/truck,-3.783025513077016,21.31579709250351,False,False,,2.203303169739573
+TTC,Crossing paths,car/bus/truck – two-wheeler,6.993943800342727,11.200992257887954,False,True,,2.655944483711557
+TTC,Crossing paths,car/bus/truck – two-wheeler,4.738191086453562,22.675962267319527,False,True,,4.741046099852833
+TTC,Crossing paths,two-wheeler – two-wheeler,3.639134664896654,23.669213784393442,False,True,,4.891981746241662
+TTC,Crossing paths,car/bus/truck – two-wheeler,39.600730862282035,12.967512368106977,False,False,,4.041300006272344
+TTC,Left turn vs oncoming,car/bus/truck – car/bus/truck,13.353952711013314,17.07453746125009,False,False,,3.599362371940099
+TTC,Left turn vs oncoming,car/bus/truck – two-wheeler,11.075916553817741,19.00469026183055,False,False,,4.0102371681067845
+TTC,Left turn vs oncoming,car/bus/truck – two-wheeler,19.381804396672226,11.33723893516506,False,False,,2.631731980134873
+TTC,Same approach,two-wheeler – two-wheeler,20.603621688885532,-1.090983127573614,False,False,,3.9198358701092144
+TTC,Left turn vs oncoming,car/bus/truck – car/bus/truck,15.029533858483504,13.173170664696723,False,False,,1.7515017102928223
+TTC,Same approach,car/bus/truck – two-wheeler,10.714222216883943,23.605000149798435,False,False,,3.5147285281614256
+TTC,Same approach,car/bus/truck – two-wheeler,11.526796609856106,1.2695991092845027,False,False,,1.1210348940412025
+TTC,Crossing paths,car/bus/truck – two-wheeler,5.671259015880373,17.197374602644118,False,True,,4.388482473792498
+TTC,Crossing paths,two-wheeler – two-wheeler,6.377656664285469,12.244596331371055,False,True,,3.958733102590745
+TTC,Crossing paths,two-wheeler – two-wheeler,16.199004627215153,4.505557897678833,False,True,,1.8050478034245443
+TTC,Crossing paths,two-wheeler – two-wheeler,25.366427494157914,22.804440743966687,False,True,,2.858503890012654
+TTC,Same approach,car/bus/truck – car/bus/truck,40.797154143598945,17.63793210695402,False,False,,2.451073610634328
+TTC,Crossing paths,car/bus/truck – car/bus/truck,0.42104032430107674,21.376455973323527,False,False,,2.93248092513616
+TTC,Same approach,car/bus/truck – car/bus/truck,47.508560429691386,17.73374319904807,False,False,,2.803290337353191
+TTC,Crossing paths,car/bus/truck – two-wheeler,26.599721898504615,7.701247636098126,False,False,,3.238425094208278
+TTC,Left turn vs oncoming,car/bus/truck – car/bus/truck,11.470417242613784,9.68486813464047,False,False,,1.2339921565895915
+TTC,Crossing paths,car/bus/truck – two-wheeler,11.06971203596791,6.799496011924379,False,True,,2.7994618592319536
+TTC,Same approach,two-wheeler – two-wheeler,19.25520118797381,-0.3789076942229248,False,True,,1.1028103816000376
+TTC,Crossing paths,car/bus/truck – two-wheeler,9.529054232921771,8.128441933448581,False,True,,2.466929944985377
+TTC,Crossing paths,car/bus/truck – two-wheeler,16.60235610921442,33.71555180598589,False,True,,4.584703902073955
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,12.301600887637065,28.98454506316211,False,False,,3.179357303443566
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,13.55303113731676,25.136688300277044,False,False,,4.248108139216051
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,15.329864853217067,25.615711568286372,False,False,,3.8621197055515712
+TTC,Same approach,two-wheeler – two-wheeler,38.57649514159502,21.94703751324461,True,False,,0.0
+TTC,Crossing paths,car/bus/truck – two-wheeler,1.2709970194412938,8.69742954639344,False,True,,1.7750724374340277
+TTC,Left turn vs oncoming,car/bus/truck – two-wheeler,16.274114665143898,19.227468496275563,False,False,,2.5842864814172963
+TTC,Crossing paths,car/bus/truck – car/bus/truck,13.194725914366748,-1.0225149353150464,False,False,,1.734503366730098
+TTC,Crossing paths,car/bus/truck – car/bus/truck,21.311740690153307,12.359016908004666,False,False,,3.8871069307729487
+TTC,Left turn vs oncoming,car/bus/truck – car/bus/truck,13.317288088124226,16.74156728559915,False,False,,2.681551863393802
+TTC,Crossing paths,car/bus/truck – two-wheeler,-7.591288415869796,12.57482997616587,False,False,,2.816287310159714
+TTC,Crossing paths,car/bus/truck – car/bus/truck,22.61040001722384,27.793918478833294,False,False,,4.128578991818254
+TTC,Crossing paths,car/bus/truck – car/bus/truck,15.656755298928596,32.26958273253938,False,False,,2.138888920087101
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,23.383070246224914,12.874436064279385,False,False,,2.738426881027231
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,14.298356011435091,21.349938988422245,False,False,,3.858422236780748
+TTC,Crossing paths,car/bus/truck – car/bus/truck,-3.113640844097824,18.560194793136553,False,False,,2.2374197423173734
+TTC,Crossing paths,car/bus/truck – two-wheeler,-2.584178779024782,9.955901038624829,False,False,,3.582317148123477
+TTC,Crossing paths,car/bus/truck – car/bus/truck,-3.3798360462232075,18.851521116264166,False,False,,1.709364677123896
+TTC,Same approach,car/bus/truck – car/bus/truck,-8.905469518154995,18.830553406872788,False,False,,2.3418663272013496
+TTC,Left turn vs oncoming,car/bus/truck – car/bus/truck,12.797825778692015,21.81447765660462,False,False,,2.879799212216558
+TTC,Left turn vs oncoming,car/bus/truck – car/bus/truck,12.844469515404707,14.658337467278425,False,False,,1.419031112770044
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,13.475504668967563,28.68793162033908,False,False,,3.0894257807287184
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,12.4416951692824,26.1961291629452,False,False,,3.6204096387370903
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,4.247685317475088,15.626509310532747,False,True,,4.550606739089974
+TTC,Left turn vs oncoming,two-wheeler – two-wheeler,-3.249229398935437,23.913819098117735,False,True,,1.91661245752662
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,4.512740780444978,5.740673896233716,False,False,,4.842821398040219
+TTC,Crossing paths,car/bus/truck – two-wheeler,-5.179297026726986,8.590372186064457,False,False,,2.5151018842689994
+TTC,Crossing paths,car/bus/truck – two-wheeler,-3.42537794478314,17.10967306694538,False,False,,4.827487112909105
+TTC,Same approach,car/bus/truck – car/bus/truck,-14.824508827157757,11.3617606724546,False,False,,3.54083317778624
+TTC,Crossing paths,car/bus/truck – car/bus/truck,-1.8066366678649146,18.753250104180566,False,False,,3.063554459344596
+TTC,Same approach,car/bus/truck – two-wheeler,39.107345944233444,20.471267666231938,False,True,,2.8630212429321
+TTC,Crossing paths,car/bus/truck – car/bus/truck,-3.950546351179332,19.477386260063703,False,False,,2.3811134538966887
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,3.7207904108805185,24.74563200386529,False,False,,3.1674719553872306
+TTC,Same approach,two-wheeler – two-wheeler,2.0994718558660717,25.857780224736693,True,False,,0.438150681154513
+TTC,Left turn vs oncoming,car/bus/truck – two-wheeler,-9.094888468829252,19.47817218832389,False,False,,3.2684509958415853
+TTC,Same approach,two-wheeler – two-wheeler,6.457290549434353,32.69997085601153,True,False,,0.8973116902580384
+TTC,Crossing paths,two-wheeler – two-wheeler,-11.404524971095581,21.29074545497154,False,True,,1.3418805993648908
+TTC,Left turn vs oncoming,car/bus/truck – two-wheeler,-4.5394062417026095,18.94603579885521,False,False,,2.206630355061195
+TTC,Crossing paths,car/bus/truck – car/bus/truck,-7.4312075186196385,17.70142907892042,False,False,,3.730451445888065
+TTC,Crossing paths,car/bus/truck – two-wheeler,12.753351237774103,0.42517154271476,False,True,,1.97873603102488
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,2.968805137747919,24.940673112762504,False,False,,1.2619858767071996
+TTC,Crossing paths,two-wheeler – two-wheeler,20.99114911902454,26.325571294969293,False,False,,2.364802504620522
+TTC,Crossing paths,car/bus/truck – two-wheeler,25.885802719622873,9.679454330414378,False,True,,3.168456086682554
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,7.235491761839761,16.225732550519947,False,False,,4.351497566992936
+TTC,Crossing paths,car/bus/truck – two-wheeler,18.681054029126244,31.55647049371488,False,False,,2.6818049591777755
+TTC,Crossing paths,two-wheeler – two-wheeler,14.317275996942792,8.246647291793606,False,False,,3.5859181828790683
+TTC,Crossing paths,two-wheeler – two-wheeler,24.44216492751579,14.341301162734737,False,True,,1.942085312092496
+TTC,Crossing paths,car/bus/truck – two-wheeler,22.502641166011237,30.337368145189796,False,False,,2.9518715609988977
+TTC,Crossing paths,car/bus/truck – two-wheeler,12.60727552925496,4.988802191215539,False,True,,3.4311779763877936
+TTC,Crossing paths,car/bus/truck – two-wheeler,17.145423162070212,28.264467222699416,False,False,,4.567402631315434
+TTC,Crossing paths,car/bus/truck – two-wheeler,16.20049428729647,14.749319128833319,False,True,,3.612725304823208
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,21.108751221953682,28.80753902135266,False,True,,2.0520415521695634
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,5.318038080598037,30.433547708262708,False,True,,2.519449304440581
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,4.973741685790513,31.381889547796813,False,True,,3.1307562619077003
+TTC,Same approach,two-wheeler – two-wheeler,7.512007841519807,15.414285634495643,True,True,,0.6406353890092384
+TTC,Crossing paths,two-wheeler – two-wheeler,8.09023414565984,9.02921197425723,False,True,,1.6574869494277262
+TTC,Same approach,car/bus/truck – two-wheeler,7.764244508899926,25.93253158088997,False,True,,1.348612256404012
+TTC,Crossing paths,two-wheeler – two-wheeler,11.474172937002988,12.866240968190217,False,True,,4.218275781064772
+TTC,Same approach,car/bus/truck – two-wheeler,8.876951247095624,27.919988698459697,False,True,,1.493730996943288
+TTC,Crossing paths,two-wheeler – two-wheeler,19.487754684999086,22.821106477734585,True,False,,0.8599042125511214
+TTC,Crossing paths,two-wheeler – two-wheeler,25.877142345069302,27.958648728875033,False,True,,4.669596885855068
+TTC,Crossing paths,two-wheeler – two-wheeler,16.890694478152632,26.90329788233624,False,True,,1.292476293428393
+TTC,Crossing paths,car/bus/truck – two-wheeler,25.906369423527796,9.9854947255823,False,True,,3.519465888376994
+TTC,Crossing paths,car/bus/truck – two-wheeler,13.160899336577675,29.34252733100896,False,True,,2.9113038209284507
+TTC,Same approach,car/bus/truck – two-wheeler,25.20268150979095,14.831079357720942,False,False,,1.3410053753798783
+TTC,Same approach,car/bus/truck – car/bus/truck,-13.909095897252787,14.634325157557656,False,False,,3.360912615788991
+TTC,Crossing paths,car/bus/truck – two-wheeler,2.243727379194196,20.331107213836653,False,True,,4.215589206293115
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,12.75675703070141,30.622472758799454,False,False,,4.895949698682419
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,3.5131083795432057,19.472330570425587,False,False,,3.885630681860498
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,-3.447327281430057,7.855331342798883,True,False,,0.0169166966223645
+TTC,Left turn vs oncoming,two-wheeler – two-wheeler,26.095214219765356,7.785497176428693,False,False,,2.675710015556186
+TTC,Crossing paths,two-wheeler – two-wheeler,4.2295104657296045,22.16065387410512,False,True,,4.577696248036203
+TTC,Left turn vs oncoming,two-wheeler – two-wheeler,18.244376028789926,8.40278624648987,False,False,,1.888569947265924
+TTC,Crossing paths,car/bus/truck – two-wheeler,-2.300890708677315,23.802326233687545,False,False,,3.602433928806401
+TTC,Crossing paths,car/bus/truck – two-wheeler,-2.7441570887741764,17.756333676251923,False,True,,2.226654399507739
+TTC,Left turn vs oncoming,car/bus/truck – two-wheeler,9.962051434703842,21.628427050888057,False,False,,2.572592280950444
+TTC,Same approach,two-wheeler – two-wheeler,6.9975784684052,23.07505710169587,False,True,,1.411271611214118
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,4.099028223751661,27.829537732278766,False,False,,1.8857575031804064
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,1.3649197279101786,20.783157254600795,False,False,,4.808173573931291
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,5.10522418136978,29.6011708107995,False,False,,1.614940884785001
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,5.237653731783645,26.594417991876604,False,True,,3.1995343753714915
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,5.812128200270108,18.050225481627045,False,False,,2.377150135187743
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,14.88970840316349,21.07279805200224,False,False,,2.43509183747744
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,8.40180870742248,15.816152166244041,False,True,,4.288010437779122
+TTC,Other,car/bus/truck – two-wheeler,14.764241754249543,2.294032569606731,False,False,,4.960179178215343
+TTC,Crossing paths,car/bus/truck – car/bus/truck,16.09794379566617,32.26254012337618,False,False,,1.8482192153814292
+TTC,Crossing paths,car/bus/truck – two-wheeler,3.7728035178006865,17.386213099611652,False,True,,4.40794274121938
+TTC,Left turn vs oncoming,car/bus/truck – car/bus/truck,12.8908014802056,13.259519074176367,False,False,,2.1388631576303245
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,14.23207633390203,28.546906940370313,False,False,,3.5146317556375632
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,14.0601546744793,30.183451690873483,False,False,,3.3760532498153046
+TTC,Crossing paths,car/bus/truck – two-wheeler,0.5478527076627877,15.727639144241383,False,True,,3.3282306037107587
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,-1.0912314223777946,9.747381080824598,False,True,,2.5909903130613325
+TTC,Crossing paths,car/bus/truck – two-wheeler,3.7760837598210526,9.583580348342014,True,True,,0.6500864385731283
+TTC,Crossing paths,two-wheeler – two-wheeler,12.486504203358407,1.4237200426127714,False,True,,4.416616751721019
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,14.14115481377503,28.743529840415135,False,False,,4.045972569695207
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,13.661879416240431,30.63458614470921,False,False,,3.908594642800161
+TTC,Crossing paths,car/bus/truck – car/bus/truck,-4.385070330959555,11.266176278763568,False,False,,1.6279009419720285
+TTC,Crossing paths,car/bus/truck – car/bus/truck,12.208147215013524,-0.09446560744803101,False,False,,1.844231219834292
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,13.53972236791592,26.309887673645473,False,False,,4.67379328220528
+TTC,Crossing paths,car/bus/truck – two-wheeler,14.954710303134906,33.7109307101872,False,False,,2.231335170102914
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,13.043058197588552,3.5155651639614245,False,False,,2.785719906488579
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,8.543791803495893,20.727698412356844,False,False,,4.993021881664084
+TTC,Same approach,two-wheeler – two-wheeler,30.351771583029205,23.944429643397612,False,True,,1.1544320653150293
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,14.655856319936674,32.844455061832605,False,False,,4.973617861310275
+TTC,Left turn vs oncoming,car/bus/truck – two-wheeler,15.860804674764196,13.9510400895346,False,False,,3.424687280552692
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,15.601340346629929,-4.754138060568007,True,False,,0.0
+TTC,Crossing paths,car/bus/truck – two-wheeler,-6.325093070107567,19.96301132143526,False,True,,1.6030317667746543
+TTC,Crossing paths,car/bus/truck – car/bus/truck,14.545770869739151,33.56050010597532,False,False,,2.1407574213845626
+TTC,Crossing paths,car/bus/truck – car/bus/truck,15.560119912984783,33.96140209416693,False,False,,2.3948016092705635
+TTC,Crossing paths,two-wheeler – two-wheeler,42.116050560307684,8.597885344639762,False,False,,4.562362027932017
+TTC,Left turn vs oncoming,two-wheeler – two-wheeler,19.864012798555134,10.854640267909623,False,False,,2.026213162848798
+TTC,Crossing paths,car/bus/truck – car/bus/truck,19.763619390038627,25.569989336508463,False,False,,3.476319218649159
+TTC,Crossing paths,car/bus/truck – car/bus/truck,31.290182404808462,14.956725977679188,False,False,,2.622210233574682
+TTC,Left turn vs oncoming,car/bus/truck – car/bus/truck,15.584167490145978,18.730132238733816,False,False,,2.762614206177844
+TTC,Crossing paths,car/bus/truck – car/bus/truck,31.375622612984696,14.277903509619502,False,False,,2.5072199475316004
+TTC,Left turn vs oncoming,car/bus/truck – car/bus/truck,9.919060282263807,18.816877640847565,False,False,,2.260531733480128
+TTC,Crossing paths,car/bus/truck – two-wheeler,26.639387379949454,23.547503531395485,False,True,,2.403406002442297
+TTC,Crossing paths,car/bus/truck – car/bus/truck,16.30084421303318,28.88826199949538,False,False,,3.9153692488983087
+TTC,Crossing paths,car/bus/truck – car/bus/truck,32.546085090648056,14.455891799874582,False,False,,1.429441225125862
+TTC,Left turn vs oncoming,car/bus/truck – car/bus/truck,12.742416682722867,16.763070277087326,False,False,,3.140371842151929
+TTC,Same approach,car/bus/truck – car/bus/truck,41.155094013681854,17.556983813853485,False,False,,2.290580557725363
+TTC,Crossing paths,car/bus/truck – car/bus/truck,30.190263471865766,13.338818331958645,False,False,,1.661605722283783
+TTC,Left turn vs oncoming,car/bus/truck – car/bus/truck,7.406950862922712,16.902248410872822,False,False,,2.344546240358794
+TTC,Same approach,car/bus/truck – two-wheeler,41.93720068002014,17.019761375466068,False,True,,2.581990372828802
+TTC,Crossing paths,car/bus/truck – two-wheeler,23.32914561128779,23.38564172684374,False,True,,3.5110050473887093
+TTC,Crossing paths,car/bus/truck – car/bus/truck,14.127088448603867,27.602100844685918,False,False,,4.66427625749177
+TTC,Same approach,car/bus/truck – car/bus/truck,-13.730568727020827,11.580003804434174,False,False,,2.99912212597664
+TTC,Left turn vs oncoming,car/bus/truck – two-wheeler,11.180140701583742,26.851623858357513,False,False,,1.853491992367347
+TTC,Same approach,car/bus/truck – car/bus/truck,-13.85629067308738,14.775845185701572,False,False,,2.470031394405973
+TTC,Crossing paths,car/bus/truck – car/bus/truck,9.18602763887393,29.278337722374445,False,False,,2.7493765243312227
+TTC,Crossing paths,car/bus/truck – car/bus/truck,36.30161890714039,14.108429450322193,False,False,,1.728997700518553
+TTC,Left turn vs oncoming,car/bus/truck – car/bus/truck,11.011808989227939,16.613856503835105,False,False,,3.4085452394841207
+TTC,Same approach,car/bus/truck – two-wheeler,46.34347867664586,17.05216339083796,True,True,,0.3406748449046364
+TTC,Crossing paths,car/bus/truck – two-wheeler,28.312599555612213,22.538364899386746,False,True,,3.638604776608712
+TTC,Crossing paths,car/bus/truck – car/bus/truck,18.09286371280556,27.66738043658229,False,False,,4.765519792851222
+TTC,Crossing paths,car/bus/truck – two-wheeler,12.873802962477425,2.212757876100528,False,False,,2.9656865334433253
+TTC,Same approach,two-wheeler – two-wheeler,-0.9306955714261864,25.005255222199583,True,False,,0.0
+TTC,Crossing paths,car/bus/truck – car/bus/truck,12.175233701547391,-1.2019647799844528,False,False,,1.6376605617070037
+TTC,Crossing paths,two-wheeler – two-wheeler,12.272151395205986,1.5683544430639602,False,False,,2.9606756231635813
+TTC,Crossing paths,two-wheeler – two-wheeler,20.13105901805739,27.125584690718185,False,False,,4.406961269824648
+TTC,Crossing paths,two-wheeler – two-wheeler,19.471196838651462,29.658094135361672,False,False,,2.7840559275226915
+TTC,Same approach,car/bus/truck – two-wheeler,15.966336515473792,30.640673523243976,False,False,,2.5206172265628277
+TTC,Crossing paths,two-wheeler – two-wheeler,43.25981055281699,22.474872967090167,False,True,,4.614991674149238
+TTC,Crossing paths,car/bus/truck – two-wheeler,-8.672872572994327,20.60581321701332,False,False,,3.1356226485773613
+TTC,Crossing paths,car/bus/truck – two-wheeler,-3.1207223697082407,20.16393739990578,False,False,,1.70311890876385
+TTC,Crossing paths,car/bus/truck – car/bus/truck,11.733312059165549,-0.3870115399244214,False,False,,1.6879708765786898
+TTC,Crossing paths,car/bus/truck – two-wheeler,28.043622797552054,12.131405769333197,False,True,,4.173301011983227
+TTC,Crossing paths,two-wheeler – two-wheeler,24.678848728898057,31.04241232580707,False,True,,3.7453802188433833
+TTC,Crossing paths,car/bus/truck – car/bus/truck,18.39668708007572,21.81598851030263,False,False,,3.304865104188502
+TTC,Crossing paths,car/bus/truck – car/bus/truck,-5.854932755679032,19.986149870478187,False,False,,2.765215547254693
+TTC,Crossing paths,car/bus/truck – two-wheeler,13.62042081785276,-1.1900738218763518,False,False,,2.928339248270722
+TTC,Crossing paths,two-wheeler – two-wheeler,17.085531623833607,6.862337274508491,False,True,,1.8464842651159168
+TTC,Left turn vs oncoming,two-wheeler – two-wheeler,19.00978977917082,26.814526343128996,False,False,,3.7014186626139662
+TTC,Crossing paths,car/bus/truck – two-wheeler,14.046148903517285,25.834412058611033,False,False,,3.164809425594227
+TTC,Left turn vs oncoming,car/bus/truck – car/bus/truck,12.471640013608358,16.471097881860015,False,False,,1.9566745186638577
+TTC,Crossing paths,car/bus/truck – two-wheeler,13.864266416314024,33.44196331515124,False,True,,1.2883286302023882
+TTC,Same approach,car/bus/truck – car/bus/truck,24.56724131971229,17.687164947244867,False,False,,2.994587487548357
+TTC,Crossing paths,car/bus/truck – two-wheeler,15.433545517704253,25.077870232787916,False,True,,4.053203143141738
+TTC,Crossing paths,car/bus/truck – two-wheeler,15.889820348386056,23.808455998058218,False,True,,3.8515445695786577
+TTC,Same approach,car/bus/truck – two-wheeler,5.819759606273346,10.319052727737546,False,False,,4.66146126845422
+TTC,Crossing paths,car/bus/truck – two-wheeler,27.68377212481291,12.708765357825019,False,False,,1.8099170841904653
+TTC,Same approach,car/bus/truck – two-wheeler,35.32974062782501,13.832444861771641,False,True,,1.8941070040653465
+TTC,Crossing paths,car/bus/truck – two-wheeler,24.42611860298659,13.771408749026838,False,True,,3.358551294103209
+TTC,Same approach,two-wheeler – two-wheeler,32.109547704604466,22.594702022463046,False,True,,4.598748711621868
+TTC,Crossing paths,car/bus/truck – car/bus/truck,31.055187562468827,13.601343368165178,False,False,,1.6433064757243252
+TTC,Other,car/bus/truck – car/bus/truck,12.27777647747871,16.08292549994889,False,False,,2.4075654636846715
+TTC,Crossing paths,two-wheeler – two-wheeler,7.730347545512031,1.2767427817351562,False,True,,3.3279961665844637
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,10.451729159307853,2.144187289607336,False,False,,2.612632983888217
+TTC,Crossing paths,car/bus/truck – two-wheeler,1.8497379598602222,26.574641279672186,False,False,,3.699850122704859
+TTC,Same approach,car/bus/truck – two-wheeler,43.13701512101399,21.122475066304492,False,False,,2.972632770200267
+TTC,Left turn vs oncoming,car/bus/truck – two-wheeler,16.919378375669904,20.63537624389634,False,False,,4.672766931250996
+TTC,Crossing paths,car/bus/truck – two-wheeler,-7.214070213043458,20.07388682521855,False,False,,2.345957907364579
+TTC,Crossing paths,two-wheeler – two-wheeler,16.013486385340414,25.935864264076667,False,True,,4.394341163060565
+TTC,Crossing paths,two-wheeler – two-wheeler,12.585686023108018,24.722640618049027,False,True,,1.5105395243322528
+TTC,Crossing paths,two-wheeler – two-wheeler,8.063550433699374,24.010095064178984,False,False,,2.5749104751954786
+TTC,Same approach,car/bus/truck – two-wheeler,3.564891121639615,18.54193383409025,False,False,,3.510640856347296
+TTC,Same approach,two-wheeler – two-wheeler,6.245846654276235,28.94411033807887,False,True,,2.621065877067333
+TTC,Same approach,two-wheeler – two-wheeler,9.978932555899743,16.46668236566476,True,True,,0.2363875201156742
+TTC,Same approach,two-wheeler – two-wheeler,6.049347486811426,26.715700399524934,True,True,,0.0
+TTC,Crossing paths,car/bus/truck – two-wheeler,17.88735417069604,22.73232189841545,False,True,,3.1956840901708983
+TTC,Crossing paths,two-wheeler – two-wheeler,19.170574002412724,19.751739206144926,False,True,,3.220077114257696
+TTC,Same approach,car/bus/truck – two-wheeler,7.4978265583349515,28.032065943903362,False,True,,3.2006284479393146
+TTC,Same approach,two-wheeler – two-wheeler,9.308653008503484,5.260825642871308,True,True,,0.781912532556269
+TTC,Same approach,two-wheeler – two-wheeler,5.873035470121863,30.3141574059987,True,True,,0.3767961915267484
+TTC,Crossing paths,car/bus/truck – two-wheeler,17.243245609051222,23.244063641930147,False,True,,3.521238860666003
+TTC,Crossing paths,two-wheeler – two-wheeler,14.519791151416584,20.96541517849559,False,True,,2.8073845649802456
+TTC,Crossing paths,two-wheeler – two-wheeler,-3.9124631531583325,13.558088857460117,False,True,,4.566808492846933
+TTC,Same approach,car/bus/truck – two-wheeler,6.265609302567663,26.681993329258127,False,True,,3.4567689245310635
+TTC,Crossing paths,car/bus/truck – two-wheeler,18.155452654841714,23.006088785724117,False,True,,2.9252653261983834
+TTC,Crossing paths,two-wheeler – two-wheeler,-1.5822323607609752,12.191913097720356,False,True,,4.534076915001734
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,22.929287625547165,22.451409413006882,True,False,,0.0
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,14.751382261483945,26.095634794363967,False,False,,2.628650735953484
+TTC,Crossing paths,car/bus/truck – two-wheeler,14.907504106581662,27.044798765194507,False,True,,3.9847700593484463
+TTC,Crossing paths,car/bus/truck – car/bus/truck,15.173713690036145,33.336050177373686,False,False,,1.5853539152449287
+TTC,Crossing paths,car/bus/truck – two-wheeler,17.928502415888175,27.799184112609467,False,False,,3.413837487818723
+TTC,Crossing paths,car/bus/truck – two-wheeler,11.415775165695084,1.0446433733962155,False,False,,3.8169188912441503
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,13.406783065761482,28.66472790633253,False,False,,3.555529922284713
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,14.183660750310759,24.134711454134177,False,False,,4.382307810164982
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,13.561309294518285,24.125407931820014,False,False,,4.522141355543164
+TTC,Crossing paths,car/bus/truck – two-wheeler,16.663209001650685,27.898677201301,False,True,,2.9009585475607698
+TTC,Same approach,two-wheeler – two-wheeler,6.434857535809183,21.15362232619239,False,True,,3.729272263799293
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,21.907268199928495,27.779126834770906,False,True,,3.006911436933744
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,22.79629579460517,27.90523218972632,False,True,,2.8708319201926744
+TTC,Same approach,car/bus/truck – two-wheeler,42.05972142441941,21.067497680504587,False,True,,1.2318336911728418
+TTC,Same approach,car/bus/truck – two-wheeler,41.94924381586283,21.08464753524577,False,True,,1.1749874514903191
+TTC,Crossing paths,car/bus/truck – car/bus/truck,26.44445421532963,11.063487145865913,False,False,,3.289039261966974
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,-5.804805976645209,18.454195684717163,False,False,,4.789668342448548
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,-5.603486698286807,18.077881367082522,False,False,,4.926293572399252
+TTC,Crossing paths,car/bus/truck – car/bus/truck,-1.9455561284737533,19.62149256271842,False,False,,2.6269499205133617
+TTC,Same approach,car/bus/truck – car/bus/truck,-13.039895871411979,14.676313253158575,False,False,,2.651511530797129
+TTC,Crossing paths,car/bus/truck – car/bus/truck,-2.6877781176136786,18.997048482956195,False,False,,2.600148230638124
+TTC,Crossing paths,two-wheeler – two-wheeler,25.383150448381688,18.20543853060191,False,True,,4.4850954381365895
+TTC,Crossing paths,car/bus/truck – two-wheeler,15.893484936395476,30.649718312026057,False,True,,2.8951345219141564
+TTC,Crossing paths,car/bus/truck – two-wheeler,13.374678020622046,31.140154040321818,False,True,,2.0463562986044064
+TTC,Crossing paths,two-wheeler – two-wheeler,8.329316959311422,30.493311971472302,False,True,,1.053506538081398
+TTC,Left turn vs oncoming,car/bus/truck – two-wheeler,27.834898701857433,10.431419254057717,False,False,,1.432291607183387
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,4.851952352582007,20.497291980832877,False,False,,4.612661368306983
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,4.684700023466128,19.80453476657081,False,False,,4.754093448139384
+TTC,Same approach,car/bus/truck – car/bus/truck,43.781640322530805,17.44574798825188,False,False,,3.285806378054896
+TTC,Crossing paths,car/bus/truck – car/bus/truck,28.76412165570889,11.615298748783372,False,False,,2.3651156345328554
+TTC,Crossing paths,car/bus/truck – two-wheeler,21.757381656463323,10.83726058505159,False,True,,4.412448507744072
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,8.33101774103956,3.660436415206639,False,False,,2.446099028722995
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,7.992757482568261,4.361805794490354,False,False,,3.187224761150497
+TTC,Same approach,car/bus/truck – two-wheeler,9.58798457564259,30.81318024215696,False,False,,3.077527714326749
+TTC,Crossing paths,car/bus/truck – car/bus/truck,34.07706278720178,12.86888848866024,False,False,,2.2925739937574936
+TTC,Crossing paths,car/bus/truck – car/bus/truck,-7.98668504314191,18.460252196631867,False,False,,2.4137867737869314
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,13.943407614281217,29.0582744123056,False,False,,3.138645016707136
+TTC,Crossing paths,two-wheeler – two-wheeler,15.562322525699793,5.534360141449145,False,True,,3.1334933470720445
+TTC,Same approach,car/bus/truck – two-wheeler,17.30109827322302,15.608118850840444,False,True,,2.814270177328807
+TTC,Crossing paths,car/bus/truck – two-wheeler,6.339679869107958,11.624296411006759,False,True,,4.130513844255962
+TTC,Crossing paths,car/bus/truck – two-wheeler,20.610846880908973,24.647764451113645,False,True,,1.5874287017270874
+TTC,Same approach,car/bus/truck – two-wheeler,15.996559759202485,21.634922346217103,False,True,,2.061183420605651
+TTC,Crossing paths,car/bus/truck – car/bus/truck,28.389980306866544,12.551202833499001,False,False,,3.2403780323846227
+TTC,Crossing paths,car/bus/truck – car/bus/truck,21.8517264274271,10.851450061568089,False,False,,4.792785140533031
+TTC,Same approach,two-wheeler – two-wheeler,19.309254264499813,33.639572671908624,False,False,,1.817188965164971
+TTC,Left turn vs oncoming,two-wheeler – two-wheeler,15.504847403227583,30.734297915221532,False,True,,2.053578301636067
+TTC,Left turn vs oncoming,two-wheeler – two-wheeler,16.05844937927568,33.186930185735804,False,True,,2.3725116735924745
+TTC,Same approach,car/bus/truck – two-wheeler,5.423335854156916,24.928292454017246,False,True,,1.3448957500243643
+TTC,Crossing paths,two-wheeler – two-wheeler,12.531520731112792,28.77925188045394,False,True,,3.095377770737071
+TTC,Left turn vs oncoming,car/bus/truck – car/bus/truck,9.512831515632922,16.22569301667027,False,False,,3.464712341158702
+TTC,Left turn vs oncoming,car/bus/truck – car/bus/truck,14.854957629939978,17.54737230563113,False,False,,2.580463472252274
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,35.80516742938704,21.288104669362514,False,False,,3.719531599112519
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,18.684843178798253,27.207722811285024,False,False,,1.963198855159347
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,37.260106250663085,21.531019945263218,False,False,,3.839699474221616
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,13.47871988926073,28.638535881084778,False,False,,3.321609052203689
+TTC,Crossing paths,car/bus/truck – car/bus/truck,14.258271542409467,35.323272965574375,True,True,,0.8869449864625021
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,12.847224374146954,25.11831319580477,False,True,,4.380784704587569
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,-3.9779347601544153,27.596089883550782,True,False,,0.0
+TTC,Crossing paths,car/bus/truck – two-wheeler,16.998860042113925,27.98590056112941,False,True,,4.628165904578304
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,10.341673131920045,11.165307600761615,False,False,,4.478166950595653
+TTC,Same approach,car/bus/truck – car/bus/truck,35.112959944464905,17.549345256554282,False,False,,2.43485808346021
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,14.059652107120513,15.700576543996135,False,False,,2.7940721906526327
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,15.520570792478141,15.56991026116495,False,False,,2.6928777301358178
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,20.574970107706598,10.568388288542636,False,False,,1.1342216325157888
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,15.89365411781381,17.26788431015403,False,False,,3.4580059064859023
+TTC,Same approach,two-wheeler – two-wheeler,8.065556734011478,20.188899982297563,False,False,,2.6164499563336303
+TTC,Left turn vs oncoming,car/bus/truck – two-wheeler,8.69241099959495,12.363990511420031,False,False,,3.137224137321219
+TTC,Crossing paths,car/bus/truck – two-wheeler,20.509409072441287,26.394495512772593,False,True,,3.5995892225929054
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,28.01815286120172,27.862935211465583,False,False,,2.1815555675025093
+TTC,Crossing paths,car/bus/truck – two-wheeler,21.19805965315249,16.301141299593027,False,False,,4.788199906799845
+TTC,Crossing paths,car/bus/truck – two-wheeler,22.817226106432663,13.692836082042081,False,False,,4.444105347763684
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,29.882935522479116,26.83968526853481,False,False,,3.282000144111105
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,32.49882320575303,26.273940344454267,False,False,,4.249586300695762
+TTC,Crossing paths,car/bus/truck – two-wheeler,17.890148612773004,23.29607895213342,False,False,,3.4646988182535265
+TTC,Crossing paths,car/bus/truck – car/bus/truck,-7.796641017319565,18.478467594586153,False,False,,1.6186056412803331
+TTC,Crossing paths,car/bus/truck – car/bus/truck,10.322627557143406,30.04177136924472,False,False,,1.558167131552253
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,24.494894747027825,15.281547467772874,False,False,,3.89372235104149
+TTC,Crossing paths,car/bus/truck – car/bus/truck,3.7173068170742996,4.955083401651647,False,False,,3.355293562622108
+TTC,Crossing paths,car/bus/truck – car/bus/truck,10.021184614452025,1.3970094302299785,False,False,,1.7576340510831363
+TTC,Left turn vs oncoming,car/bus/truck – car/bus/truck,17.04807586813738,13.49459697472921,False,False,,2.456156366488526
+TTC,Same approach,two-wheeler – two-wheeler,8.81020013248591,13.525097544929956,False,False,,3.7364809506606274
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,6.098876294995653,21.62477137620113,False,False,,3.274404441306689
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,6.818905686499177,20.30552423815915,False,False,,3.872420298829373
+TTC,Left turn vs oncoming,two-wheeler – two-wheeler,11.548575347088725,22.804350461915995,False,False,,2.2225042570963325
+TTC,Crossing paths,car/bus/truck – car/bus/truck,30.15550749667925,11.877697945548023,False,False,,3.384996241594958
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,2.1594857462686443,22.55393188792275,False,False,,2.0269269927810343
+TTC,Same approach,two-wheeler – two-wheeler,39.710252775046214,22.121731015135317,False,False,,2.969012484817281
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,13.87813011182007,29.86976400072392,False,False,,4.6207854773493935
+TTC,Crossing paths,car/bus/truck – two-wheeler,16.66626472978506,33.10858841366106,False,False,,2.580080796195153
+TTC,Crossing paths,two-wheeler – two-wheeler,2.6152434379656557,3.7001053842534564,False,True,,2.892315925288566
+TTC,Vehicle – pedestrian,car/bus/truck – pedestrian,14.398018732580791,28.541569515386033,False,False,,3.809411763010579
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,49.784989709132404,9.502200254462824,False,False,,2.016625189870891
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,-2.7019383351341077,10.424742214157302,False,False,,2.332827797854093
+TTC,Same approach,two-wheeler – two-wheeler,37.28063977917846,10.023068735818104,True,False,,0.9714475899001888
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,41.855720612477214,9.514263769612112,False,False,,1.362393695930047
+TTC,Vehicle – pedestrian,pedestrian – two-wheeler,30.29068279531157,9.275951846874413,False,True,,3.475212873483462

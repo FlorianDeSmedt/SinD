@@ -40,10 +40,12 @@ def load_data():
     tracks["t_sec"] = tracks["timestamp_ms"] / 1000.0
     tracks["speed"] = np.hypot(tracks["vx"], tracks["vy"])
 
-    meta_subset = meta[["trackId", "CrossType", "Signal_Violation_Behavior"]].rename(
-        columns={"trackId": "track_id"}
-    )
+    meta_subset = meta[["trackId", "CrossType"]].rename(columns={"trackId": "track_id"})
     tracks = tracks.merge(meta_subset, on="track_id", how="left")
+    # traffic-light labels: OUR OWN (v4 reconstruction), not SinD's original Signal_Violation_Behavior
+    from its_common import own_labels
+    own = own_labels()[["track_id", "own_violation"]].rename(columns={"own_violation": "Signal_Violation_Behavior"})
+    tracks = tracks.merge(own, on="track_id", how="left")
     tracks["Signal_Violation_Behavior"] = tracks["Signal_Violation_Behavior"].fillna("Unknown")
     return tracks
 
