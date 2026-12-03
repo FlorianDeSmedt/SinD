@@ -1,0 +1,14 @@
+second_violation,second_agent_type,count,mean_pet,median_pet,min_pet,pct_critical
+No violation of traffic lights,bicycle,55,2.541,2.803,-0.3,18.182
+No violation of traffic lights,bus,1,1.702,1.702,1.702,0.0
+No violation of traffic lights,car,174,2.312,2.102,-0.4,21.839
+No violation of traffic lights,motorcycle,78,2.601,2.853,-0.4,16.667
+No violation of traffic lights,tricycle,15,3.143,3.203,0.2,6.667
+No violation of traffic lights,truck,5,2.723,2.903,1.502,0.0
+red-light running,bicycle,34,2.538,2.703,0.3,8.824
+red-light running,car,2,2.052,2.052,1.602,0.0
+red-light running,motorcycle,79,2.433,2.402,-0.4,15.19
+red-light running,tricycle,7,2.788,3.403,0.1,14.286
+yellow-light running,bicycle,6,2.352,2.753,0.2,16.667
+yellow-light running,car,5,1.982,1.201,0.4,20.0
+yellow-light running,motorcycle,7,2.703,3.403,0.1,14.286
