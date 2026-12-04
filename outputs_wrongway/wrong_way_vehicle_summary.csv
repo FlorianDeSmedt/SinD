@@ -1,0 +1,5 @@
+,crit_ttc_any,crit_ttc_any,crit_ttc_any,crit_ttc_during,crit_ttc_during,crit_ttc_during,crit_pet_any,crit_pet_any,crit_pet_any,crit_pet_during,crit_pet_during,crit_pet_during,tet_sec,tet_sec,tet_sec,tet_during_sec,tet_during_sec,tet_during_sec
+,count,mean,sem,count,mean,sem,count,mean,sem,count,mean,sem,count,mean,sem,count,mean,sem
+is_ww,,,,,,,,,,,,,,,,,,
+False,548,7.664,1.137,548,0.0,0.0,548,22.628,1.789,548,0.0,0.0,548,0.084,0.017,548,0.0,0.0
+True,63,6.349,3.097,63,4.762,2.705,63,28.571,5.737,63,11.111,3.991,63,0.035,0.02,63,0.033,0.02

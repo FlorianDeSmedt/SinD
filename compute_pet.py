@@ -176,6 +176,16 @@ def get_min_pet_per_vehicle(df_pet: pd.DataFrame) -> pd.DataFrame:
     )
 
 
+def classify_pair_regime(row) -> str:
+    v1, v2 = row["first_violation"], row["second_violation"]
+    if v1 == "red-light running" or v2 == "red-light running":
+        return "Red-light runner involved"
+    elif v1 == "yellow-light running" or v2 == "yellow-light running":
+        return "Yellow-light runner involved"
+    else:
+        return "Both compliant (Green)"
+
+
 def save_summary_csvs(df_pet: pd.DataFrame):
     df_pet.to_csv(os.path.join(OUTPUT_DIR, "pet_conflicts_8_2_1_max5s.csv"), index=False)
 
@@ -215,7 +225,7 @@ def save_summary_csvs(df_pet: pd.DataFrame):
     )
     summary_interaction.to_csv(os.path.join(OUTPUT_DIR, "pet_by_interaction_type_max5s.csv"))
 
-    # Pairwise conflict summary CSV
+    # Overall pairwise conflict summary CSV
     pairs_summary = (
         df_pet.groupby(["first_agent_type", "second_agent_type"])["pet_sec"]
         .agg(
@@ -230,6 +240,19 @@ def save_summary_csvs(df_pet: pd.DataFrame):
         .round(2)
     )
     pairs_summary.to_csv(os.path.join(OUTPUT_DIR, "pet_conflict_pairs_summary_max5s.csv"), index=False)
+
+    # Critical pairwise conflict summary broken down by violation regime
+    crit = df_pet[df_pet["pet_sec"] < CRITICAL_PET_SEC].copy()
+    if not crit.empty:
+        crit["conflict_regime"] = crit.apply(classify_pair_regime, axis=1)
+        crit_by_viol = (
+            crit.groupby(["conflict_regime", "first_agent_type", "second_agent_type"])["pet_sec"]
+            .agg(critical_count="count", mean_pet="mean", min_pet="min")
+            .reset_index()
+            .sort_values(by=["conflict_regime", "critical_count"], ascending=[True, False])
+            .round(3)
+        )
+        crit_by_viol.to_csv(os.path.join(OUTPUT_DIR, "pet_critical_pairs_by_violation.csv"), index=False)
 
 
 def plot_distribution_and_exposure_suite(df_pet: pd.DataFrame, labels_df: pd.DataFrame):
@@ -488,6 +511,140 @@ def plot_conflict_matrix(df_pet: pd.DataFrame):
     print(f"Saved '{out_path}'")
 
 
+def plot_violation_conflict_matrices(df_pet: pd.DataFrame):
+    """
+    3-panel heatmap showing critical near-misses (PET < CRITICAL_PET_SEC) broken down by
+    signal violation involvement: Both compliant vs. Red-light runner involved vs. Yellow-light runner involved.
+    """
+    sns.set_theme(style="white", context="talk")
+    crit_tag = f"{CRITICAL_PET_SEC:.1f}".replace(".", "_")
+    crit = df_pet[df_pet["pet_sec"] < CRITICAL_PET_SEC].copy()
+    if crit.empty:
+        return
+
+    crit["conflict_regime"] = crit.apply(classify_pair_regime, axis=1)
+
+    modes = ["car", "motorcycle", "bicycle", "tricycle"]
+    regimes = [
+        ("Both compliant (Green)", "Blues"),
+        ("Red-light runner involved", "Reds"),
+        ("Yellow-light runner involved", "Oranges"),
+    ]
+
+    fig, axes = plt.subplots(1, 3, figsize=(19, 6), dpi=300)
+
+    for ax, (reg_name, cmap) in zip(axes, regimes):
+        sub = crit[crit["conflict_regime"] == reg_name]
+        mat = (
+            pd.crosstab(sub["first_agent_type"], sub["second_agent_type"])
+            .reindex(index=modes, columns=modes, fill_value=0)
+        )
+        sns.heatmap(
+            mat,
+            ax=ax,
+            annot=True,
+            fmt="d",
+            cmap=cmap,
+            cbar=False,
+            linewidths=0.8,
+            linecolor="white",
+        )
+        ax.set_title(f"{reg_name}\n(Critical PET < {CRITICAL_PET_SEC:.1f} s, N={len(sub)})", fontsize=12.5, pad=12)
+        ax.set_xlabel("Second Vehicle (Entering)", fontsize=11)
+        ax.set_ylabel("First Vehicle (Exiting)" if ax == axes[0] else "", fontsize=11)
+        ax.tick_params(axis="x", rotation=25)
+        ax.tick_params(axis="y", rotation=0)
+
+    plt.suptitle(f"Who Is at Risk? Critical Crossing Pairs (PET < {CRITICAL_PET_SEC:.1f} s) by Signal Violation", fontsize=15, y=1.03)
+    plt.tight_layout()
+    out_path = os.path.join(OUTPUT_DIR, f"pet_critical_pairs_by_violation_crit{crit_tag}s.png")
+    plt.savefig(out_path, dpi=300, bbox_inches="tight")
+    plt.close()
+    print(f"Saved '{out_path}'")
+
+
+def plot_full_role_matrix(df_pet: pd.DataFrame):
+    """
+    Clean presentation-ready heatmap showing exact Vehicle Type + Signal Role pairs
+    for all critical crossing near-misses (PET < CRITICAL_PET_SEC).
+    """
+    sns.set_theme(style="white", context="talk")
+    crit_tag = f"{CRITICAL_PET_SEC:.1f}".replace(".", "_")
+    crit = df_pet[df_pet["pet_sec"] < CRITICAL_PET_SEC].copy()
+    if crit.empty:
+        return
+
+    vmap = {
+        "No violation of traffic lights": "Green",
+        "red-light running": "Red",
+        "yellow-light running": "Yellow",
+    }
+    crit["First Role"] = crit["first_agent_type"].str.capitalize() + " (" + crit["first_violation"].map(vmap) + ")"
+    crit["Second Role"] = crit["second_agent_type"].str.capitalize() + " (" + crit["second_violation"].map(vmap) + ")"
+
+    # Save exact role-pair counts to CSV
+    role_pairs_csv = (
+        crit.groupby(["First Role", "Second Role"])["pet_sec"]
+        .agg(critical_count="count", mean_pet="mean", min_pet="min")
+        .reset_index()
+        .sort_values(by=["critical_count", "mean_pet"], ascending=[False, True])
+        .round(3)
+    )
+    role_pairs_csv.to_csv(os.path.join(OUTPUT_DIR, f"pet_full_role_pairs_crit{crit_tag}s.csv"), index=False)
+
+    ordered_roles = [
+        "Car (Green)", "Car (Yellow)", "Car (Red)",
+        "Motorcycle (Green)", "Motorcycle (Yellow)", "Motorcycle (Red)",
+        "Bicycle (Green)", "Bicycle (Yellow)", "Bicycle (Red)",
+        "Tricycle (Green)", "Tricycle (Yellow)", "Tricycle (Red)",
+    ]
+    present = set(crit["First Role"]).union(set(crit["Second Role"]))
+    roles = [r for r in ordered_roles if r in present]
+
+    mat = pd.crosstab(crit["First Role"], crit["Second Role"]).reindex(index=roles, columns=roles, fill_value=0)
+    # Hide '0' strings so non-zero conflict counts pop out cleanly on the slide
+    annot_mat = mat.map(lambda v: str(v) if v > 0 else "")
+
+    fig, ax = plt.subplots(figsize=(12.5, 9.8), dpi=300)
+    sns.heatmap(
+        mat,
+        ax=ax,
+        annot=annot_mat,
+        fmt="",
+        cmap="Reds",
+        linewidths=1.0,
+        linecolor="#eeeeee",
+        cbar_kws={"label": f"Critical Near-Misses (PET < {CRITICAL_PET_SEC:.1f} s)", "shrink": 0.82},
+        annot_kws={"size": 12, "weight": "bold"},
+    )
+
+    # Add dashed separator lines between vehicle mode blocks (Car | Motorcycle | Bicycle | Tricycle)
+    for idx in range(1, len(roles)):
+        prev_mode = roles[idx - 1].split(" ")[0]
+        curr_mode = roles[idx].split(" ")[0]
+        if prev_mode != curr_mode:
+            ax.axhline(idx, color="#333333", linestyle="--", linewidth=1.3)
+            ax.axvline(idx, color="#333333", linestyle="--", linewidth=1.3)
+
+    ax.set_title(
+        f"Critical Crossing Conflicts (PET < {CRITICAL_PET_SEC:.1f} s, N={len(crit)}): Vehicle & Signal Role Pairs",
+        fontsize=14,
+        weight="bold",
+        pad=16,
+    )
+    ax.set_xlabel("Second Vehicle Entering Conflict Zone (Encroaching)", fontsize=12, labelpad=10)
+    ax.set_ylabel("First Vehicle Exiting Conflict Zone", fontsize=12, labelpad=10)
+    ax.tick_params(axis="x", rotation=35, labelsize=10.5)
+    plt.setp(ax.get_xticklabels(), ha="right")
+    ax.tick_params(axis="y", rotation=0, labelsize=10.5)
+
+    plt.tight_layout()
+    out_path = os.path.join(OUTPUT_DIR, f"pet_full_role_matrix_crit{crit_tag}s.png")
+    plt.savefig(out_path, dpi=300, bbox_inches="tight")
+    plt.close()
+    print(f"Saved '{out_path}'")
+
+
 def plot_grouped_bar_chart(
     df_pet: pd.DataFrame,
     labels_df: pd.DataFrame,
@@ -652,6 +809,8 @@ def main():
     save_summary_csvs(df_pet_5s)
     plot_distribution_and_exposure_suite(df_pet_5s, labels_df)
     plot_conflict_matrix(df_pet_5s)
+    plot_violation_conflict_matrices(df_pet_5s)
+    plot_full_role_matrix(df_pet_5s)
     plot_grouped_bar_chart(df_pet_5s, labels_df, mode_metric="critical_share")
     plot_grouped_bar_chart(df_pet_5s, labels_df, mode_metric="mean_min_pet")
 
