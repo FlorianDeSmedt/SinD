@@ -1,0 +1,612 @@
+trackId,class,Signal_Violation_Behavior,wrong_way,uncertain
+1,motorcycle,No violation of traffic lights,no,yes
+10,bicycle,No violation of traffic lights,no,no
+100,car,No violation of traffic lights,no,no
+101,car,No violation of traffic lights,no,no
+102,bicycle,red-light running,no,no
+103,motorcycle,No violation of traffic lights,no,no
+104,car,No violation of traffic lights,no,no
+105,car,No violation of traffic lights,no,no
+106,motorcycle,No violation of traffic lights,no,no
+107,bicycle,No violation of traffic lights,yes,no
+108,motorcycle,red-light running,no,no
+109,motorcycle,No violation of traffic lights,no,no
+11,bicycle,No violation of traffic lights,no,no
+110,car,No violation of traffic lights,no,no
+111,tricycle,No violation of traffic lights,no,no
+112,bicycle,red-light running,yes,no
+113,motorcycle,No violation of traffic lights,no,no
+114,car,No violation of traffic lights,no,no
+115,motorcycle,No violation of traffic lights,no,no
+116,car,No violation of traffic lights,no,no
+117,motorcycle,red-light running,yes,no
+118,car,No violation of traffic lights,no,no
+119,car,No violation of traffic lights,no,no
+12,car,No violation of traffic lights,no,no
+120,motorcycle,yellow-light running,no,no
+121,bicycle,No violation of traffic lights,no,no
+122,motorcycle,red-light running,no,no
+123,car,No violation of traffic lights,no,no
+124,car,No violation of traffic lights,no,no
+125,car,No violation of traffic lights,no,no
+126,bicycle,No violation of traffic lights,no,no
+127,car,No violation of traffic lights,no,no
+128,car,No violation of traffic lights,no,no
+129,car,No violation of traffic lights,no,no
+13,car,No violation of traffic lights,no,no
+130,car,No violation of traffic lights,no,no
+131,car,No violation of traffic lights,no,no
+132,motorcycle,red-light running,no,no
+133,car,No violation of traffic lights,no,no
+134,car,No violation of traffic lights,no,no
+135,bicycle,red-light running,no,no
+136,tricycle,red-light running,no,no
+137,car,No violation of traffic lights,no,no
+138,motorcycle,No violation of traffic lights,no,no
+139,car,No violation of traffic lights,no,no
+14,car,No violation of traffic lights,no,no
+140,car,red-light running,no,no
+141,motorcycle,yellow-light running,no,no
+142,motorcycle,red-light running,no,no
+143,car,No violation of traffic lights,no,no
+144,car,No violation of traffic lights,no,no
+145,car,No violation of traffic lights,no,no
+146,car,No violation of traffic lights,no,no
+147,motorcycle,No violation of traffic lights,no,no
+148,bicycle,No violation of traffic lights,no,no
+149,bicycle,No violation of traffic lights,no,no
+15,car,yellow-light running,no,no
+150,car,No violation of traffic lights,no,no
+151,car,No violation of traffic lights,no,no
+152,car,No violation of traffic lights,no,no
+153,motorcycle,No violation of traffic lights,no,no
+154,tricycle,No violation of traffic lights,no,no
+155,bicycle,No violation of traffic lights,no,no
+156,motorcycle,No violation of traffic lights,no,no
+157,motorcycle,red-light running,no,no
+158,car,No violation of traffic lights,no,no
+159,car,No violation of traffic lights,no,no
+16,car,yellow-light running,no,no
+160,bicycle,No violation of traffic lights,no,yes
+161,motorcycle,red-light running,no,no
+162,bicycle,No violation of traffic lights,no,no
+163,tricycle,No violation of traffic lights,no,no
+164,car,No violation of traffic lights,no,no
+165,motorcycle,No violation of traffic lights,no,no
+166,bicycle,red-light running,yes,no
+167,motorcycle,No violation of traffic lights,no,no
+168,car,No violation of traffic lights,no,no
+169,car,No violation of traffic lights,no,no
+17,motorcycle,No violation of traffic lights,yes,yes
+170,motorcycle,red-light running,yes,no
+171,bicycle,No violation of traffic lights,no,no
+172,bicycle,No violation of traffic lights,no,no
+173,car,No violation of traffic lights,no,no
+174,bicycle,No violation of traffic lights,no,no
+175,tricycle,No violation of traffic lights,no,no
+176,car,No violation of traffic lights,no,no
+177,motorcycle,red-light running,no,no
+178,motorcycle,No violation of traffic lights,no,yes
+179,car,No violation of traffic lights,no,no
+18,car,No violation of traffic lights,no,no
+180,bicycle,red-light running,no,no
+181,car,No violation of traffic lights,no,no
+182,car,No violation of traffic lights,no,no
+183,car,No violation of traffic lights,no,no
+184,motorcycle,No violation of traffic lights,no,no
+185,car,No violation of traffic lights,no,no
+186,car,No violation of traffic lights,no,no
+187,bicycle,No violation of traffic lights,no,no
+188,bicycle,red-light running,no,no
+189,car,No violation of traffic lights,no,no
+19,car,No violation of traffic lights,yes,no
+190,car,No violation of traffic lights,no,no
+191,bus,No violation of traffic lights,no,no
+192,car,yellow-light running,no,no
+193,car,yellow-light running,no,no
+194,motorcycle,red-light running,no,no
+195,car,No violation of traffic lights,no,no
+196,car,No violation of traffic lights,no,no
+197,motorcycle,No violation of traffic lights,no,no
+198,bicycle,No violation of traffic lights,no,no
+199,tricycle,No violation of traffic lights,no,no
+2,motorcycle,No violation of traffic lights,no,yes
+20,bicycle,No violation of traffic lights,no,no
+200,bicycle,red-light running,yes,no
+201,car,No violation of traffic lights,no,no
+202,car,No violation of traffic lights,no,no
+203,motorcycle,No violation of traffic lights,no,no
+204,car,No violation of traffic lights,no,no
+205,car,No violation of traffic lights,no,no
+206,car,No violation of traffic lights,no,no
+207,motorcycle,No violation of traffic lights,no,no
+208,motorcycle,red-light running,no,no
+209,motorcycle,No violation of traffic lights,no,no
+21,bicycle,No violation of traffic lights,no,no
+210,car,No violation of traffic lights,no,no
+211,bicycle,No violation of traffic lights,yes,no
+212,bicycle,No violation of traffic lights,no,no
+213,tricycle,No violation of traffic lights,no,no
+214,motorcycle,No violation of traffic lights,no,no
+215,motorcycle,red-light running,no,no
+216,bicycle,No violation of traffic lights,no,no
+217,motorcycle,No violation of traffic lights,no,no
+218,car,No violation of traffic lights,no,no
+219,motorcycle,No violation of traffic lights,no,no
+22,bicycle,No violation of traffic lights,no,no
+220,car,No violation of traffic lights,no,no
+221,motorcycle,No violation of traffic lights,no,no
+222,car,No violation of traffic lights,no,no
+223,motorcycle,No violation of traffic lights,no,no
+224,car,No violation of traffic lights,no,no
+225,car,No violation of traffic lights,no,no
+226,bicycle,red-light running,no,no
+227,bicycle,red-light running,no,no
+228,car,No violation of traffic lights,no,no
+229,motorcycle,red-light running,no,no
+23,motorcycle,red-light running,no,no
+230,car,No violation of traffic lights,no,no
+231,motorcycle,No violation of traffic lights,no,no
+232,motorcycle,No violation of traffic lights,no,no
+233,car,No violation of traffic lights,no,no
+234,bicycle,yellow-light running,no,no
+235,bicycle,red-light running,no,no
+236,bicycle,red-light running,no,no
+237,motorcycle,No violation of traffic lights,no,no
+238,motorcycle,red-light running,no,no
+239,tricycle,No violation of traffic lights,no,no
+24,bicycle,No violation of traffic lights,no,no
+240,tricycle,No violation of traffic lights,no,no
+241,car,No violation of traffic lights,no,no
+242,motorcycle,No violation of traffic lights,no,no
+243,motorcycle,red-light running,no,no
+244,car,No violation of traffic lights,no,no
+245,bicycle,No violation of traffic lights,yes,no
+246,car,No violation of traffic lights,no,no
+247,car,No violation of traffic lights,no,no
+248,car,No violation of traffic lights,no,no
+249,motorcycle,red-light running,no,no
+25,motorcycle,No violation of traffic lights,no,no
+250,car,No violation of traffic lights,no,no
+251,car,No violation of traffic lights,no,no
+252,car,No violation of traffic lights,no,no
+253,motorcycle,No violation of traffic lights,yes,no
+254,bicycle,No violation of traffic lights,no,yes
+255,bicycle,No violation of traffic lights,yes,no
+256,bicycle,No violation of traffic lights,no,no
+257,tricycle,No violation of traffic lights,no,no
+258,motorcycle,No violation of traffic lights,no,yes
+259,car,No violation of traffic lights,no,no
+26,motorcycle,red-light running,yes,no
+260,bicycle,No violation of traffic lights,no,no
+261,motorcycle,No violation of traffic lights,no,no
+262,car,No violation of traffic lights,no,no
+263,bicycle,No violation of traffic lights,no,no
+264,motorcycle,red-light running,no,no
+265,bicycle,No violation of traffic lights,yes,no
+266,bicycle,red-light running,no,no
+267,bicycle,red-light running,no,no
+268,bicycle,No violation of traffic lights,no,yes
+269,tricycle,No violation of traffic lights,no,no
+27,car,No violation of traffic lights,no,no
+270,tricycle,No violation of traffic lights,yes,no
+271,car,No violation of traffic lights,no,no
+272,car,No violation of traffic lights,no,no
+273,bicycle,No violation of traffic lights,no,no
+274,bus,No violation of traffic lights,no,no
+275,motorcycle,red-light running,no,no
+276,bicycle,No violation of traffic lights,no,no
+277,bicycle,red-light running,no,no
+278,car,No violation of traffic lights,no,no
+279,motorcycle,red-light running,no,no
+28,car,No violation of traffic lights,no,no
+280,car,No violation of traffic lights,no,no
+281,car,No violation of traffic lights,no,no
+282,bicycle,No violation of traffic lights,no,no
+283,motorcycle,red-light running,no,no
+284,bicycle,No violation of traffic lights,no,no
+285,motorcycle,yellow-light running,yes,no
+286,motorcycle,No violation of traffic lights,no,no
+287,bicycle,No violation of traffic lights,no,no
+288,motorcycle,No violation of traffic lights,no,no
+289,motorcycle,No violation of traffic lights,no,no
+29,car,No violation of traffic lights,no,no
+290,car,No violation of traffic lights,no,no
+291,tricycle,red-light running,yes,no
+292,motorcycle,red-light running,no,no
+293,bicycle,No violation of traffic lights,no,no
+294,motorcycle,No violation of traffic lights,no,no
+295,bicycle,No violation of traffic lights,yes,no
+296,motorcycle,No violation of traffic lights,no,no
+297,car,No violation of traffic lights,no,no
+298,motorcycle,red-light running,no,no
+299,bicycle,No violation of traffic lights,no,no
+3,bus,No violation of traffic lights,no,yes
+30,bicycle,red-light running,no,no
+300,car,No violation of traffic lights,no,no
+301,bicycle,No violation of traffic lights,no,no
+302,car,No violation of traffic lights,no,no
+303,car,No violation of traffic lights,no,no
+304,bicycle,No violation of traffic lights,yes,no
+305,car,No violation of traffic lights,no,no
+306,car,No violation of traffic lights,no,no
+307,bicycle,red-light running,no,no
+308,car,No violation of traffic lights,no,no
+309,car,No violation of traffic lights,no,no
+31,bicycle,red-light running,no,no
+310,motorcycle,red-light running,no,no
+311,car,No violation of traffic lights,no,no
+312,motorcycle,No violation of traffic lights,no,no
+313,motorcycle,red-light running,yes,no
+314,bicycle,No violation of traffic lights,no,no
+315,tricycle,yellow-light running,yes,no
+316,car,No violation of traffic lights,no,no
+317,motorcycle,No violation of traffic lights,no,no
+318,car,No violation of traffic lights,no,no
+319,car,No violation of traffic lights,no,no
+32,bicycle,No violation of traffic lights,no,no
+320,motorcycle,red-light running,no,no
+321,car,No violation of traffic lights,no,no
+322,car,No violation of traffic lights,no,no
+323,car,No violation of traffic lights,no,no
+324,motorcycle,No violation of traffic lights,no,no
+325,bicycle,red-light running,no,no
+326,car,No violation of traffic lights,no,no
+327,car,No violation of traffic lights,no,no
+328,motorcycle,No violation of traffic lights,no,no
+329,car,No violation of traffic lights,no,no
+33,car,No violation of traffic lights,no,no
+330,motorcycle,yellow-light running,no,no
+331,motorcycle,red-light running,no,no
+332,car,No violation of traffic lights,no,no
+333,car,No violation of traffic lights,no,no
+334,motorcycle,red-light running,yes,no
+335,bicycle,No violation of traffic lights,no,yes
+336,car,No violation of traffic lights,no,no
+337,bicycle,No violation of traffic lights,yes,no
+338,car,No violation of traffic lights,no,no
+339,bicycle,No violation of traffic lights,no,no
+34,tricycle,red-light running,no,no
+340,bicycle,No violation of traffic lights,no,no
+341,motorcycle,No violation of traffic lights,no,no
+342,car,No violation of traffic lights,no,no
+343,car,No violation of traffic lights,no,no
+344,bicycle,red-light running,no,no
+345,car,No violation of traffic lights,no,no
+346,bicycle,No violation of traffic lights,no,no
+347,motorcycle,No violation of traffic lights,no,no
+348,motorcycle,No violation of traffic lights,no,no
+349,car,No violation of traffic lights,no,no
+35,car,No violation of traffic lights,no,no
+350,motorcycle,red-light running,no,no
+351,car,No violation of traffic lights,no,no
+352,car,No violation of traffic lights,no,no
+353,car,No violation of traffic lights,no,no
+354,bicycle,red-light running,no,no
+355,car,No violation of traffic lights,no,no
+356,car,No violation of traffic lights,no,no
+357,motorcycle,No violation of traffic lights,no,no
+358,car,No violation of traffic lights,no,no
+359,bicycle,No violation of traffic lights,no,no
+36,car,No violation of traffic lights,no,no
+360,bicycle,No violation of traffic lights,no,no
+361,motorcycle,red-light running,yes,no
+362,motorcycle,No violation of traffic lights,no,no
+363,car,No violation of traffic lights,no,no
+364,car,No violation of traffic lights,no,no
+365,car,No violation of traffic lights,no,no
+366,bicycle,No violation of traffic lights,no,no
+367,motorcycle,No violation of traffic lights,no,no
+368,car,yellow-light running,no,no
+369,truck,No violation of traffic lights,no,no
+37,motorcycle,No violation of traffic lights,yes,no
+370,bicycle,No violation of traffic lights,yes,no
+371,car,No violation of traffic lights,no,no
+372,car,No violation of traffic lights,no,no
+373,motorcycle,No violation of traffic lights,no,no
+374,car,No violation of traffic lights,no,no
+375,car,No violation of traffic lights,no,no
+376,car,No violation of traffic lights,no,no
+377,car,No violation of traffic lights,no,no
+378,car,No violation of traffic lights,no,no
+379,motorcycle,No violation of traffic lights,yes,no
+38,bicycle,No violation of traffic lights,no,no
+380,bicycle,No violation of traffic lights,no,no
+381,car,No violation of traffic lights,no,no
+382,car,yellow-light running,no,no
+383,motorcycle,No violation of traffic lights,no,no
+384,car,No violation of traffic lights,no,no
+385,car,yellow-light running,no,no
+386,bicycle,No violation of traffic lights,yes,no
+387,car,No violation of traffic lights,no,no
+388,motorcycle,red-light running,no,no
+389,car,No violation of traffic lights,no,no
+39,car,No violation of traffic lights,no,no
+390,motorcycle,No violation of traffic lights,no,no
+391,motorcycle,No violation of traffic lights,no,no
+392,car,No violation of traffic lights,no,no
+393,bicycle,No violation of traffic lights,no,no
+394,motorcycle,No violation of traffic lights,no,no
+395,bicycle,red-light running,no,no
+396,car,No violation of traffic lights,no,no
+397,car,No violation of traffic lights,no,no
+398,motorcycle,No violation of traffic lights,yes,no
+399,car,No violation of traffic lights,no,no
+4,motorcycle,red-light running,no,no
+40,car,No violation of traffic lights,no,no
+400,bicycle,No violation of traffic lights,no,no
+401,bicycle,No violation of traffic lights,no,no
+402,car,No violation of traffic lights,no,no
+403,bicycle,No violation of traffic lights,no,no
+404,bicycle,No violation of traffic lights,no,no
+405,motorcycle,red-light running,no,no
+406,car,No violation of traffic lights,no,no
+407,tricycle,No violation of traffic lights,no,no
+408,motorcycle,No violation of traffic lights,no,no
+409,car,No violation of traffic lights,no,no
+41,motorcycle,No violation of traffic lights,yes,yes
+410,motorcycle,No violation of traffic lights,no,no
+411,motorcycle,No violation of traffic lights,no,no
+412,car,No violation of traffic lights,no,no
+413,car,No violation of traffic lights,no,no
+414,motorcycle,No violation of traffic lights,no,no
+415,car,No violation of traffic lights,no,no
+416,bicycle,red-light running,no,no
+417,bicycle,red-light running,no,no
+418,car,No violation of traffic lights,no,no
+419,tricycle,No violation of traffic lights,no,no
+42,tricycle,No violation of traffic lights,no,no
+420,bicycle,red-light running,no,no
+421,bicycle,red-light running,no,no
+422,bicycle,yellow-light running,no,no
+423,bicycle,red-light running,yes,no
+424,motorcycle,yellow-light running,yes,no
+425,motorcycle,red-light running,no,no
+426,bicycle,No violation of traffic lights,yes,no
+427,car,No violation of traffic lights,no,no
+428,motorcycle,No violation of traffic lights,yes,no
+429,motorcycle,No violation of traffic lights,yes,no
+43,motorcycle,red-light running,no,no
+430,bicycle,No violation of traffic lights,no,no
+431,car,No violation of traffic lights,no,no
+432,car,No violation of traffic lights,no,no
+433,motorcycle,No violation of traffic lights,yes,no
+434,car,No violation of traffic lights,no,no
+435,car,No violation of traffic lights,no,no
+436,bicycle,yellow-light running,yes,no
+437,bicycle,No violation of traffic lights,no,no
+438,car,No violation of traffic lights,no,no
+439,car,No violation of traffic lights,no,no
+44,car,yellow-light running,no,no
+440,bicycle,No violation of traffic lights,yes,no
+441,motorcycle,red-light running,no,no
+442,motorcycle,No violation of traffic lights,yes,no
+443,motorcycle,No violation of traffic lights,no,no
+444,motorcycle,red-light running,no,no
+445,car,No violation of traffic lights,no,no
+446,car,No violation of traffic lights,no,no
+447,motorcycle,No violation of traffic lights,no,no
+448,motorcycle,red-light running,no,no
+449,motorcycle,No violation of traffic lights,yes,yes
+45,motorcycle,No violation of traffic lights,no,yes
+450,car,No violation of traffic lights,no,no
+451,car,No violation of traffic lights,no,no
+452,motorcycle,red-light running,yes,no
+453,bicycle,red-light running,yes,no
+454,motorcycle,red-light running,no,no
+455,car,No violation of traffic lights,no,no
+456,car,No violation of traffic lights,no,no
+457,car,No violation of traffic lights,no,no
+458,motorcycle,No violation of traffic lights,no,no
+459,car,No violation of traffic lights,no,no
+46,motorcycle,No violation of traffic lights,no,no
+460,car,No violation of traffic lights,no,no
+461,car,No violation of traffic lights,no,no
+462,tricycle,red-light running,no,no
+463,motorcycle,red-light running,no,no
+464,tricycle,No violation of traffic lights,yes,no
+465,tricycle,red-light running,no,no
+466,car,yellow-light running,no,no
+467,motorcycle,No violation of traffic lights,no,no
+468,car,No violation of traffic lights,no,no
+469,car,No violation of traffic lights,no,no
+47,car,No violation of traffic lights,no,no
+470,tricycle,No violation of traffic lights,no,yes
+471,bicycle,No violation of traffic lights,no,no
+472,motorcycle,red-light running,yes,no
+473,tricycle,No violation of traffic lights,no,no
+474,motorcycle,red-light running,yes,no
+475,bicycle,red-light running,yes,no
+476,tricycle,No violation of traffic lights,no,no
+477,bicycle,No violation of traffic lights,no,no
+478,motorcycle,No violation of traffic lights,yes,no
+479,car,No violation of traffic lights,no,no
+48,car,No violation of traffic lights,no,no
+480,car,No violation of traffic lights,no,no
+481,car,No violation of traffic lights,no,no
+482,car,No violation of traffic lights,no,no
+483,car,No violation of traffic lights,no,no
+484,truck,No violation of traffic lights,no,no
+485,bicycle,No violation of traffic lights,no,no
+486,bicycle,red-light running,yes,no
+487,car,No violation of traffic lights,no,no
+488,car,No violation of traffic lights,no,no
+489,car,No violation of traffic lights,no,no
+49,car,No violation of traffic lights,no,no
+490,car,No violation of traffic lights,no,no
+491,car,No violation of traffic lights,no,no
+492,bicycle,No violation of traffic lights,no,no
+493,bicycle,No violation of traffic lights,no,no
+494,car,No violation of traffic lights,no,no
+495,motorcycle,red-light running,yes,no
+496,car,No violation of traffic lights,no,no
+497,bicycle,No violation of traffic lights,no,no
+498,bicycle,No violation of traffic lights,no,no
+499,car,No violation of traffic lights,no,no
+5,car,No violation of traffic lights,no,yes
+50,bicycle,No violation of traffic lights,no,no
+500,motorcycle,red-light running,yes,no
+501,car,No violation of traffic lights,no,no
+502,tricycle,No violation of traffic lights,no,no
+503,car,No violation of traffic lights,no,no
+504,bicycle,No violation of traffic lights,no,no
+505,bicycle,No violation of traffic lights,yes,no
+506,car,No violation of traffic lights,no,no
+507,car,No violation of traffic lights,no,no
+508,motorcycle,No violation of traffic lights,no,no
+509,car,No violation of traffic lights,no,no
+51,car,No violation of traffic lights,no,no
+510,car,No violation of traffic lights,no,no
+511,bicycle,No violation of traffic lights,no,no
+512,motorcycle,No violation of traffic lights,no,no
+513,tricycle,red-light running,yes,no
+514,motorcycle,red-light running,yes,no
+515,car,No violation of traffic lights,no,no
+516,car,No violation of traffic lights,no,no
+517,car,No violation of traffic lights,no,no
+518,motorcycle,red-light running,no,no
+519,car,No violation of traffic lights,no,no
+52,motorcycle,No violation of traffic lights,yes,no
+520,tricycle,red-light running,no,no
+521,car,No violation of traffic lights,no,no
+522,motorcycle,No violation of traffic lights,no,no
+523,car,No violation of traffic lights,no,no
+524,car,No violation of traffic lights,no,no
+525,motorcycle,No violation of traffic lights,no,no
+526,car,No violation of traffic lights,no,no
+527,motorcycle,No violation of traffic lights,no,no
+528,bicycle,No violation of traffic lights,yes,no
+529,car,No violation of traffic lights,no,no
+53,car,No violation of traffic lights,no,no
+530,car,No violation of traffic lights,no,no
+531,motorcycle,No violation of traffic lights,no,no
+532,car,No violation of traffic lights,no,no
+533,car,No violation of traffic lights,no,no
+534,motorcycle,No violation of traffic lights,no,no
+535,motorcycle,No violation of traffic lights,no,no
+536,bicycle,red-light running,no,no
+537,car,No violation of traffic lights,no,no
+538,bicycle,red-light running,no,no
+539,bicycle,red-light running,no,no
+54,car,No violation of traffic lights,no,no
+540,car,No violation of traffic lights,no,no
+541,motorcycle,No violation of traffic lights,no,no
+542,car,No violation of traffic lights,no,no
+543,car,No violation of traffic lights,no,no
+544,car,No violation of traffic lights,no,no
+545,motorcycle,yellow-light running,no,no
+546,motorcycle,No violation of traffic lights,yes,no
+547,bicycle,No violation of traffic lights,no,no
+548,motorcycle,No violation of traffic lights,no,no
+549,motorcycle,No violation of traffic lights,no,yes
+55,motorcycle,red-light running,yes,no
+550,motorcycle,No violation of traffic lights,no,no
+551,car,red-light running,no,no
+552,car,No violation of traffic lights,no,no
+553,car,No violation of traffic lights,no,no
+554,bicycle,red-light running,no,no
+555,bicycle,No violation of traffic lights,no,no
+556,motorcycle,red-light running,no,no
+557,tricycle,No violation of traffic lights,no,no
+558,car,No violation of traffic lights,no,no
+559,car,No violation of traffic lights,no,no
+56,motorcycle,No violation of traffic lights,no,no
+560,car,No violation of traffic lights,no,no
+561,motorcycle,red-light running,no,no
+562,bicycle,No violation of traffic lights,no,no
+563,car,No violation of traffic lights,no,no
+564,truck,No violation of traffic lights,no,no
+565,car,No violation of traffic lights,no,no
+566,car,No violation of traffic lights,no,no
+567,car,No violation of traffic lights,no,no
+568,bicycle,No violation of traffic lights,no,no
+569,car,No violation of traffic lights,no,no
+57,motorcycle,red-light running,no,no
+570,bicycle,No violation of traffic lights,no,no
+571,tricycle,red-light running,no,no
+572,motorcycle,No violation of traffic lights,no,no
+573,tricycle,No violation of traffic lights,no,no
+574,car,No violation of traffic lights,no,no
+575,motorcycle,No violation of traffic lights,no,no
+576,car,No violation of traffic lights,no,no
+577,bicycle,red-light running,no,no
+578,car,No violation of traffic lights,no,no
+579,car,No violation of traffic lights,no,no
+58,car,No violation of traffic lights,no,no
+580,bicycle,red-light running,no,no
+581,car,No violation of traffic lights,no,no
+582,motorcycle,red-light running,no,no
+583,motorcycle,No violation of traffic lights,no,no
+584,motorcycle,No violation of traffic lights,no,no
+585,motorcycle,red-light running,yes,no
+586,car,No violation of traffic lights,no,no
+587,bicycle,red-light running,no,no
+588,motorcycle,No violation of traffic lights,no,no
+589,car,No violation of traffic lights,no,no
+59,car,No violation of traffic lights,no,no
+590,car,No violation of traffic lights,no,no
+591,car,No violation of traffic lights,no,no
+592,car,red-light running,no,no
+593,car,No violation of traffic lights,no,no
+594,car,No violation of traffic lights,no,no
+595,car,No violation of traffic lights,no,no
+596,motorcycle,red-light running,yes,no
+597,car,No violation of traffic lights,no,no
+598,car,No violation of traffic lights,no,no
+599,motorcycle,No violation of traffic lights,no,no
+6,car,No violation of traffic lights,no,no
+60,car,No violation of traffic lights,no,no
+600,motorcycle,No violation of traffic lights,no,no
+601,motorcycle,No violation of traffic lights,no,no
+602,car,yellow-light running,no,no
+603,motorcycle,No violation of traffic lights,no,no
+604,car,No violation of traffic lights,no,no
+605,car,No violation of traffic lights,no,no
+606,bicycle,No violation of traffic lights,no,no
+607,car,No violation of traffic lights,no,yes
+608,tricycle,No violation of traffic lights,no,no
+609,bicycle,No violation of traffic lights,no,yes
+61,car,No violation of traffic lights,no,no
+610,car,No violation of traffic lights,no,no
+611,car,No violation of traffic lights,no,no
+62,motorcycle,red-light running,no,no
+63,bicycle,yellow-light running,no,no
+64,tricycle,No violation of traffic lights,no,no
+65,car,No violation of traffic lights,no,no
+66,motorcycle,red-light running,no,no
+67,bicycle,No violation of traffic lights,no,no
+68,motorcycle,No violation of traffic lights,no,no
+69,car,No violation of traffic lights,no,no
+7,car,No violation of traffic lights,no,yes
+70,bus,No violation of traffic lights,no,no
+71,car,No violation of traffic lights,no,no
+72,car,No violation of traffic lights,no,no
+73,car,No violation of traffic lights,no,no
+74,bicycle,No violation of traffic lights,no,no
+75,car,No violation of traffic lights,no,no
+76,car,No violation of traffic lights,no,no
+77,motorcycle,No violation of traffic lights,no,no
+78,truck,No violation of traffic lights,no,no
+79,car,No violation of traffic lights,no,no
+8,car,No violation of traffic lights,no,yes
+80,motorcycle,No violation of traffic lights,no,no
+81,motorcycle,No violation of traffic lights,no,no
+82,motorcycle,No violation of traffic lights,no,yes
+83,motorcycle,No violation of traffic lights,yes,no
+84,bicycle,No violation of traffic lights,no,no
+85,car,No violation of traffic lights,no,no
+86,motorcycle,No violation of traffic lights,no,no
+87,motorcycle,red-light running,yes,no
+88,car,No violation of traffic lights,no,no
+89,bicycle,No violation of traffic lights,yes,no
+9,car,No violation of traffic lights,no,no
+90,bicycle,No violation of traffic lights,no,no
+91,motorcycle,No violation of traffic lights,no,no
+92,bicycle,red-light running,yes,no
+93,car,No violation of traffic lights,no,no
+94,bicycle,yellow-light running,no,no
+95,motorcycle,No violation of traffic lights,no,no
+96,bicycle,yellow-light running,no,no
+97,tricycle,red-light running,no,no
+98,motorcycle,red-light running,no,no
+99,bicycle,No violation of traffic lights,no,no

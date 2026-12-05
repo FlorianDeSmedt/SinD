@@ -33,6 +33,18 @@ df = pd.DataFrame({
 df["same_as_sind"] = (df["own_label"] == df["sind_label"]).map({True: "yes", False: "no"})
 df.to_csv(OUT, index=False, encoding="utf-8-sig")
 
+# Same labels in the meta format replay_tracks.py reads (--meta): trackId, class, Signal_Violation_Behavior.
+# Red / yellow get a red / orange outline in the video; the other columns are ignored by the replay.
+REPLAY_META = "Veh_tracks_meta_own_labels.csv"
+pd.DataFrame({
+    "trackId": lab["track_id"],
+    "class": lab["agent_type"],
+    "Signal_Violation_Behavior": lab["own_violation"],
+    "wrong_way": df["wrong_way"],
+    "uncertain": df["uncertain"],
+}).to_csv(REPLAY_META, index=False)
+print(f"Written: {REPLAY_META} (for replay_tracks.py --meta)")
+
 print(f"Written: {OUT} ({len(df)} road users)")
 print(pd.crosstab(df["own_label"], df["sind_label"], margins=True))
 print(df["wrong_way"].value_counts().to_dict(), "| right turn on red:", (df["right_turn_on_red"] == "yes").sum())
