@@ -212,6 +212,21 @@ def uncertain_cases(ev, L):
 
 
 # ---------------------------------------------------------------- key results (every number on the slides)
+def wrong_way():
+    """Tidy version of outputs_wrongway/wrong_way_vehicle_summary.csv (wrong_way_influence.py, threshold 1 s)."""
+    w = pd.read_csv(BASE / "outputs_wrongway" / "wrong_way_vehicle_summary.csv", header=[0, 1], index_col=0)
+    w.index = w.index.map({"False": "other road users", "True": "wrong-way riders", False: "other road users",
+                           True: "wrong-way riders"})
+    out = pd.DataFrame({
+        "road_users": w[("crit_ttc_any", "count")].astype(int),
+        "%_with_critical_TTC_<1s": w[("crit_ttc_any", "mean")].round(1),
+        "%_with_critical_PET_<1s": w[("crit_pet_any", "mean")].round(1),
+        "mean_TET_<1s_s": w[("tet_sec", "mean")].round(3),
+    })
+    out.index.name = "group"
+    return out.dropna()
+
+
 def fisher(a, n_a, b, n_b):
     return fisher_exact([[a, n_a - a], [b, n_b - b]])[1]
 
@@ -271,6 +286,14 @@ def key_results():
     add(19, "Danger", "Share of PET conflicts < 1 s: red-light runner vs no violation",
         f"{100 * (r < PET_CRIT).mean():.1f}% vs {100 * (c < PET_CRIT).mean():.1f}%", f"{len(r)} / {len(c)} conflicts",
         fisher((r < PET_CRIT).sum(), len(r), (c < PET_CRIT).sum(), len(c)), "Fisher exact", "PET_conflicts")
+
+    w = wrong_way()
+    n_w, n_o = w.loc["wrong-way riders", "road_users"], w.loc["other road users", "road_users"]
+    for col, lab_ in (("%_with_critical_PET_<1s", "PET"), ("%_with_critical_TTC_<1s", "TTC")):
+        a, b = round(w.loc["wrong-way riders", col] * n_w / 100), round(w.loc["other road users", col] * n_o / 100)
+        add(20, "Wrong way", f"Road users with a critical {lab_} (< 1 s): wrong-way riders vs others",
+            f"{w.loc['wrong-way riders', col]:.0f}% ({a}/{n_w}) vs {w.loc['other road users', col]:.0f}% ({b}/{n_o})",
+            p=fisher(a, n_w, b, n_o), test="Fisher exact", sheet="Wrong_way")
 
     q = pet_with_type()
     lt = q.conflict_type == "Left turn vs oncoming"
@@ -353,7 +376,7 @@ def main():
         "TTC_by_type_violation": r("outputs_ttc", "violation_analysis", "summary_by_type_and_violation.csv"),
         "PET_conflicts": pet,
         "Conflict_types": types,
-        "Wrong_way_share": r("outputs_wrongway", "attribution.csv"),
+        "Wrong_way": wrong_way(),
         "Validation_v4": pd.read_csv(V4 / "validatierapport.csv"),
         "Settings_v4": settings,
     }
@@ -383,7 +406,7 @@ def main():
         "Right_turn_summary": "Right turns on red vs on green: conflicts with VRUs and critical shares.",
         "Right_turn_turns": "Per right-turning vehicle: conflicts with VRUs, minimum PET and TTC.",
         "Right_turn_pairs": "Each right turner - VRU pair with its PET.",
-        "Wrong_way_share": "Share of all/critical conflicts that involve a wrong-way rider.",
+        "Wrong_way": "Wrong-way riders vs all other road users: share with a critical TTC / PET (< 1 s) at least once, and mean TET < 1 s (from wrong_way_influence.py).",
         "Wrong_way_removal": "How TTC/PET results change if wrong-way riders are left out.",
         "Validation_v4": "What the v4 reconstruction checked, and what is assumed or NOT validated.",
         "Settings_v4": "All thresholds used by the v4 reconstruction (e.g. standing still = < 0.4 m/s for 1.2 s).",
