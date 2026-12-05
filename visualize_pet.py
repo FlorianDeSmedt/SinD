@@ -3,7 +3,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-INPUT_CSV = os.path.join("outputs_pet", "pet_conflicts_8_2_1.csv")
+INPUT_CSV = os.path.join("outputs_pet", "pet_conflicts_8_2_1_max5s.csv")
 OUTPUT_DIR = "outputs_pet"
 
 def apply_own_labels(df):
@@ -45,7 +45,7 @@ def main():
         size=4,
         jitter=True,
     )
-    plt.axhline(1.5, color="red", linestyle="--", linewidth=1.5, label="Critical PET threshold (1.5 s)")
+    plt.axhline(1.0, color="red", linestyle="--", linewidth=1.5, label="Critical PET threshold (1.0 s)")
     plt.title("Post Encroachment Time (PET) by Encroaching Vehicle Type (Tianjin 8_2_1)")
     plt.xlabel("Encroaching Vehicle Type")
     plt.ylabel("PET (seconds)")
@@ -75,7 +75,7 @@ def main():
         order=top_modes,
         palette={"Compliant (Green)": "#4daf4a", "Red-Light Running": "#e41a1c"},
     )
-    plt.axhline(1.5, color="black", linestyle="--", linewidth=1.5, label="Critical PET threshold (1.5 s)")
+    plt.axhline(1.0, color="black", linestyle="--", linewidth=1.5, label="Critical PET threshold (1.0 s)")
     plt.title("PET Comparison: Compliant vs. Red-Light Running by Vehicle Type")
     plt.xlabel("Encroaching Vehicle Type")
     plt.ylabel("PET (seconds)")

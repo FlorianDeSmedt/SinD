@@ -1,8 +1,8 @@
 ,,conflicts,critical,pct_critical,share_of_all_critical
-by_type,Crossing paths,528,63,11.9,46.3
-by_type,Left turn vs oncoming,224,44,19.6,32.4
-by_type,Same approach,123,28,22.8,20.6
-by_type,Other,20,1,5.0,0.7
-by_users,car/bus/truck – two-wheeler,472,66,14.0,48.5
-by_users,two-wheeler – two-wheeler,277,39,14.1,28.7
-by_users,car/bus/truck – car/bus/truck,146,31,21.2,22.8
+by_type,Crossing paths,238,30,12.6,37.0
+by_type,Left turn vs oncoming,143,26,18.2,32.1
+by_type,Same approach,73,24,32.9,29.6
+by_type,Other,14,1,7.1,1.2
+by_users,car/bus/truck – two-wheeler,235,39,16.6,48.1
+by_users,two-wheeler – two-wheeler,151,23,15.2,28.4
+by_users,car/bus/truck – car/bus/truck,82,19,23.2,23.5

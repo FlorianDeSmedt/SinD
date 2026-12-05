@@ -7,7 +7,7 @@ then ~30 s red while the crossing direction runs.
   A. Red-light runners (v4 'red_light_running_candidate'): seconds since their light turned red, and
      seconds until it turns green again -> late entries (start of red) vs early starts ("jumping the green")
      vs crossing in the middle of red.
-  B. Conflicts (PET < 1.5 s and TTC < 1 s) by seconds since the most recent green onset of ANY direction:
+  B. Conflicts (PET < 1 s and TTC < 1 s) by seconds since the most recent green onset of ANY direction:
      is the first part of a phase (queue discharge meeting the last crossers) over-represented?
 
 Outputs (outputs_signal_timing/): red_runner_timing.csv, conflict_timing.csv, signal_timing.png
@@ -24,12 +24,12 @@ from scipy.stats import chisquare, fisher_exact
 BASE = Path(__file__).resolve().parent
 LIGHTS = BASE / "Data" / "Tianjin" / "8_2_1" / "TrafficLight_8_2_1.csv"
 EVENTS = BASE / "analysis_outputs" / "lanelet_audit" / "tianjin_core_v4" / "gebeurtenissen.csv"
-PET_FILE = BASE / "outputs_pet" / "pet_conflicts_8_2_1.csv"
+PET_FILE = BASE / "outputs_pet" / "pet_conflicts_8_2_1_max5s.csv"
 TTC_FRAMES = BASE / "outputs_ttc" / "ttc_frames.csv"
 OUT = BASE / "outputs_signal_timing"
 
 EDGE_S = 3.0   # "start of red" / "end of red" window
-PET_CRIT, TTC_CRIT = 1.5, 1.0
+PET_CRIT, TTC_CRIT = 1.0, 1.0
 TWO_WHEEL = {"bicycle", "motorcycle", "tricycle"}
 
 C1, C2, C3, GREY, INK, INK2 = "#257de0", "#f47230", "#00b894", "#8a8a8a", "#191919", "#666666"
@@ -162,7 +162,7 @@ def plot(rr, ct):
         d = ct[ct["measure"] == name]
         x = np.arange(len(d))
         a2.plot(x, d["pct_critical"], marker="o", ms=7, lw=2, color=c,
-                label=f"{name}: % of conflicts critical ({'PET < 1.5 s' if name == 'PET' else 'TTC < 1 s'})")
+                label=f"{name}: % of conflicts critical ({'PET < 1 s' if name == 'PET' else 'TTC < 1 s'})")
     labels = [f"{int(i.left)}-{int(i.right)}" for i in ct[ct['measure'] == 'PET']["bin"]]
     a2.set_xticks(range(len(labels)), labels)
     a2.set_xlabel("Seconds since a phase turned green")

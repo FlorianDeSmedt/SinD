@@ -115,7 +115,7 @@ def hotspots():
         d = c[c["ctype"] == t]
         ax.scatter(d["x"], d["y"], s=36, color=col, edgecolor="white", lw=0.8, zorder=3, label=t)
     ax.legend(loc="lower left", fontsize=10, frameon=True, facecolor="white", edgecolor="none")
-    mf.caption(fig, f"{len(c)} critical conflicts (PET < 1.5 s)")
+    mf.caption(fig, f"{len(c)} critical conflicts (PET < 1 s)")
     save(fig, "beh4.png")
 
 

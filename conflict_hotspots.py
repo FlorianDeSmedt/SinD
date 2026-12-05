@@ -10,7 +10,7 @@ Conflict types
   Crossing paths          origins on perpendicular arms
   Same approach           same origin arm (side-by-side, merging, cutting in)
   Other                   opposite arms without a left turn, U-turns, unknown movement
-Critical: PET < 1.5 s, TTC < 1 s.
+Critical: PET < 1 s, TTC < 1 s.
 
 Outputs (outputs_hotspots/): conflicts_classified.csv, type_summary.csv, hotspots.png
 """
@@ -26,7 +26,7 @@ from its_common import (BASE, TWO_WHEEL, load_veh, load_v4, aerial, style,
                         BLUE, ORANGE, AQUA, VIOLET, GREY, INK, INK2)
 
 OUT = BASE / "outputs_hotspots"
-PET_CRIT, TTC_CRIT = 1.5, 1.0
+PET_CRIT, TTC_CRIT = 1.0, 1.0
 OPP = {("N", "S"), ("S", "N"), ("E", "W"), ("W", "E")}
 TYPES = ["Left turn vs oncoming", "Crossing paths", "Same approach", "Other"]
 TCOL = {"Left turn vs oncoming": ORANGE, "Crossing paths": BLUE, "Same approach": AQUA, "Other": GREY}
@@ -56,7 +56,7 @@ def main():
     red = set(pv.loc[pv["signal_status"] == "suspected_red_light_violation", "track_id"])
 
     # ---- PET conflicts with location = second road user's position when it enters the conflict zone
-    pet = pd.read_csv(BASE / "outputs_pet" / "pet_conflicts_8_2_1.csv")
+    pet = pd.read_csv(BASE / "outputs_pet" / "pet_conflicts_8_2_1_max5s.csv")
     pos = veh.set_index(["track_id"])
     xs, ys = [], []
     for _, r in pet.iterrows():
@@ -130,7 +130,7 @@ def plot(pet, tp, s1):
     ax.set_xticks([]); ax.set_yticks([])
     for s in ax.spines.values():
         s.set_visible(False)
-    ax.set_title("Where critical conflicts happen (PET < 1.5 s dots, TTC < 1 s diamonds)",
+    ax.set_title("Where critical conflicts happen (PET < 1 s dots, TTC < 1 s diamonds)",
                  loc="left", color=INK, fontsize=12)
     ax.legend(frameon=True, facecolor="white", edgecolor="none", loc="lower left", fontsize=9)
 
@@ -142,7 +142,7 @@ def plot(pet, tp, s1):
         a2.text(r["critical"] + 1, yi, f"{int(r['critical'])}  ({r['pct_critical']:.0f}% of its {int(r['conflicts'])} conflicts)",
                 va="center", color=INK, fontsize=10)
     a2.set_yticks(y, s.index, color=INK)
-    a2.set_xlabel("Critical PET conflicts (< 1.5 s)")
+    a2.set_xlabel("Critical PET conflicts (< 1 s)")
     a2.set_xlim(0, s["critical"].max() * 1.9)
     a2.set_title("Conflict types", loc="left", color=INK, fontsize=12)
     style(a2)

@@ -21,6 +21,7 @@ from its_common import BASE, CROSS_EVENTS, RED_VIOL, YELLOW_VIOL, load_lights, l
 
 OUT = BASE / "results_excel"
 V4 = BASE / "analysis_outputs" / "lanelet_audit" / "tianjin_core_v4"
+PET_CRIT = 1.0   # same as compute_pet.py CRITICAL_PET_SEC and TTC
 SHORT = {RED_VIOL: "red", YELLOW_VIOL: "yellow"}
 STATE = {0: "red", 1: "green", 3: "yellow"}
 
@@ -60,7 +61,7 @@ def with_label(df, id_col, prefix=""):
 def pet_with_type():
     """All PET conflicts with our labels of both road users, plus conflict type and location from
     conflict_hotspots.py (its PET rows are the same conflicts in the same order; checked on pet_sec)."""
-    p = pd.read_csv(BASE / "outputs_pet" / "pet_conflicts_8_2_1.csv")
+    p = pd.read_csv(BASE / "outputs_pet" / "pet_conflicts_8_2_1_max5s.csv")
     p = with_label(with_label(p, "first_track_id", "first_"), "second_track_id", "second_")
     p = p.drop(columns=["first_violation", "second_violation"])
     h = pd.read_csv(BASE / "outputs_hotspots" / "conflicts_classified.csv")
@@ -68,7 +69,7 @@ def pet_with_type():
     assert len(h) == len(p) and (h["pet_sec"].round(3) == p["pet_sec"].round(3)).all(), "hotspot rows out of sync"
     p["conflict_type"] = h["ctype"]
     p["red_runner_involved"] = h["red_runner_involved"]
-    p["critical"] = p["pet_sec"] < 1.5
+    p["critical"] = p["pet_sec"] < PET_CRIT
     p["x_m"], p["y_m"] = h["x"].round(2), h["y"].round(2)
     return p
 
@@ -261,19 +262,19 @@ def key_results():
             f"{100 * a.mean():.1f}% ({a.sum()}/{len(a)}) vs {100 * n.mean():.1f}% ({n.sum()}/{len(n)})",
             p=fisher(a.sum(), len(a), n.sum(), len(n)), test="Fisher exact", sheet="TTC_per_road_user")
 
-    p = pd.read_csv(BASE / "outputs_pet" / "pet_conflicts_8_2_1.csv")
+    p = pd.read_csv(BASE / "outputs_pet" / "pet_conflicts_8_2_1_max5s.csv")
     p = with_label(p, "second_track_id", "second_")
     r, c = p[p.second_own_label == "red"].pet_sec, p[p.second_own_label == "none"].pet_sec
     add(19, "Danger", "PET median: red-light runner enters second vs no violation",
         f"{r.median():.1f} s vs {c.median():.1f} s", f"{len(r)} / {len(c)} conflicts",
         mannwhitneyu(r, c).pvalue, "Mann-Whitney U", "PET_conflicts")
-    add(19, "Danger", "Share of PET conflicts < 1.5 s: red-light runner vs no violation",
-        f"{100 * (r < 1.5).mean():.1f}% vs {100 * (c < 1.5).mean():.1f}%", f"{len(r)} / {len(c)} conflicts",
-        fisher((r < 1.5).sum(), len(r), (c < 1.5).sum(), len(c)), "Fisher exact", "PET_conflicts")
+    add(19, "Danger", "Share of PET conflicts < 1 s: red-light runner vs no violation",
+        f"{100 * (r < PET_CRIT).mean():.1f}% vs {100 * (c < PET_CRIT).mean():.1f}%", f"{len(r)} / {len(c)} conflicts",
+        fisher((r < PET_CRIT).sum(), len(r), (c < PET_CRIT).sum(), len(c)), "Fisher exact", "PET_conflicts")
 
     q = pet_with_type()
     lt = q.conflict_type == "Left turn vs oncoming"
-    add(21, "Where", "Critical (PET < 1.5 s): left turn vs oncoming vs all other conflicts",
+    add(21, "Where", "Critical (PET < 1 s): left turn vs oncoming vs all other conflicts",
         f"{100 * q[lt].critical.mean():.0f}% vs {100 * q[~lt].critical.mean():.0f}%",
         f"{lt.sum()} / {(~lt).sum()} conflicts", fisher(q[lt].critical.sum(), lt.sum(), q[~lt].critical.sum(),
                                                          (~lt).sum()), "Fisher exact", "PET_conflicts")
@@ -370,7 +371,7 @@ def main():
         "TTC_frames": "Every frame with TTC < 5 s (10 Hz). Column 'overlap' = the two bounding boxes overlap (the hitbox issue).",
         "TTC_by_type_violation": "Time below 1 s TTC per vehicle type x our label (mean, share with any time below 1 s).",
         "TTC_all_violations": "Same, per violation type (red, yellow, wrong way), compared with what the vehicle-type mix would predict.",
-        "PET_conflicts": "All 895 crossing conflicts: who entered first/second, our labels of both, PET, critical if < 1.5 s, conflict type, whether a red-light runner is involved, and the position (x, y in m) used for the hotspot map.",
+        "PET_conflicts": "All crossing conflicts with PET up to 5 s: who entered first/second, our labels of both, PET, critical if < 1 s, conflict type, whether a red-light runner is involved, and the position (x, y in m) used for the hotspot map.",
         "PET_min_per_road_user": "Lowest PET per road user.",
         "Conflicts_classified": "PET and TTC conflicts with conflict type and position: the data of the hotspot map.",
         "Conflict_types": "Conflicts and critical share per conflict type and per road-user combination.",
@@ -392,7 +393,7 @@ def main():
          "reconstruction (v4); SinD's labels appear only for comparison. Built by build_results_excel.py from the analysis "
          "outputs; rerun it after rerunning an analysis. Labels: red = crossed the stop line on a stable red; yellow = "
          "crossed on yellow (not a violation in v4, reported separately); right turn on red is allowed and not counted. "
-         "TTC critical < 1 s, PET critical < 1.5 s."}] +
+         "TTC critical < 1 s, PET critical < 1 s (PET conflicts counted up to 5 s)."}] +
         [{"sheet": k, "contents": about[k]} for k in sheets])
     write(OUT / "SinD_8_2_1_results.xlsx", sheets, readme)
 
