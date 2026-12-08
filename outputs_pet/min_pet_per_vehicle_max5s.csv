@@ -9,7 +9,6 @@ track_id,agent_type,violation,pet_sec
 17,motorcycle,No violation of traffic lights,0.801
 18,car,No violation of traffic lights,3.203
 19,car,No violation of traffic lights,0.801
-20,bicycle,No violation of traffic lights,2.603
 23,motorcycle,red-light running,1.702
 26,motorcycle,red-light running,1.902
 27,car,No violation of traffic lights,1.902
@@ -31,14 +30,11 @@ track_id,agent_type,violation,pet_sec
 49,car,No violation of traffic lights,2.102
 51,car,No violation of traffic lights,-0.4
 53,car,No violation of traffic lights,1.101
-54,car,No violation of traffic lights,4.905
 55,motorcycle,red-light running,2.102
-59,car,No violation of traffic lights,4.605
 61,car,No violation of traffic lights,0.701
 62,motorcycle,red-light running,0.701
 63,bicycle,yellow-light running,1.401
 66,motorcycle,red-light running,1.401
-67,bicycle,No violation of traffic lights,4.605
 69,car,No violation of traffic lights,4.605
 70,bus,No violation of traffic lights,2.903
 73,car,No violation of traffic lights,1.001
@@ -52,8 +48,6 @@ track_id,agent_type,violation,pet_sec
 81,motorcycle,No violation of traffic lights,2.903
 82,motorcycle,No violation of traffic lights,2.903
 83,motorcycle,No violation of traffic lights,2.102
-84,bicycle,No violation of traffic lights,-0.4
-86,motorcycle,No violation of traffic lights,-0.4
 87,motorcycle,red-light running,2.102
 88,car,No violation of traffic lights,4.505
 89,bicycle,No violation of traffic lights,0.801
@@ -65,9 +59,9 @@ track_id,agent_type,violation,pet_sec
 98,motorcycle,red-light running,0.701
 99,bicycle,No violation of traffic lights,1.301
 100,car,No violation of traffic lights,1.301
-101,car,No violation of traffic lights,-0.2
+101,car,No violation of traffic lights,0.701
 102,bicycle,red-light running,2.402
-104,car,No violation of traffic lights,-0.2
+104,car,No violation of traffic lights,1.301
 105,car,No violation of traffic lights,1.802
 107,bicycle,No violation of traffic lights,2.002
 108,motorcycle,red-light running,1.301
@@ -94,14 +88,14 @@ track_id,agent_type,violation,pet_sec
 134,car,No violation of traffic lights,0.601
 136,tricycle,red-light running,2.102
 137,car,No violation of traffic lights,1.802
-139,car,No violation of traffic lights,0.4
+139,car,No violation of traffic lights,4.404
 140,car,red-light running,1.602
 141,motorcycle,yellow-light running,2.903
 142,motorcycle,red-light running,1.902
 143,car,No violation of traffic lights,1.101
 144,car,No violation of traffic lights,1.101
 145,car,No violation of traffic lights,1.802
-146,car,No violation of traffic lights,0.4
+146,car,No violation of traffic lights,1.802
 147,motorcycle,No violation of traffic lights,2.102
 148,bicycle,No violation of traffic lights,2.803
 150,car,No violation of traffic lights,0.2
@@ -125,23 +119,19 @@ track_id,agent_type,violation,pet_sec
 178,motorcycle,No violation of traffic lights,2.603
 180,bicycle,red-light running,0.3
 181,car,No violation of traffic lights,2.503
-182,car,No violation of traffic lights,2.603
-183,car,No violation of traffic lights,0.1
 184,motorcycle,No violation of traffic lights,1.001
-185,car,No violation of traffic lights,0.1
 186,car,No violation of traffic lights,0.3
 188,bicycle,red-light running,2.402
 189,car,No violation of traffic lights,4.004
 190,car,No violation of traffic lights,3.103
 193,car,yellow-light running,2.903
 194,motorcycle,red-light running,2.603
-195,car,No violation of traffic lights,0.2
-197,motorcycle,No violation of traffic lights,0.901
+197,motorcycle,No violation of traffic lights,2.102
 198,bicycle,No violation of traffic lights,0.801
 199,tricycle,No violation of traffic lights,1.902
 200,bicycle,red-light running,0.801
-201,car,No violation of traffic lights,0.2
-202,car,No violation of traffic lights,1.001
+201,car,No violation of traffic lights,3.003
+202,car,No violation of traffic lights,1.502
 203,motorcycle,No violation of traffic lights,1.001
 204,car,No violation of traffic lights,1.001
 205,car,No violation of traffic lights,1.602
@@ -158,18 +148,16 @@ track_id,agent_type,violation,pet_sec
 221,motorcycle,No violation of traffic lights,4.004
 222,car,No violation of traffic lights,0.801
 223,motorcycle,No violation of traffic lights,4.805
-224,car,No violation of traffic lights,-0.3
 225,car,No violation of traffic lights,3.504
 226,bicycle,red-light running,2.803
 227,bicycle,red-light running,2.302
-228,car,No violation of traffic lights,-0.3
+228,car,No violation of traffic lights,2.903
 229,motorcycle,red-light running,1.602
 230,car,No violation of traffic lights,0.601
 231,motorcycle,No violation of traffic lights,1.602
 232,motorcycle,No violation of traffic lights,2.302
 233,car,No violation of traffic lights,3.003
 234,bicycle,yellow-light running,3.003
-236,bicycle,red-light running,2.002
 238,motorcycle,red-light running,0.601
 239,tricycle,No violation of traffic lights,3.103
 240,tricycle,No violation of traffic lights,0.1
@@ -188,7 +176,7 @@ track_id,agent_type,violation,pet_sec
 254,bicycle,No violation of traffic lights,0.501
 255,bicycle,No violation of traffic lights,0.801
 257,tricycle,No violation of traffic lights,3.504
-258,motorcycle,No violation of traffic lights,2.002
+258,motorcycle,No violation of traffic lights,3.504
 259,car,No violation of traffic lights,0.801
 260,bicycle,No violation of traffic lights,2.102
 261,motorcycle,No violation of traffic lights,1.201
@@ -214,7 +202,7 @@ track_id,agent_type,violation,pet_sec
 285,motorcycle,yellow-light running,1.101
 286,motorcycle,No violation of traffic lights,1.101
 287,bicycle,No violation of traffic lights,4.805
-288,motorcycle,No violation of traffic lights,-0.1
+288,motorcycle,No violation of traffic lights,4.204
 290,car,No violation of traffic lights,1.001
 294,motorcycle,No violation of traffic lights,3.604
 295,bicycle,No violation of traffic lights,3.604
@@ -228,21 +216,19 @@ track_id,agent_type,violation,pet_sec
 304,bicycle,No violation of traffic lights,2.803
 305,car,No violation of traffic lights,4.905
 306,car,No violation of traffic lights,0.601
-307,bicycle,red-light running,2.603
+307,bicycle,red-light running,2.102
 308,car,No violation of traffic lights,2.703
 309,car,No violation of traffic lights,3.103
 310,motorcycle,red-light running,2.002
-311,car,No violation of traffic lights,2.302
 312,motorcycle,No violation of traffic lights,1.802
 313,motorcycle,red-light running,1.902
 314,bicycle,No violation of traffic lights,1.902
 315,tricycle,yellow-light running,0.801
 316,car,No violation of traffic lights,1.301
-318,car,No violation of traffic lights,2.302
 320,motorcycle,red-light running,1.301
 321,car,No violation of traffic lights,4.905
 323,car,No violation of traffic lights,1.301
-324,motorcycle,No violation of traffic lights,2.603
+324,motorcycle,No violation of traffic lights,3.704
 325,bicycle,red-light running,0.4
 327,car,No violation of traffic lights,0.4
 329,car,No violation of traffic lights,3.403
@@ -260,27 +246,23 @@ track_id,agent_type,violation,pet_sec
 342,car,No violation of traffic lights,0.601
 346,bicycle,No violation of traffic lights,1.401
 347,motorcycle,No violation of traffic lights,3.504
-348,motorcycle,No violation of traffic lights,0.2
 349,car,No violation of traffic lights,4.304
-350,motorcycle,red-light running,0.2
+350,motorcycle,red-light running,1.401
 351,car,No violation of traffic lights,0.601
 352,car,No violation of traffic lights,2.102
 353,car,No violation of traffic lights,0.601
 354,bicycle,red-light running,2.202
 355,car,No violation of traffic lights,0.601
-356,car,No violation of traffic lights,4.805
 358,car,No violation of traffic lights,2.603
 359,bicycle,No violation of traffic lights,2.202
-360,bicycle,No violation of traffic lights,2.603
 361,motorcycle,red-light running,0.601
 362,motorcycle,No violation of traffic lights,1.802
 363,car,No violation of traffic lights,3.804
-364,car,No violation of traffic lights,0.2
+364,car,No violation of traffic lights,3.303
 365,car,No violation of traffic lights,1.802
-367,motorcycle,No violation of traffic lights,2.603
 368,car,yellow-light running,0.4
 369,truck,No violation of traffic lights,2.302
-370,bicycle,No violation of traffic lights,0.2
+370,bicycle,No violation of traffic lights,3.403
 372,car,No violation of traffic lights,0.801
 373,motorcycle,No violation of traffic lights,1.001
 374,car,No violation of traffic lights,0.4
@@ -297,22 +279,19 @@ track_id,agent_type,violation,pet_sec
 388,motorcycle,red-light running,0.701
 389,car,No violation of traffic lights,1.502
 390,motorcycle,No violation of traffic lights,1.101
-392,car,No violation of traffic lights,0.0
+392,car,No violation of traffic lights,0.701
 393,bicycle,No violation of traffic lights,2.703
-394,motorcycle,No violation of traffic lights,0.0
 395,bicycle,red-light running,-0.2
 396,car,No violation of traffic lights,4.304
 397,car,No violation of traffic lights,4.805
 400,bicycle,No violation of traffic lights,0.601
-401,bicycle,No violation of traffic lights,1.201
+401,bicycle,No violation of traffic lights,3.003
 403,bicycle,No violation of traffic lights,-0.2
-405,motorcycle,red-light running,1.201
+405,motorcycle,red-light running,4.204
 407,tricycle,No violation of traffic lights,0.3
 409,car,No violation of traffic lights,0.3
 410,motorcycle,No violation of traffic lights,0.3
-411,motorcycle,No violation of traffic lights,-0.1
 412,car,No violation of traffic lights,3.904
-413,car,No violation of traffic lights,-0.1
 415,car,No violation of traffic lights,1.301
 416,bicycle,red-light running,3.003
 419,tricycle,No violation of traffic lights,3.003
@@ -322,9 +301,9 @@ track_id,agent_type,violation,pet_sec
 424,motorcycle,yellow-light running,0.801
 425,motorcycle,red-light running,0.4
 426,bicycle,No violation of traffic lights,0.2
-427,car,No violation of traffic lights,0.2
+427,car,No violation of traffic lights,2.703
 428,motorcycle,No violation of traffic lights,4.805
-429,motorcycle,No violation of traffic lights,0.2
+429,motorcycle,No violation of traffic lights,0.801
 430,bicycle,No violation of traffic lights,0.4
 431,car,No violation of traffic lights,3.203
 432,car,No violation of traffic lights,2.002
@@ -349,11 +328,10 @@ track_id,agent_type,violation,pet_sec
 456,car,No violation of traffic lights,2.102
 457,car,No violation of traffic lights,0.601
 458,motorcycle,No violation of traffic lights,3.003
-459,car,No violation of traffic lights,4.605
+459,car,No violation of traffic lights,0.801
 460,car,No violation of traffic lights,1.902
 461,car,No violation of traffic lights,1.401
 462,tricycle,red-light running,1.401
-463,motorcycle,red-light running,3.604
 464,tricycle,No violation of traffic lights,2.002
 465,tricycle,red-light running,3.203
 466,car,yellow-light running,4.905
@@ -379,11 +357,10 @@ track_id,agent_type,violation,pet_sec
 495,motorcycle,red-light running,2.402
 496,car,No violation of traffic lights,1.802
 500,motorcycle,red-light running,1.702
-501,car,No violation of traffic lights,0.901
-502,tricycle,No violation of traffic lights,-0.1
+502,tricycle,No violation of traffic lights,0.4
 503,car,No violation of traffic lights,0.4
 504,bicycle,No violation of traffic lights,0.601
-505,bicycle,No violation of traffic lights,-0.1
+505,bicycle,No violation of traffic lights,0.2
 506,car,No violation of traffic lights,1.101
 507,car,No violation of traffic lights,1.301
 508,motorcycle,No violation of traffic lights,4.304
@@ -399,36 +376,30 @@ track_id,agent_type,violation,pet_sec
 520,tricycle,red-light running,0.1
 521,car,No violation of traffic lights,3.804
 522,motorcycle,No violation of traffic lights,0.1
-523,car,No violation of traffic lights,0.601
 524,car,No violation of traffic lights,3.003
-525,motorcycle,No violation of traffic lights,4.404
 526,car,No violation of traffic lights,0.3
 527,motorcycle,No violation of traffic lights,0.3
 528,bicycle,No violation of traffic lights,0.701
 530,car,No violation of traffic lights,1.902
-532,car,No violation of traffic lights,1.201
+532,car,No violation of traffic lights,3.203
 533,car,No violation of traffic lights,1.301
-534,motorcycle,No violation of traffic lights,0.1
-535,motorcycle,No violation of traffic lights,1.702
+534,motorcycle,No violation of traffic lights,4.204
 536,bicycle,red-light running,4.204
 538,bicycle,red-light running,3.303
 539,bicycle,red-light running,2.803
 540,car,No violation of traffic lights,1.502
 542,car,No violation of traffic lights,3.604
-544,car,No violation of traffic lights,0.4
 546,motorcycle,No violation of traffic lights,3.604
 547,bicycle,No violation of traffic lights,2.803
-548,motorcycle,No violation of traffic lights,0.1
-549,motorcycle,No violation of traffic lights,0.4
+548,motorcycle,No violation of traffic lights,2.503
+549,motorcycle,No violation of traffic lights,1.502
 551,car,red-light running,2.503
-552,car,No violation of traffic lights,4.805
 554,bicycle,red-light running,1.001
 555,bicycle,No violation of traffic lights,1.001
 556,motorcycle,red-light running,0.3
 558,car,No violation of traffic lights,1.602
 559,car,No violation of traffic lights,1.802
 560,car,No violation of traffic lights,2.903
-561,motorcycle,red-light running,3.704
 562,bicycle,No violation of traffic lights,-0.4
 563,car,No violation of traffic lights,1.502
 564,truck,No violation of traffic lights,1.502
@@ -446,8 +417,8 @@ track_id,agent_type,violation,pet_sec
 587,bicycle,red-light running,1.001
 589,car,No violation of traffic lights,1.101
 590,car,No violation of traffic lights,3.804
-591,car,No violation of traffic lights,-0.2
-593,car,No violation of traffic lights,-0.2
+591,car,No violation of traffic lights,1.001
+593,car,No violation of traffic lights,1.702
 594,car,No violation of traffic lights,1.101
 595,car,No violation of traffic lights,0.701
 596,motorcycle,red-light running,3.103

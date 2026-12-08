@@ -1,7 +1,7 @@
 interaction_type,second_agent_type,count,mean_pet,median_pet,min_pet
-crossing,bicycle,95,2.528,2.803,-0.3
+crossing,bicycle,93,2.574,2.803,-0.3
 crossing,bus,1,1.702,1.702,1.702
-crossing,car,181,2.3,2.102,-0.4
-crossing,motorcycle,164,2.525,2.603,-0.4
-crossing,tricycle,22,3.03,3.303,0.1
+crossing,car,157,2.364,2.102,-0.4
+crossing,motorcycle,142,2.629,2.703,-0.4
+crossing,tricycle,23,2.99,3.203,0.1
 crossing,truck,5,2.723,2.903,1.502

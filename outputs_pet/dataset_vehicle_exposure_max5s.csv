@@ -1,7 +1,7 @@
 Vehicle Type,Total in Dataset,Had Encounter (<=5.0s),Critical PET (<1.0s)
-car,268,209,67
-motorcycle,171,127,35
-bicycle,131,94,29
+car,268,194,51
+motorcycle,171,118,25
+bicycle,131,89,27
 tricycle,33,24,11
 bus,4,2,0
 truck,4,4,0

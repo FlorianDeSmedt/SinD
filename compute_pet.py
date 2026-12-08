@@ -34,6 +34,11 @@ def create_vehicle_polygon(x: float, y: float, length: float, width: float, yaw_
     return translate(rotated, xoff=x, yoff=y)
 
 
+def circular_mean(angles_rad) -> float:
+    a = np.asarray(angles_rad, dtype=float)
+    return math.atan2(np.sin(a).mean(), np.cos(a).mean())
+
+
 def angle_diff_deg(rad1: float, rad2: float) -> float:
     diff = abs((rad1 - rad2 + math.pi) % (2 * math.pi) - math.pi)
     return math.degrees(diff)
@@ -120,8 +125,9 @@ def compute_pair_pet(v1: dict, v2: dict):
     if np.mean([v2["speeds"][i] for i in idx2]) < MIN_SPEED_MPS:
         return None
 
-    mean_yaw1 = np.mean([v1["yaws"][i] for i in idx1])
-    mean_yaw2 = np.mean([v2["yaws"][i] for i in idx2])
+    # circular mean: an arithmetic mean of angles near +-pi (westbound traffic) gives ~0 and a fake 180 deg difference
+    mean_yaw1 = circular_mean([v1["yaws"][i] for i in idx1])
+    mean_yaw2 = circular_mean([v2["yaws"][i] for i in idx2])
     heading_diff = angle_diff_deg(mean_yaw1, mean_yaw2)
 
     is_following = heading_diff < CROSSING_ANGLE_THRESHOLD_DEG
