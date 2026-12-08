@@ -11,7 +11,8 @@ AERIAL = BASE / "tianjin_clean_aerial.jpg"
 
 TWO_WHEEL = {"bicycle", "motorcycle", "tricycle"}
 CROSS_EVENTS = {"green_crossing", "red_light_running_candidate", "yellow_crossing", "right_turn_on_red",
-                "red_crossing_near_phase_transition", "red_crossing_movement_unknown"}
+                "red_crossing_near_phase_transition", "red_crossing_movement_unknown",
+                "red_stop_line_only", "right_turn_on_yellow"}          # the last two only exist in v5 labels
 
 # reference palette (light mode)
 BLUE, ORANGE, AQUA, YELLOW, MAGENTA, GREEN, VIOLET, RED = (
